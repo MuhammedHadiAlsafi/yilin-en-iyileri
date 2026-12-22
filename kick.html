@@ -103,9 +103,14 @@ img.ok{opacity:1!important}
 .win .in{box-shadow:0 0 0 4px var(--acc)}
 .rib{display:none;position:absolute;left:10px;bottom:auto;top:62px;padding:4px 12px;border-radius:9px;background:var(--acc);color:#0a0a0c;font-weight:800;font-size:14px}
 .win .rib{display:block}
-.card.arm .in{box-shadow:0 0 0 4px #fff}
-.card.arm button.in::after,.side.arm .pw::after{content:"Seçmek için tekrar dokun";position:absolute;left:10px;right:10px;top:42%;z-index:3;padding:10px 8px;border-radius:12px;background:#fff;color:#0a0a0c;font:800 14px/1.25 var(--T);text-align:center}
-.card.win.arm button.in::after{content:"Seçimi kaldırmak için tekrar dokun"}
+#fo{position:fixed;inset:0;z-index:28;touch-action:none;overscroll-behavior:contain}
+#fo .dim{position:absolute;inset:0;background:#0a0a0ca6;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+#fo .fw{--w:min(84vw,44vh);position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}
+#fo .fc{position:relative;width:var(--w);aspect-ratio:2/3;border-radius:20px;overflow:hidden;background:var(--s2);box-shadow:0 0 60px #000a;will-change:transform;cursor:pointer}
+#fo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .2s}#fo img.ok{opacity:1}
+#fo .cap{position:absolute;left:0;right:0;bottom:0;padding:70px 18px 18px;text-align:left}#fo .cap b{font-size:22px}
+#fo .song{min-height:20px;font-size:14px}
+#fo .btn{width:var(--w);min-height:56px;border-radius:16px;font-size:18px}
 @media(hover:hover) and (min-width:901px){
  .grid:has(.card:hover) .card:not(:hover) .in{filter:brightness(.5)}
  .card:hover{z-index:3}
@@ -1345,14 +1350,14 @@ $("#pan").addEventListener("pointerover",e=>{const b=e.target.closest(".pn[data-
 $("#bRnd").onclick=()=>{const L=MAIN.flatMap(m=>m[2]),k=L[Math.random()*L.length|0],w=(LS.get(sk(k),{win:{}})||{}).win||{},Y=Object.keys(ALL[k]),E=Y.filter(y=>!w[y]),P=E.length?E:Y;openCat(k);show(P[Math.random()*P.length|0]);toast(CATS[k].ad)};
 $$("[data-home]").forEach(b=>b.onclick=home);
 /* Geri: her ekranda bir önceki ekrana */
-function back(){const m=$(".modal.show");if(m){m.classList.remove("show");au.pause();cur=null;return}if(trans)return;if(view==="ch"||view==="dm")results();else if(view==="res"&&K!=="arena")show(S.year);else if(view!=="home")home()}
+function back(){const m=$(".modal.show");if(m){m.classList.remove("show");au.pause();cur=null;return}if(fo)return closeF();if(trans)return;if(view==="ch"||view==="dm")results();else if(view==="res"&&K!=="arena")show(S.year);else if(view!=="home")home()}
 $$("[data-back]").forEach(b=>b.onclick=back);
 let trap=false;const arm=()=>{if(!trap){try{history.pushState({y:1},"");trap=true}catch(e){}}};
 addEventListener("popstate",()=>{trap=false;if(view!=="home"){back();if(view!=="home")arm()}});
 
 /* ---------- YIL EKRANI ---------- */
 let view="home";
-function go(v){view=v;if(v!=="home")arm();stop();$("#vHome").hidden=v!=="home";$("#vYear").hidden=v!=="year";$("#vRes").hidden=v!=="res";$("#dm").hidden=v!=="dm";$("#ch").hidden=v!=="ch";cancelAnimationFrame(cfR);if(v!=="year")clearInterval(pfT);scrollTo(0,0)}
+function go(v){foDrop();view=v;if(v!=="home")arm();stop();$("#vHome").hidden=v!=="home";$("#vYear").hidden=v!=="year";$("#vRes").hidden=v!=="res";$("#dm").hidden=v!=="dm";$("#ch").hidden=v!=="ch";cancelAnimationFrame(cfR);if(v!=="year")clearInterval(pfT);scrollTo(0,0)}
 function show(y){
   S.year=y=String(y);save();go("year");
   $("#tl").innerHTML=YEARS.map(x=>`<button class="tl${S.win[x]?" done":""}${x===y?" on":""}" data-y="${x}">${x}</button>`).join("");
@@ -1370,21 +1375,44 @@ function show(y){
 const link=f=>isF(f[3])?`https://www.imdb.com/title/${f[3]}/`:isM(f[3])?`https://myanimelist.net/anime/${f[3].slice(1)}`:sid(f[3])?"https://store.steampowered.com/app/"+sid(f[3]):T(f[3])==="kitap"?"https://www.goodreads.com/search?q="+encodeURIComponent((/^\?/.test(f[5]||"")?f[5].slice(1):f[0])+" "+f[4].split(" · ")[0]):/sarki|album/.test(T(f[3]))?"https://www.youtube.com/results?search_query="+encodeURIComponent(f[0]+" "+f[4].split(" · ")[0]):"https://en.wikipedia.org/w/index.php?search="+encodeURIComponent(/^s:/.test(f[5]||"s:")?f[0]:f[5]);
 function mark(){const w=S.win[S.year];$$("#grid .card").forEach(c=>c.classList.toggle("win",c.dataset.id===w));$("#ttl").textContent=w?FILM[w][0]:C.grp?"Bu turun birincisini seç":"Yılın en iyisini seç";$("#tl .on").classList.toggle("done",!!w)}
 const HOV=matchMedia("(hover:hover)").matches;
-$("#grid").addEventListener("pointerover",e=>{if(e.pointerType!=="mouse")return;const c=e.target.closest(".card");if(!c||c.contains(e.relatedTarget))return;hover(c.dataset.id,c);stage(c.dataset.id)});
-$("#grid").addEventListener("pointerout",e=>{if(e.pointerType!=="mouse")return;const c=e.target.closest(".card");if(c&&!c.contains(e.relatedTarget)&&!trans){stop();stage(S.win[S.year])}});
+$("#grid").addEventListener("pointerover",e=>{if(e.pointerType!=="mouse"||noHov())return;const c=e.target.closest(".card");if(!c||c.contains(e.relatedTarget))return;hover(c.dataset.id,c);stage(c.dataset.id)});
+$("#grid").addEventListener("pointerout",e=>{if(e.pointerType!=="mouse"||noHov())return;const c=e.target.closest(".card");if(c&&!c.contains(e.relatedTarget)&&!trans){stop();stage(S.win[S.year])}});
 let ptr="mouse";addEventListener("pointerdown",e=>{ptr=e.pointerType||"mouse"},true);
-const disarm=()=>$$(".arm").forEach(x=>x.classList.remove("arm"));
-const armTap=(el,id)=>{if(ptr==="mouse"||el.classList.contains("arm"))return false;disarm();el.classList.add("arm");stage(view==="year"?id:null);play(id,el);return true};
+/* Telefonda dokunulan kart öne gelir ve müziği çalar. Boşluğa dokununca müzik susar, kart yerine döner. */
+let fo=null,foR=null,tT=0;addEventListener("pointerdown",e=>{if(e.pointerType!=="mouse")tT=Date.now()},true);
+/* Dokunmanın ardından tarayıcının ürettiği sahte fare hareketi müziği açıp kapatmasın */
+const noHov=()=>!HOV||fo||Date.now()-tT<1200;
+const foDrop=()=>{if(!fo)return;const f=fo;fo=null;f.src.style.visibility="";f.el.remove()};
+const foFrom=(f,r)=>{const b=f.card.getBoundingClientRect();return`translate(${r.left+r.width/2-b.left-b.width/2}px,${r.top+r.height/2-b.top-b.height/2}px) scale(${r.width/b.width},${r.height/b.height})`};
+function openF(src,id,pick,txt,info){
+  foDrop();const e=document.createElement("div"),f=FILM[id];e.id="fo";
+  e.innerHTML=`<div class="dim"></div><div class="fw"><div class="fc"><span class="ph">${esc(f[0])}</span><img alt=""><div class="cap"><b>${esc(f[0])}</b><span>${esc(alt(id))}</span><small>${esc(info)}</small><div class="song"><div class="eq"><u></u><u></u><u></u></div><span></span></div></div></div><button class="btn gold">${txt}</button></div>`;
+  document.body.append(e);const me=fo={el:e,src,card:e.querySelector(".fc"),t:Date.now()};setImg(e.querySelector("img"),id);
+  const go=()=>{if(fo!==me||me.shut||Date.now()-me.t<450)return;pick(me)};
+  me.card.onclick=go;e.querySelector(".btn").onclick=go;e.onclick=x=>{if(!x.target.closest(".fc,.btn"))closeF()};e.addEventListener("touchmove",x=>x.preventDefault(),{passive:false});
+  me.card.animate([{transform:foFrom(me,src.getBoundingClientRect())},{transform:"none"}],{duration:420,easing:"cubic-bezier(.2,.9,.25,1)"});src.style.visibility="hidden";
+  e.querySelector(".dim").animate([{opacity:0},{opacity:1}],{duration:300});e.querySelector(".btn").animate([{opacity:0,transform:"translateY(24px)"},{opacity:1,transform:"none"}],{duration:300,delay:180,easing:"ease-out",fill:"backwards"});
+  if(view==="year")stage(id);play(id,me.card);
+}
+async function closeF(keep){
+  const f=fo;if(!f||f.shut)return;f.shut=true;if(!keep){stop();if(view==="year")stage(S.win[S.year])}
+  const o={duration:300,easing:"cubic-bezier(.4,0,.2,1)",fill:"forwards"},from=getComputedStyle(f.card).transform;f.card.getAnimations().forEach(a=>a.cancel());f.el.style.pointerEvents="none";
+  f.card.animate([{transform:from},{transform:foFrom(f,f.src.getBoundingClientRect())}],o);f.el.querySelector(".dim").animate([{opacity:1},{opacity:0}],o);f.el.querySelector(".btn").animate([{opacity:1},{opacity:0}],{duration:120,fill:"forwards"});
+  await wait(300);if(fo===f)foDrop();
+}
+const pickY=(c,id)=>{const off=S.win[S.year]===id;if(off)delete S.win[S.year];else S.win[S.year]=id;save();mark();if(!off)advance(id,c);return off};
+const focusY=(c,id)=>openF(c.querySelector("div.in"),id,async f=>{if(S.win[S.year]===id){pickY(c,id);return closeF()}foR=f.card.getBoundingClientRect();pickY(c,id)},S.win[S.year]===id?"Seçimi kaldır":"Seç",[FILM[id][4],pt(FILM[id])].filter(Boolean).join(" · "));
+const focusD=(el,k)=>{const id=el.dataset.f;openF(el.querySelector(".pw"),id,async()=>{await closeF(true);kill(k)},"Bu kazansın",[where(id),puan(FILM[id])].filter(Boolean).join(" · "))};
 $("#grid").onclick=e=>{const c=e.target.closest(".card");if(!c)return;const id=c.dataset.id;
   if(e.target.closest("[data-ed]"))return edit(id);
-  if(e.target.closest("[data-play]"))return cur===id&&!au.paused?stop():(stage(id),play(id,c));
-  if(e.target.closest("[data-win]")){if(armTap(c,id))return;disarm();const off=S.win[S.year]===id;if(off)delete S.win[S.year];else S.win[S.year]=id;save();mark();if(!off)advance(id,c)}};
+  if(e.target.closest("[data-play]"))return ptr!=="mouse"?focusY(c,id):cur===id&&!au.paused?stop():(stage(id),play(id,c));
+  if(e.target.closest("[data-win]")){if(ptr!=="mouse")return trans||focusY(c,id);pickY(c,id)}};
 /* Seçimden sonra: afiş ortaya uçar, perde kayar, sonraki yıl gelir. Tıklayınca hızlı geçer. */
 let trans=false;
 async function advance(id,card){
-  if(trans)return;trans=true;const y=S.year,nx=YEARS[YEARS.indexOf(y)+1],R=card.querySelector("button.in").getBoundingClientRect(),o=document.createElement("div");
+  if(trans)return;trans=true;foDrop();const y=S.year,nx=YEARS[YEARS.indexOf(y)+1],R=foR||card.querySelector("button.in").getBoundingClientRect(),o=document.createElement("div");
   o.id="tr";o.innerHTML=`<div class="dim"></div><div class="fly"><span class="ph">${esc(FILM[id][0])}</span>${GOOD[id]?`<img class="ok" alt="" src="${esc(GOOD[id])}">`:""}</div><div class="tx"><small>${C.grp?gname(y)+" birincisi":y+", "+C.one}</small><b>${esc(FILM[id][0])}</b></div><div class="wipe w1"></div><div class="wipe w2"></div><div class="wipe w3"><span${C.grp?' style="font-size:clamp(36px,8.4vw,150px)"':""}>${nx||"Final"}</span></div>`;
-  document.body.append(o);clearTimeout(hT);play(id,card);
+  foR=null;document.body.append(o);clearTimeout(hT);play(id,card);
   let skip;const sk=new Promise(k=>skip=k);o.onclick=()=>skip();const w=ms=>Promise.race([wait(ms),sk]);
   const H=innerHeight*.66,W=H/1.5<innerWidth*.8?H/1.5:innerWidth*.8,h=W*1.5,L=(innerWidth-W)/2,T=innerHeight*.06,f=o.querySelector(".fly"),px=(l,t,w,h)=>({left:l+"px",top:t+"px",width:w+"px",height:h+"px"});
   f.animate([px(R.left,R.top,R.width,R.height),px(L,T,W,h)],{duration:600,easing:"cubic-bezier(.2,.9,.2,1)",fill:"forwards"});
@@ -1442,7 +1470,7 @@ const at=()=>{const r=DM.r.length-1,m=DM.r[r].findIndex(x=>!x[2]);return[r,m]};
 const wins=id=>DM.log.filter(x=>x[0]===id).length;
 async function shout(h,ms,full){const s=$("#shout");s.innerHTML=h;s.className="shout"+(full?" full":"");void s.offsetWidth;s.classList.add("show");await wait(ms);s.className="shout"}
 async function duel(){
-  const[r,m]=at(),M=DM.r[r][m];lock=true;stop();loadMeta(M.slice(0,2));disarm();$("#dm").className="";$$(".shard").forEach(x=>x.remove());
+  const[r,m]=at(),M=DM.r[r][m];lock=true;stop();loadMeta(M.slice(0,2));$("#dm").className="";$$(".shard").forEach(x=>x.remove());
   $("#rn").textContent=rname(r);$("#rc").textContent=`Dövüş ${m+1} / ${DM.r[r].length}`;$("#dUndo").disabled=!DM.log.length;
   $$("#dm .side").forEach((el,k)=>{const id=M[k],f=FILM[id],n=wins(id),im=el.querySelector("img");el.dataset.f=id;el.setAttribute("aria-label",f[0]+" kazansın");setBg(el.querySelector("i"),id);el.querySelector(".ph").textContent=f[0];el.querySelector("h3").textContent=f[0];el.querySelector("p").textContent=where(id)+(puan(f)?" · "+puan(f):"")+(n?` · ${n} galibiyet`:"");im.style.visibility="";label(el,"");im.removeAttribute("src");setImg(im,id,()=>{if(!isF(id)&&el.dataset.f===id)setBg(el.querySelector("i"),id)});
     el.querySelector(".fig").animate([{translate:k?"70vw 0":"-70vw 0"},{translate:"0 0"}],{duration:420,easing:"cubic-bezier(.2,.9,.2,1)"})});
@@ -1451,7 +1479,7 @@ async function duel(){
   lock=false;
 }
 async function kill(k){
-  if(lock||view!=="dm")return;lock=true;const[r,m]=at(),M=DM.r[r][m],w=M[k],l=M[1-k],L=$$("#dm .side")[1-k],pw=L.querySelector(".pw");
+  if(lock||view!=="dm")return;lock=true;foDrop();const[r,m]=at(),M=DM.r[r][m],w=M[k],l=M[1-k],L=$$("#dm .side")[1-k],pw=L.querySelector(".pw");
   M[2]=w;DM.log.push([w,l,r]);
   $("#dm").className=k?"hb":"ha";$$(".hp s")[1-k].style.width="0";$(".flash").animate([{opacity:.9},{opacity:0}],{duration:300});$("#dm").classList.add("shake");
   const u=GOOD[l];pw.querySelector("img").style.visibility="hidden";
@@ -1467,11 +1495,11 @@ function undo(){if(lock||!DM.log.length)return;const[w,l,r]=DM.log.pop();DM.r.le
   const i=DM.r[r].indexOf(M),f=DM.r[r].findIndex(x=>!x[2]);if(f!==i)[DM.r[r][f],DM.r[r][i]]=[DM.r[r][i],DM.r[r][f]];go("dm");duel()}
 $("#bDm").onclick=()=>{if(!DM||DM.sig!==winners().join())newDM();if(DM.champ)return champ();nowR=-1;go("dm");duel()};
 $("#bDmNew").onclick=()=>{newDM();nowR=-1;go("dm");duel()};
-$$("#dm .side").forEach((el,k)=>{el.onclick=()=>{if(lock)return;if(armTap(el,el.dataset.f))return;disarm();kill(k)};
-  el.addEventListener("pointerenter",e=>{if(e.pointerType!=="mouse"||lock)return;$("#dm").className=k?"hb":"ha";hover(el.dataset.f,el)});
-  el.addEventListener("pointermove",e=>{if(e.pointerType==="mouse"&&!lock&&!$("#dm").classList.contains(k?"hb":"ha")){$("#dm").className=k?"hb":"ha";hover(el.dataset.f,el)}});
-  el.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse"&&!lock){$("#dm").className="";stop()}})});
-$$("[data-m]").forEach(b=>b.onclick=()=>{const el=$$("#dm .side")[b.dataset.m];cur===el.dataset.f?stop():play(el.dataset.f,el)});
+$$("#dm .side").forEach((el,k)=>{el.onclick=()=>{if(lock)return;ptr!=="mouse"?focusD(el,k):kill(k)};
+  el.addEventListener("pointerenter",e=>{if(e.pointerType!=="mouse"||lock||noHov())return;$("#dm").className=k?"hb":"ha";hover(el.dataset.f,el)});
+  el.addEventListener("pointermove",e=>{if(e.pointerType==="mouse"&&!noHov()&&!lock&&!$("#dm").classList.contains(k?"hb":"ha")){$("#dm").className=k?"hb":"ha";hover(el.dataset.f,el)}});
+  el.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse"&&!noHov()&&!lock){$("#dm").className="";stop()}})});
+$$("[data-m]").forEach(b=>b.onclick=()=>{const el=$$("#dm .side")[b.dataset.m];if(ptr!=="mouse")return lock||focusD(el,+b.dataset.m);cur===el.dataset.f?stop():play(el.dataset.f,el)});
 $("#dUndo").onclick=undo;
 
 /* ---------- ŞAMPİYON ---------- */
