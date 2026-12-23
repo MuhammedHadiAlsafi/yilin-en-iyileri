@@ -32,3 +32,6 @@ Kurallar şunu engellemez: birinin çok sayıda misafir hesabı açması. Bunun 
 4. aşama dikkat: `db` listesi değişince kategorilerin yeri değişir. Eklemeden önce eski veriler taşınmalı.
 
 `kick.html` ortak oylara katılmaz: orada seçimi sohbet yapar, tek kişinin oyu sayılmaz.
+
+## Kütüphanem
+Kaydedilenler önce cihazda durur; ortak sunucu açılınca `lib/{hesap}/{öğe}` altına da yazılır (`s`: 1 listede, 2 bitti, 0 çıkarıldı; `t`: değişiklik zamanı). İki cihaz aynı hesaba girince en son değişiklik geçerli olur. Kütüphaneyi yalnızca sahibi okuyup yazabilir; bunun için `database.rules.json` dosyasının son hâli kullanılmalı.
