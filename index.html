@@ -221,6 +221,38 @@ img.ok{opacity:1!important}
 .path img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
 .toast{position:fixed;left:50%;top:18px;transform:translateX(-50%);background:#fff;color:#0a0a0c;font-weight:700;border-radius:12px;padding:12px 20px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:70;max-width:92vw}
 .toast.show{opacity:1}
+#vOda{min-height:100vh;padding:22px 26px 32px;--acc:#fff;display:flex;flex-direction:column}
+#vOda[hidden]{display:none}
+.odk{display:grid;grid-template-columns:1fr 1fr;gap:14px;flex:1;align-content:center;max-width:1100px;width:100%;margin:0 auto}
+.odk>div{padding:34px;border-radius:20px;background:var(--s1);display:flex;flex-direction:column;gap:14px}.odk h3{font:900 32px/1.1 var(--D)}.odk p{color:#d6d6dc;font-weight:600;font-size:17px}
+.odk .ad{grid-column:1/-1;flex-direction:row;align-items:center;flex-wrap:wrap}.odk label{font-weight:800;font-size:18px}
+#vOda input{min-height:56px;padding:0 18px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:#fff;font:700 20px var(--T);min-width:0;flex:1}
+#vOda input#odC{font:900 30px var(--D);letter-spacing:.22em;text-transform:uppercase}#vOda .btn.bu{min-height:56px;font-size:18px;border-radius:14px}
+.odh{color:#ffb9b0;font-weight:700}
+.odl{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);gap:16px;flex:1;min-height:0}
+.odp{background:var(--s1);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.odp h3{font:800 20px/1.2 var(--D)}
+.kod{font:900 clamp(44px,5vw,76px)/1 var(--D);letter-spacing:.08em}
+.odch{display:flex;flex-wrap:wrap;gap:8px}.odch button{min-height:44px;padding:0 16px;border-radius:12px;background:var(--s2);color:#fff;font:700 16px var(--T)}.odch button.on{background:#fff;color:#0a0a0c}
+.odch.g button{background:none;box-shadow:inset 0 0 0 1.5px var(--line);font-weight:800}.odch.g button.on{background:var(--gc,#fff);box-shadow:none}
+.ods{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;align-items:center;font-weight:700}
+.kisi{display:flex;flex-wrap:wrap;gap:8px}.kisi span{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 13px;border-radius:10px;background:var(--s2);font-weight:700;font-size:15px}.kisi span.ok{background:#fff;color:#0a0a0c}.kisi span.yok{opacity:.4}
+.odu{display:flex;align-items:center;gap:10px 18px;flex-wrap:wrap;margin-bottom:14px}.odu h2{font:900 clamp(22px,2.4vw,38px)/1.1 var(--D);letter-spacing:-.02em;flex:1 1 260px}.odu h2 small{display:block;font:700 16px var(--T);letter-spacing:0;color:#d6d6dc;margin-top:4px}
+.odu .sn{font:900 38px/1 var(--D);min-width:1.8em;text-align:right;font-variant-numeric:tabular-nums}.odu .sn.az{color:#ff5a3c}
+#odG{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;flex:1;margin-top:14px}
+#odG .h{aspect-ratio:auto;height:calc((100vh - 232px)/2);min-height:220px;cursor:pointer}#odG .h>div,#odF .h>div{z-index:1;font-size:18px;line-height:1.2;pointer-events:none}#odG .h small{display:block;font-size:14px;opacity:.8;margin-top:3px;font-weight:600}
+#odG button.go{position:absolute;inset:0;z-index:2;width:100%;height:100%}
+#odG .h.sec{box-shadow:0 0 0 5px #fff}#odG .h.sec::after{content:"Senin seçimin";position:absolute;left:10px;top:10px;z-index:3;padding:7px 11px;border-radius:10px;background:#fff;color:#0a0a0c;font-weight:800;font-size:14px}
+#odG.son .h{cursor:default}#odG.son .h img.ok{filter:brightness(.42) saturate(.6)}#odG.son .h.bir img.ok{filter:none}#odG.son .h.bir{box-shadow:0 0 0 5px var(--acc)}#odG.son .h.sec::after{content:none}
+#odG .yz{position:absolute;left:12px;top:10px;z-index:3;font:900 38px/1 var(--D);text-shadow:0 2px 14px #000a;pointer-events:none}#odG .kim{display:block;font-size:14px;font-weight:700;margin-top:6px;color:#fff}
+#odF{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin-top:16px}#odF .h strong{font:700 14px/1.3 var(--T);opacity:.8}
+.uyum{display:flex;gap:12px;flex-wrap:wrap}.uyum div{flex:1 1 260px;padding:22px;border-radius:18px;background:var(--s1);font-weight:700;font-size:17px}.uyum b{display:block;font:900 28px/1.15 var(--D);margin-top:6px}
+@media(max-width:900px){#vOda{padding:14px 12px 28px}.odk{grid-template-columns:1fr;align-content:start}.odk>div{padding:20px}.odk .ad label{width:100%}.odl{grid-template-columns:1fr}.odl .odp:last-child{order:-1}.odp{padding:16px}#odG{grid-template-columns:1fr 1fr}#odG .h{height:auto;aspect-ratio:2/3;min-height:0}#odG .h>div,#odF .h>div{font-size:16px}#odF{grid-template-columns:1fr 1fr}.odu{position:sticky;top:0;z-index:6;background:#0a0a0cf2;margin:-14px -12px 8px;padding:10px 12px}.odu h2{flex:1 1 150px;font-size:20px}.odu .sn{font-size:30px}}
+.h div .song,.h div .eq,.h div .eq u{position:static;padding:0;background:none}.h div .eq u{background:var(--acc)}#odG .h .song.show,#odF .h .song.show,#lG .h .song.show{margin-top:5px}
+#odF .h>div{padding-right:62px}.odl{flex:none;align-items:start}.odp .ods{margin-top:8px!important}
+@media(min-width:901px){#odG .h small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+@media(max-width:900px){.ods{grid-template-columns:1fr;gap:8px}.ods .odch{margin-bottom:8px}.odu .btn#odN2{order:5;flex:1}}
+
 .lb{position:absolute;right:10px;bottom:12px;z-index:4;width:44px;height:44px;border-radius:50%;background:#0a0a0cd9;color:#fff;display:grid;place-items:center;transition:transform .25s cubic-bezier(.2,1.6,.4,1),background .2s}
 .lb svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
 .lb:hover{background:#fff;color:#0a0a0c;transform:scale(1.1)}.lb.on{background:var(--acc);color:#0a0a0c}.lb.on svg.bm{fill:currentColor}.lb.pop{animation:pop .4s cubic-bezier(.2,1.6,.4,1)}
@@ -277,7 +309,7 @@ img.ok{opacity:1!important}
 <div class="stage"><i></i><i></i></div>
 
 <section id="vHome" hidden>
-  <div class="rail"><div class="brand">Yılın En İyileri</div><nav class="nav" id="nav"></nav><div class="btns"><button class="btn" id="bRnd">Şansıma seç</button><button class="btn" id="bLib">Kütüphanem</button><button class="btn" id="bOy">Oylarım</button><button class="btn sq" data-mute title="Sesi aç/kapat (M)" aria-label="Sesi aç veya kapat"></button><button class="btn sq" data-fs title="Tam ekran (F)" aria-label="Tam ekran"></button></div></div>
+  <div class="rail"><div class="brand">Yılın En İyileri</div><nav class="nav" id="nav"></nav><div class="btns"><button class="btn" id="bRnd">Şansıma seç</button><button class="btn" id="bOda">Oda kur</button><button class="btn" id="bLib">Kütüphanem</button><button class="btn" id="bOy">Oylarım</button><button class="btn sq" data-mute title="Sesi aç/kapat (M)" aria-label="Sesi aç veya kapat"></button><button class="btn sq" data-fs title="Tam ekran (F)" aria-label="Tam ekran"></button></div></div>
   <div class="subs" id="pan"></div>
 </section>
 
@@ -286,6 +318,8 @@ img.ok{opacity:1!important}
   <div class="ltab" id="lT" role="group" aria-label="Tür"></div><div class="ltab sm" id="lD" role="group" aria-label="Durum"></div>
   <div class="hall" id="lG"></div>
 </section>
+
+<section id="vOda" hidden></section>
 
 <section id="vYear" hidden>
   <div class="top">
@@ -2849,14 +2883,14 @@ $("#pan").addEventListener("pointerover",e=>{const b=e.target.closest(".pn[data-
 $("#bRnd").onclick=()=>{const L=MAIN.flatMap(m=>m[2]).filter(k=>k!=="direk"),k=L[Math.random()*L.length|0],w=(LS.get(sk(k),{win:{}})||{}).win||{},Y=Object.keys(ALL[k]),E=Y.filter(y=>!w[y]),P=E.length?E:Y;openCat(k);show(P[Math.random()*P.length|0]);toast(CATS[k].ad)};
 $$("[data-home]").forEach(b=>b.onclick=home);
 /* Geri: her ekranda bir önceki ekrana */
-function back(){const m=$(".modal.show");if(m){m.classList.remove("show");au.pause();cur=null;return}if(fo)return closeF();if(trans)return;if(view==="lib")return home();if(view==="ch"||view==="dm")results();else if(view==="res"&&K!=="arena")show(S.year);else if(view!=="home")home()}
+function back(){const m=$(".modal.show");if(m){m.classList.remove("show");au.pause();cur=null;return}if(fo)return closeF();if(trans)return;if(view==="lib")return home();if(view==="oda")return odGeri();if(view==="ch"||view==="dm")results();else if(view==="res"&&K!=="arena")show(S.year);else if(view!=="home")home()}
 $$("[data-back]").forEach(b=>b.onclick=back);
 let trap=false;const arm=()=>{if(!trap){try{history.pushState({y:1},"");trap=true}catch(e){}}};
 addEventListener("popstate",()=>{trap=false;if(view!=="home"){back();if(view!=="home")arm()}});
 
 /* ---------- YIL EKRANI ---------- */
 let view="home";
-function go(v){foDrop();view=v;if(v!=="home")arm();stop();$("#vHome").hidden=v!=="home";$("#vYear").hidden=v!=="year";$("#vRes").hidden=v!=="res";$("#dm").hidden=v!=="dm";$("#ch").hidden=v!=="ch";$("#vLib").hidden=v!=="lib";cancelAnimationFrame(cfR);if(v!=="year")clearInterval(pfT);scrollTo(0,0)}
+function go(v){foDrop();view=v;if(v!=="home")arm();stop();$("#vHome").hidden=v!=="home";$("#vYear").hidden=v!=="year";$("#vRes").hidden=v!=="res";$("#dm").hidden=v!=="dm";$("#ch").hidden=v!=="ch";$("#vLib").hidden=v!=="lib";$("#vOda").hidden=v!=="oda";cancelAnimationFrame(cfR);if(v!=="year")clearInterval(pfT);scrollTo(0,0)}
 function show(y){
   S.year=y=String(y);save();go("year");
   $("#tl").innerHTML=YEARS.map(x=>`<button class="tl${S.win[x]?" done":""}${x===y?" on":""}" data-y="${x}">${x}</button>`).join("");
@@ -3103,6 +3137,105 @@ $("#lG").addEventListener("pointerover",e=>{const c=e.target.closest(".h");if(e.
 $("#lG").addEventListener("pointerout",e=>{const c=e.target.closest(".h");if(e.pointerType==="mouse"&&!noHov()&&c&&!c.contains(e.relatedTarget))stop()});
 $("#lCopy").onclick=()=>{const A=lKume(lDur).filter(i=>lTab==="hepsi"||lTur(i)===lTab);A.length?copy(A.map(i=>`${FILM[i][0]}${/kitap|sarki|album/.test(T(i))?" - "+FILM[i][4].split(" · ")[0]:""}`).join("\n"),"Liste kopyalandı"):toast("Bu listede bir şey yok")};
 
+/* ---------- ODA ---------- Arkadaşlar kodla katılır, aynı kartlar herkese aynı anda gelir. Odayı kuranın sayfası sayımı yapar; tarayıcılar birbirine PeerJS ile bağlanır. */
+const OGEC=s=>new Promise(z=>setTimeout(z,s)),ODA_ON="yiniyi-oda-",OSES={get(k){try{return JSON.parse(sessionStorage.getItem(k))}catch(e){return null}},set(k,v){try{v==null?sessionStorage.removeItem(k):sessionStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const oRast=(n,h)=>Array.from(crypto.getRandomValues(new Uint8Array(n)),b=>h[b%h.length]).join("");
+let od=null,odCik=0,odTm,odGr=0;
+const ben=(()=>{const p=OSES.get("oda_ben")||oRast(12,"abcdefghijklmnopqrstuvwxyz0123456789");OSES.set("oda_ben",p);return p})();
+const odNoms=(k,y)=>ALL[k][y].g.slice(0,10).map(f=>f[3]),odAd=s=>String(s||"").replace(/\s+/g," ").trim().slice(0,16);
+const odGrup=()=>MAIN.map(m=>[m[0],m[1],m[2].filter(k=>k!=="direk"&&ALL[k])]).filter(m=>m[2].length);
+const peerYukle=()=>window.Peer?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement("script");s.src="peerjs.min.js";s.onload=ok;s.onerror=()=>{s.remove();no(Error("yok"))};document.head.append(s)});
+function odAc(kod){go("oda");if(od)return odCiz(true);odGiris(kod||"")}
+function odGiris(kod,hata){
+  $("#vOda").innerHTML=`<div class="rh"><button class="btn back" id="odB">${OKG}Geri</button><h2>Arkadaşlarınla oyna</h2></div><div class="odk"><div class="ad"><label for="odN">Adın</label><input id="odN" maxlength="16" autocomplete="off" placeholder="Odada görünecek ad"></div><div><h3>Oda kur</h3><p>Kategorileri sen seçersin, istediğin kadar ekleyebilirsin. Kodu arkadaşlarına gönder.</p><button class="btn gold bu" id="odK" style="margin-top:auto">Oda kur</button></div><div><h3>Odaya katıl</h3><label for="odC" style="font-size:16px">5 harfli oda kodu</label><input id="odC" maxlength="5" autocapitalize="characters" autocomplete="off" spellcheck="false"><button class="btn gold bu" id="odJ">Katıl</button></div></div><p class="odh" id="odH" role="alert">${esc(hata||"")}</p>`;
+  $("#odN").value=LS.get("oda_ad","");$("#odC").value=kod;$("#odB").onclick=back;
+  const ad=()=>{const a=odAd($("#odN").value);if(!a){$("#odH").textContent="Önce adını yaz.";$("#odN").focus();return null}LS.set("oda_ad",a);return a};
+  $("#odK").onclick=()=>{const a=ad();if(a)odKur(a)};
+  $("#odJ").onclick=()=>{const c=$("#odC").value.toUpperCase().replace(/[^A-Z0-9]/g,"");if(c.length!==5){$("#odH").textContent="Oda kodu 5 harf olmalı.";return}const a=ad();if(a)odKatil(c,a)};
+  $("#odC").onkeydown=$("#odN").onkeydown=e=>{if(e.key==="Enter"&&$("#odC").value)$("#odJ").click()}}
+const OKG='<svg viewBox="0 0 24 24"><path d="M19 12H5M11 5l-7 7 7 7"/></svg>';
+const odBekle=m=>{const h=$("#odH");if(h)h.textContent=m;$$("#odK,#odJ").forEach(b=>b.disabled=!!m)};
+function odHata(e){return e&&e.type==="peer-unavailable"?"Bu kodla açık bir oda yok. Kodu kontrol et.":e&&e.type==="browser-incompatible"?"Bu tarayıcı oda bağlantısını desteklemiyor.":"Bağlanılamadı. İnternetini kontrol edip yeniden dene."}
+/* --- odayı kuran --- */
+async function odKur(ad,eski){
+  odBekle("Oda açılıyor…");try{await peerYukle()}catch(e){odBekle("");return odGiris("",odHata())}
+  const kod=eski?eski.kod:oRast(5,"ABCDEFGHJKLMNPRSTUVYZ23456789");let den=0;
+  const ac=()=>{const p=new Peer(ODA_ON+kod);let hazir=false;
+    p.on("open",()=>{if(hazir)return;hazir=true;od={ev:true,kod,p,ad,bag:new Map(),d:eski?eski.d:{faz:"lobi",set:{k:[],tur:5,sn:30,hak:1},oyn:{[ben]:{ad,on:1}},gec:[]},oy:eski?eski.oy:{},ta:eski?eski.ta:[]};if(eski){for(const i in od.d.oyn)od.d.oyn[i].on=i===ben?1:0;if(od.d.faz==="oy")od.d.bit=od.d.set.sn?Date.now()+od.d.set.sn*1000:0;if(od.d.faz==="sonuc")od.d.bit=Date.now()+8000}go("oda");odYay();clearInterval(odTm);odTm=setInterval(odTik,250)});
+    p.on("connection",c=>odGelen(c));p.on("disconnected",()=>{if(od&&od.p===p&&!p.destroyed)setTimeout(()=>{try{p.reconnect()}catch(e){}},1500)});
+    p.on("error",e=>{if(hazir)return;p.destroy();if(e.type==="unavailable-id"&&eski&&den++<8)return setTimeout(ac,2500);OSES.set("oda_ev",null);odBekle("");odGiris("",odHata(e))})};ac()}
+function odGelen(c){let kim=null,say=0,t0=Date.now();
+  c.on("data",m=>{if(!od||!od.ev||!m||typeof m!=="object")return;c.son=Date.now();if(m.t==="at")return;if(Date.now()-t0>5000){t0=Date.now();say=0}if(++say>60)return;const D=od.d;
+    if(m.t==="gir"&&!kim){const i=String(m.kim||"").replace(/[^a-z0-9]/g,"").slice(0,12),a=odAd(m.ad);if(i.length<12||!a||i===ben)return c.close();if(!D.oyn[i]&&Object.keys(D.oyn).length>=30){c.send({t:"red",m:"Oda dolu, en fazla 30 kişi olabilir."});return setTimeout(()=>c.close(),500)}
+      kim=i;const o=od.bag.get(i);if(o&&o!==c)try{o.close()}catch(e){}od.bag.set(i,c);const say2=Object.entries(D.oyn).filter(([x,v])=>x!==i&&v.ad===a).length;D.oyn[i]={ad:say2?odAd(a.slice(0,13))+" "+(say2+1):a,on:1};odYay()}
+    else if(kim&&m.t==="oy")odOyAl(kim,m)
+    else if(kim&&m.t==="cik")c.close()});
+  const bit=()=>{if(!od||!od.ev||!kim||od.bag.get(kim)!==c)return;od.bag.delete(kim);if(od.d.faz==="lobi")delete od.d.oyn[kim];else od.d.oyn[kim].on=0;odYay()};c.on("close",bit);c.on("error",bit)}
+function odOyAl(i,m){const D=od.d;if(D.faz!=="oy"||m.i!==D.i||!Array.isArray(m.ids))return;const[k,y]=D.q[D.i],N=odNoms(k,y),ids=[...new Set(m.ids)].filter(x=>N.includes(x)).slice(0,D.set.hak);od.oy[i]=ids;D.tam=D.tam.filter(x=>x!==i);if(ids.length&&(ids.length>=D.set.hak||m.tam))D.tam.push(i);odYay()}
+/* herkese durum: oylama bitmeden kimin ne seçtiği gönderilmez */
+function odYay(){const D=od.d,p={t:"durum",kod:od.kod,ev:ben,...D,kalan:D.bit?Math.max(0,D.bit-Date.now()):0};delete p.bit;for(const[i,c]of od.bag)if(c.open)try{c.send({...p,oyum:od.oy[i]||[]})}catch(e){}
+  OSES.set("oda_ev",{kod:od.kod,ad:od.ad,d:D,oy:od.oy,ta:od.ta,z:Date.now()});odAl({...p,oyum:od.oy[ben]||[]})}
+function odBasla(){const D=od.d,s=D.set;D.q=[];for(const k of s.k){let Y=yk(ALL[k]);if(s.tur&&Y.length>s.tur){const h=[...Y];for(let i=h.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[h[i],h[j]]=[h[j],h[i]]}const x=new Set(h.slice(0,s.tur));Y=Y.filter(y=>x.has(y))}D.q.push(...Y.map(y=>[k,y]))}
+  D.gec=[];od.ta=[];D.i=-1;odTur()}
+function odTur(){const D=od.d;D.i++;od.oy={};D.tam=[];D.son=null;if(D.i>=D.q.length){D.faz="son";D.bit=0;D.uy=odUyum();for(const i in D.oyn)if(!D.oyn[i].on)delete D.oyn[i];return odYay()}D.faz="oy";od.hz=0;D.bit=D.set.sn?Date.now()+D.set.sn*1000+800:0;odYay()}
+function odSay(){const D=od.d,[k,y]=D.q[D.i],N=odNoms(k,y),s={};let n=0;for(const i in od.oy)for(const x of od.oy[i]){(s[x]=s[x]||[]).push(i);n++}
+  /* eşitlikte soru sorulmaz: listede üstte olan (puanı yüksek) kazanır */
+  const b=n?N.reduce((a,x)=>(s[x]||[]).length>(s[a]||[]).length?x:a,N[0]):null;D.son={s,n:Object.values(od.oy).filter(v=>v.length).length,b};if(b)D.gec.push({k,y,id:b,yz:Math.round(s[b].length/D.son.n*100)});od.ta.push({...od.oy});D.faz="sonuc";D.bit=Date.now()+9000;odYay()}
+function odUyum(){const D=od.d,I=Object.keys(D.oyn),tek={};let en=null;for(let a=0;a<I.length;a++)for(let b=a+1;b<I.length;b++){let o=0,n=0;for(const t of od.ta){const x=t[I[a]]||[],y=t[I[b]]||[];if(x.length&&y.length){n++;if(x.some(z=>y.includes(z)))o++}}if(n>1&&(!en||o/n>en.y))en={a:D.oyn[I[a]].ad,b:D.oyn[I[b]].ad,y:o/n}}
+  D.gec.forEach(g=>{const t=od.ta.find((_,i)=>D.q[i][0]===g.k&&D.q[i][1]===g.y);for(const i in t)if(t[i].includes(g.id))tek[i]=(tek[i]||0)+1});const u=Object.entries(tek).filter(e=>D.oyn[e[0]]).sort((a,b)=>b[1]-a[1])[0];return{ik:en&&en.y>0?[en.a,en.b,Math.round(en.y*100)]:null,ta:u&&I.length>1?[D.oyn[u[0]].ad,u[1]]:null}}
+function odTik(){if(!od)return;const z=Date.now();
+  /* canlılık: 3 saniyede bir işaret; ses gelmezse bağlantı kopmuş sayılır */
+  if(!od.at||z-od.at>3000){const ara=od.at?z-od.at:0;od.at=z;if(od.ev){for(const[i,c]of od.bag){if(!ara||ara>9000)c.son=z;if(c.open)try{c.send({t:"at"})}catch(e){}if(z-(c.son||z)>16000){od.bag.delete(i);try{c.close()}catch(e){}if(od.d.faz==="lobi")delete od.d.oyn[i];else if(od.d.oyn[i])od.d.oyn[i].on=0;odYay()}}}else{if(!ara||ara>9000)od.son=z;if(od.c&&od.c.open)try{od.c.send({t:"at"})}catch(e){}if(od.son&&z-od.son>10000&&od.kop){od.son=z;od.kop()}}}
+  if(od.ev){const D=od.d,A=Object.keys(D.oyn).filter(i=>D.oyn[i].on);if(D.faz==="oy"){const h=A.length&&A.every(i=>D.tam.includes(i));od.hz=h?od.hz||Date.now():0;if(od.hz&&Date.now()-od.hz>900||D.bit&&Date.now()>D.bit)return odSay()}else if(D.faz==="sonuc"&&!od.dur&&Date.now()>D.bit)return odTur()}
+  const e=$("#odS");if(e&&od.v){const k=od.bit?Math.max(0,Math.ceil((od.bit-Date.now())/1000)):null;e.textContent=k==null?"":k;e.classList.toggle("az",k!=null&&k<=5&&od.v.faz==="oy")}}
+/* --- katılan --- */
+async function odKatil(kod,ad,yine){
+  if(!yine)odBekle("Odaya bağlanılıyor…");try{await peerYukle()}catch(e){odBekle("");return odGiris(kod,odHata())}
+  const o=od=yine||{kod,ad,den:0};if(o.p)o.p.destroy();const p=o.p=new Peer();let oldu=false;const kop=e=>{if(od!==o||o.p!==p)return;clearTimeout(sure);
+    if(o.v&&o.den++<12){odDurum("Bağlantı koptu, yeniden bağlanılıyor…");p.destroy();return setTimeout(()=>od===o&&odKatil(kod,ad,o),2500)}p.destroy();const s=o.v;od=null;clearInterval(odTm);if(view==="oda"){stop();foDrop();odGiris(s?"":kod,s?"Oda kapandı.":odHata(e))}},sure=setTimeout(()=>oldu||kop(),15000);
+  o.kop=kop;p.on("error",kop);p.on("open",()=>{const c=o.c=p.connect(ODA_ON+kod,{reliable:true});c.on("open",()=>{clearTimeout(sure);c.send({t:"gir",kim:ben,ad})});c.on("close",()=>kop());
+    c.on("data",m=>{if(od!==o||!m)return;o.son=Date.now();if(m.t==="red"){od=null;clearInterval(odTm);p.destroy();stop();foDrop();return view==="oda"&&odGiris("",m.m)}if(m.t!=="durum")return;if(!oldu){oldu=true;o.den=0;odDurum("");clearInterval(odTm);odTm=setInterval(odTik,250)}
+      if(m.i>=0&&m.q&&m.q.some(([k,y])=>!ALL[k]||!ALL[k][y])){od=null;p.destroy();return odGiris("","Sayfanın sürümü eski. Sayfayı yenileyip tekrar katıl.")}odAl(m)})})}
+function odDurum(m){const e=$("#odD");if(e){e.textContent=m;e.hidden=!m}}
+/* --- ekran --- */
+function odAl(v){const e=od.v;od.v=v;od.bit=v.kalan?Date.now()+v.kalan:0;const yeni=!e||e.faz!==v.faz||e.i!==v.i;if(yeni)od.sec=v.oyum||[];if(view==="oda")odCiz(yeni)}
+const odKisi=v=>Object.entries(v.oyn).map(([i,o])=>`<span class="${v.faz==="oy"&&v.tam.includes(i)?"ok":""}${o.on?"":" yok"}">${esc(o.ad)}${i===v.ev?" (kurucu)":i===ben?" (sen)":""}${v.faz==="oy"&&v.tam.includes(i)?" ✓":""}</span>`).join("");
+const odLink=()=>location.href.split(/[?#]/)[0]+"?oda="+od.kod;
+function odCiz(yeni){const v=od.v,E=$("#vOda");if(!v)return;
+  if(v.faz==="lobi")return odLobi(v,yeni);
+  if(!yeni&&$("#odG")){const k=$("#odKi");if(k)k.innerHTML=odKisi(v);return odSecim()}
+  stop();foDrop();
+  if(v.faz==="son"){document.documentElement.style.setProperty("--acc","#fff");
+    E.innerHTML=`<div class="rh"><button class="btn back" id="odB">${OKG}Odadan çık</button><h2>Odanın birincileri</h2><div class="btns"><button class="btn" id="odCp">Listeyi kopyala</button>${od.ev?'<button class="btn gold" id="odY">Yeni oyun</button>':""}</div></div><p class="odh" id="odD" hidden></p><div class="uyum">${v.uy&&v.uy.ik?`<div>En uyumlu ikili<b>${esc(v.uy.ik[0])} ve ${esc(v.uy.ik[1])}, %${v.uy.ik[2]|0}</b></div>`:""}${v.uy&&v.uy.ta?`<div>Odanın nabzını tutan<b>${esc(v.uy.ta[0])}, ${v.uy.ta[1]|0} birinciyi bildi</b></div>`:""}</div><div id="odF">${v.gec.map(g=>FILM[g.id]?`<div class="h" data-id="${g.id}"><span class="ph">${esc(FILM[g.id][0])}</span><img alt=""><div><strong>${esc(CATS[g.k].ad)} · ${esc(g.y)} · %${g.yz|0}</strong>${esc(FILM[g.id][0])}<div class="song"><div class="eq"><u></u><u></u><u></u></div><span></span></div></div><button class="lb" data-lb="${g.id}">${BM}</button></div>`:"").join("")||'<div class="lbos"><b>Kimse oy vermedi</b>Yeni bir oyunda tekrar deneyin.</div>'}</div>`;
+    $("#odB").onclick=back;$$("#odF [data-lb]").forEach(b=>{lDug(b,b.dataset.lb);b.onclick=e=>{e.stopPropagation();lDegis(b.dataset.lb,b)}});$("#odCp").onclick=()=>copy(v.gec.map(g=>`${CATS[g.k].ad} ${g.y}: ${FILM[g.id][0]} (%${g.yz})`).join("\n"),"Liste kopyalandı");if(od.ev)$("#odY").onclick=()=>{od.d.faz="lobi";od.d.gec=[];od.d.bit=0;delete od.d.q;od.d.i=-1;odYay()};
+    const I=[...new Set(v.gec.map(g=>g.id))];I.forEach(i=>paint(i));for(let i=0;i<I.length;i+=40)loadMeta(I.slice(i,i+40));return}
+  const[k,y]=v.q[v.i],N=odNoms(k,y),son=v.faz==="sonuc",s=v.son&&v.son.s||{};document.documentElement.style.setProperty("--acc",accOf(k));
+  E.innerHTML=`<div class="odu"><button class="btn back" id="odB">${OKG}Çık</button><h2>${esc(CATS[k].ad)} · ${esc(y)}<small>Tur ${v.i+1} / ${v.q.length}${son?v.son.b?` · Birinci: ${esc(FILM[v.son.b][0])}`:" · Kimse oy vermedi":v.set.hak>1?` · en fazla ${v.set.hak} seçim`:""}</small></h2><span class="sn" id="odS" role="timer"></span>${!son&&v.set.hak>1?'<button class="btn gold" id="odHz">Hazırım</button>':""}${od.ev?`<button class="btn" id="odN2">${son?"Sıradaki":"Oylamayı bitir"}</button>`:""}<button class="btn sq" data-mute aria-label="Sesi aç veya kapat" title="Sesi aç/kapat (M)"></button></div><p class="odh" id="odD" hidden></p><div class="kisi" id="odKi">${odKisi(v)}</div>
+  <div id="odG" class="${son?"son":""}">${N.map(id=>{const f=FILM[id]||ALL[k][y].g.find(g=>g[3]===id),w=s[id]||[];return`<div class="h${son&&v.son.b===id?" bir":""}" data-id="${id}"><span class="ph">${esc(f[0])}</span><img alt="">${son&&w.length?`<span class="yz">%${Math.round(w.length/v.son.n*100)}</span>`:""}<button class="go" data-ac="${id}" aria-label="${esc(f[0])}"></button><div>${esc(f[0])}<small>${esc(f[4])}</small>${w.length?`<span class="kim">${w.map(i=>v.oyn[i]?esc(v.oyn[i].ad):"").filter(Boolean).join(", ")}</span>`:""}<div class="song"><div class="eq"><u></u><u></u><u></u></div><span></span></div></div></div>`}).join("")}</div>`;
+  $("#odB").onclick=back;$("#vOda [data-mute]").onclick=mute;volUI();if($("#odHz"))$("#odHz").onclick=()=>{if(!od.sec.length)return toast("Önce bir seçim yap");odGonder(true)};if(od.ev)$("#odN2").onclick=()=>od.d.faz==="oy"?odSay():odTur();
+  N.forEach(i=>paint(i));loadMeta(N);scrollTo(0,0);odSecim();
+  if(son&&v.son.b&&HOV&&!V.m){const h=$(`#odG [data-id="${v.son.b}"]`);if(h)play(v.son.b,h)}}
+function odSecim(){$$("#odG .h").forEach(h=>h.classList.toggle("sec",od.sec.includes(h.dataset.id)))}
+function odGonder(tam){const m={t:"oy",i:od.v.i,ids:od.sec,tam:!!tam};if(od.ev)odOyAl(ben,m);else if(od.c&&od.c.open)od.c.send(m)}
+function odSecTik(id){const h=od.v.set.hak,v=od.sec.includes(id);if(v)od.sec=od.sec.filter(x=>x!==id);else if(h===1)od.sec=[id];else if(od.sec.length>=h)return toast(`En fazla ${h} seçim yapabilirsin`);else od.sec=[...od.sec,id];odSecim();odGonder()}
+function odLobi(v,yeni){const s=v.set,E=$("#vOda"),top=s.k.reduce((a,k)=>a+Math.min(s.tur||999,Object.keys(ALL[k]).length),0);document.documentElement.style.setProperty("--acc","#fff");
+  if(!yeni&&$("#odKi")&&!od.ev){$("#odKi").innerHTML=odKisi(v);$("#odKt").innerHTML=odKatMetin(s);return}const sc=scrollY,G=odGrup(),sec=(a,L,x)=>`<span>${a}</span><div class="odch" data-a="${x}">${L.map(([n,t])=>`<button data-n="${n}" class="${s[x]===n?"on":""}" aria-pressed="${s[x]===n}">${t}</button>`).join("")}</div>`;
+  E.innerHTML=`<div class="rh"><button class="btn back" id="odB">${OKG}Odadan çık</button><h2>${od.ev?"Oyunu hazırla":"Kurucu oyunu hazırlıyor"}</h2></div><p class="odh" id="odD" hidden></p><div class="odl"><div class="odp">${od.ev?`<h3>Kategoriler, istediğin kadar seç</h3><div class="odch g" id="odGr">${G.map((m,i)=>`<button data-g="${i}" style="--gc:${m[1]}" class="${i===odGr?"on":""}" aria-pressed="${i===odGr}">${m[0]}${m[2].some(k=>s.k.includes(k))?" ("+m[2].filter(k=>s.k.includes(k)).length+")":""}</button>`).join("")}</div><div class="odch" id="odKa">${G[odGr][2].map(k=>`<button data-k="${k}" class="${s.k.includes(k)?"on":""}" aria-pressed="${s.k.includes(k)}">${CATS[k].ad}</button>`).join("")}</div><div class="ods" style="margin-top:auto">${sec("Kategori başına tur",[[3,"3"],[5,"5"],[10,"10"],[0,"Hepsi"]],"tur")}${sec("Tur süresi",[[15,"15 sn"],[30,"30 sn"],[60,"60 sn"],[0,"Süresiz"]],"sn")}${sec("Kişi başı seçim",[[1,"1"],[2,"2"],[3,"3"]],"hak")}</div>`:`<h3>Oynanacaklar</h3><div class="odch" id="odKt">${odKatMetin(s)}</div>`}</div>
+  <div class="odp"><h3>Oda kodu</h3><div class="kod">${esc(v.kod)}</div><button class="btn bu" id="odP">Davet linkini gönder</button><h3>Odadakiler</h3><div class="kisi" id="odKi">${odKisi(v)}</div>${od.ev?`<button class="btn gold bu" id="odBs" style="margin-top:auto"${s.k.length?"":" disabled"}>${s.k.length?`Başlat, ${top} tur`:"Önce kategori seç"}</button>`:'<p style="margin-top:auto;font-weight:700;color:#d6d6dc">Kurucu başlatınca kartlar burada açılacak.</p>'}</div></div>`;
+  if(!yeni)scrollTo(0,sc);$("#odB").onclick=back;$("#odP").onclick=async()=>{const u=odLink();if(navigator.share&&phone())try{return await navigator.share({title:"Yılın En İyileri",text:"Odama katıl, kod: "+od.kod,url:u})}catch(e){if(e.name==="AbortError")return}copy(u,"Davet linki kopyalandı")};if(!od.ev)return;
+  $("#odGr").onclick=e=>{const b=e.target.closest("[data-g]");if(b){odGr=+b.dataset.g;odLobi(od.v,false)}};$("#odKa").onclick=e=>{const b=e.target.closest("[data-k]");if(!b)return;const k=b.dataset.k,L=od.d.set.k;od.d.set.k=L.includes(k)?L.filter(x=>x!==k):L.length<20?[...L,k]:(toast("En fazla 20 kategori"),L);odYay()};
+  $$("#vOda [data-a]").forEach(d=>d.onclick=e=>{const b=e.target.closest("[data-n]");if(b){od.d.set[d.dataset.a]=+b.dataset.n;odYay()}});$("#odBs").onclick=()=>od.d.set.k.length&&odBasla()}
+const odKatMetin=s=>s.k.length?s.k.map(k=>`<span class="btn" style="cursor:default">${CATS[k]?esc(CATS[k].ad):""}</span>`).join(""):"<span>Henüz seçilmedi</span>";
+$("#vOda").addEventListener("click",e=>{const b=e.target.closest("#odG [data-ac]");if(!b||!od)return;const id=b.dataset.ac,h=b.closest(".h");
+  if(od.v.faz==="sonuc")return cur===id&&!au.paused?stop():play(id,h);
+  if(ptr!=="mouse")return openF(h,id,()=>{const i=od&&od.v.i;closeF();if(od&&od.v.faz==="oy"&&od.v.i===i)odSecTik(id)},od.sec.includes(id)?"Seçimi kaldır":"Seç",FILM[id][4]);odSecTik(id)});
+$("#vOda").addEventListener("pointerover",e=>{const c=e.target.closest(".h[data-id]");if(e.pointerType==="mouse"&&!noHov()&&c&&!c.contains(e.relatedTarget))hover(c.dataset.id,c)});
+$("#vOda").addEventListener("pointerout",e=>{const c=e.target.closest(".h[data-id]");if(e.pointerType==="mouse"&&!noHov()&&c&&!c.contains(e.relatedTarget)&&!(od&&od.v&&od.v.faz==="sonuc"))stop()});
+/* Geri: yanlışlıkla odadan çıkılmasın diye iki kez basılır */
+function odGeri(){if(!od)return home();if(Date.now()-odCik<3500){const o=od;od=null;clearInterval(odTm);OSES.set("oda_ev",null);try{if(o.ev)for(const c of o.bag.values())c.send({t:"red",m:"Kurucu odayı kapattı."});else if(o.c&&o.c.open)o.c.send({t:"cik"})}catch(e){}setTimeout(()=>o.p&&o.p.destroy(),200);return home()}odCik=Date.now();toast(od.ev?"Çıkarsan oda kapanır. Çıkmak için bir daha bas":"Odadan çıkmak için bir daha bas")}
+$("#bOda").onclick=()=>odAc();
+const odBas=()=>{const e=OSES.get("oda_ev"),q=new URLSearchParams(location.search).get("oda");if(e&&Date.now()-e.z<36e5){go("oda");odGiris("");odKur(e.ad,e)}else if(q)odAc(q.toUpperCase().replace(/[^A-Z0-9]/g,"").slice(0,5))};
+
 /* ---------- GENEL ---------- */
 $$(".modal").forEach(m=>m.onclick=e=>{if(e.target===m||e.target.closest("[data-x]")){m.classList.remove("show");au.pause();cur=null}});
 addEventListener("keydown",e=>{
@@ -3118,7 +3251,7 @@ let blk=false;const warn=()=>{if(blk)return;blk=true;const d=document.createElem
 document.addEventListener("securitypolicyviolation",e=>{if(/^(img|media|connect|script)/.test(e.effectiveDirective||e.violatedDirective))warn()});
 setTimeout(()=>{if(!navigator.onLine)return;const U=["https://images.metahub.space/poster/medium/tt0111161/img","https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/120px-Wikipedia-logo-v2.svg.png","https://cdn.myanimelist.net/images/anime/4/19644l.jpg"];let bad=0;U.forEach(u=>{const i=new Image();i.onerror=()=>{if(++bad===U.length)warn()};i.src=u})},1500);
 $("#bGo").onclick=()=>{try{au.src=SIL;au.play().then(()=>{if(!cur)au.pause()}).catch(()=>{})}catch(e){}$("#intro").classList.add("go");setTimeout(()=>$("#intro").remove(),1500)};
-volUI();home();
+volUI();home();odBas();
 </script>
 </body>
 </html>
