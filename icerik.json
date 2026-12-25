@@ -281,6 +281,269 @@
    ]
   },
   {
+   "k": "genshind",
+   "ad": "Genshin Impact",
+   "alt": "32 karakter, tek şampiyon",
+   "a": [
+    {
+     "i": "hgenshin_venti",
+     "ad": "Venti",
+     "alt": "Rüzgar · Yay · Mondstadt",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Venti.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Venti (Genshin Impact)",
+     "m": "Bard's Adventure|HOYO-MiX|1218099982"
+    },
+    {
+     "i": "hgenshin_zhongli",
+     "ad": "Zhongli",
+     "alt": "Toprak · Mızrak · Liyue",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Zhongli.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Zhongli (Genshin Impact)",
+     "m": "Rex Incognito|HOYO-MiX|1218100142"
+    },
+    {
+     "i": "hgenshin_raidenshogun",
+     "ad": "Raiden Shogun",
+     "alt": "Elektrik · Mızrak · Inazuma",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shougun.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Raiden Shogun (Genshin Impact)",
+     "m": "Termination of Desires|HOYO-MiX|1626546662"
+    },
+    {
+     "i": "hgenshin_nahida",
+     "ad": "Nahida",
+     "alt": "Doğa · Katalizör · Sumeru",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nahida.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Nahida (Genshin Impact)",
+     "m": "Dreamy Felicitation|HOYO-MiX|2094196667"
+    },
+    {
+     "i": "hgenshin_furina",
+     "ad": "Furina",
+     "alt": "Su · Kılıç · Fontaine",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Furina.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Furina (Genshin Impact)",
+     "m": "La vaguelette|HOYO-MiX|2531823471"
+    },
+    {
+     "i": "hgenshin_mavuika",
+     "ad": "Mavuika",
+     "alt": "Ateş · Çift Elli Kılıç · Natlan",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mavuika.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Mavuika (Genshin Impact)",
+     "m": "Blazing Heart (English Version)|HOYO-MiX|3151883491"
+    },
+    {
+     "i": "hgenshin_columbina",
+     "ad": "Columbina",
+     "alt": "Su · Katalizör · Nod-Krai",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Columbina.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Columbina (Genshin Impact)",
+     "m": "Song to the Mirrored Moon|HOYO-MiX|3784661572"
+    },
+    {
+     "i": "hgenshin_anastasya",
+     "ad": "Anastasya",
+     "alt": "Buz · Yay · Snezhnaya",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Anastasya.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Anastasya (Genshin Impact)",
+     "m": "The Tale of Anastasya's Campaign|HOYO-MiX|4287237322"
+    },
+    {
+     "i": "hgenshin_hutao",
+     "ad": "Hu Tao",
+     "alt": "Ateş · Mızrak · Liyue",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Hutao.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Hu Tao (Genshin Impact)",
+     "m": "Any Last Words?|HOYO-MiX|1626546482"
+    },
+    {
+     "i": "hgenshin_xiao",
+     "ad": "Xiao",
+     "alt": "Rüzgar · Mızrak · Liyue",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xiao.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Xiao (Genshin Impact)",
+     "m": "Path of Yaksha|HOYO-MiX|1626546462"
+    },
+    {
+     "i": "hgenshin_ganyu",
+     "ad": "Ganyu",
+     "alt": "Buz · Yay · Liyue",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ganyu.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Ganyu (Genshin Impact)",
+     "m": "Qilin's Prance|HOYO-MiX|1218100132"
+    },
+    {
+     "i": "hgenshin_kaedeharakazuha",
+     "ad": "Kaedehara Kazuha",
+     "alt": "Rüzgar · Kılıç · Inazuma",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kazuha.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Kaedehara Kazuha (Genshin Impact)",
+     "m": "Flow of Autumn Wind|HOYO-MiX|1626546552"
+    },
+    {
+     "i": "hgenshin_kamisatoayaka",
+     "ad": "Kamisato Ayaka",
+     "alt": "Buz · Kılıç · Inazuma",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ayaka.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Kamisato Ayaka (Genshin Impact)",
+     "m": "Shirasagi Princess|HOYO-MiX|1626546562"
+    },
+    {
+     "i": "hgenshin_yaemiko",
+     "ad": "Yae Miko",
+     "alt": "Elektrik · Katalizör · Inazuma",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yae.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Yae Miko (Genshin Impact)",
+     "m": "Nothing but Trickery|HOYO-MiX|2094196507"
+    },
+    {
+     "i": "hgenshin_yelan",
+     "ad": "Yelan",
+     "alt": "Su · Yay · Liyue",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yelan.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Yelan (Genshin Impact)",
+     "m": "Graceful Dexterity|HOYO-MiX|2094196547"
+    },
+    {
+     "i": "hgenshin_wanderer",
+     "ad": "Wanderer",
+     "alt": "Rüzgar · Katalizör · Sumeru",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Wanderer.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Wanderer (Genshin Impact)",
+     "m": "Novatio Novena|HOYO-MiX|2612322632"
+    },
+    {
+     "i": "hgenshin_alhaitham",
+     "ad": "Alhaitham",
+     "alt": "Doğa · Kılıç · Sumeru",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Alhatham.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Alhaitham (Genshin Impact)",
+     "m": "Cogitation of Epochs|HOYO-MiX|2612322692"
+    },
+    {
+     "i": "hgenshin_neuvillette",
+     "ad": "Neuvillette",
+     "alt": "Su · Katalizör · Fontaine",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Neuvillette.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Neuvillette (Genshin Impact)",
+     "m": "Parousia Diluvi|HOYO-MiX|2612322832"
+    },
+    {
+     "i": "hgenshin_arlecchino",
+     "ad": "Arlecchino",
+     "alt": "Ateş · Mızrak · Snezhnaya",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Arlecchino.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Arlecchino (Genshin Impact)",
+     "m": "Offertorium of Fortuitum|HOYO-MiX|3186524921"
+    },
+    {
+     "i": "hgenshin_skirk",
+     "ad": "Skirk",
+     "alt": "Buz · Kılıç",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_SkirkNew.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Skirk (Genshin Impact)",
+     "m": "Star Odyssey|HOYO-MiX|3413541511"
+    },
+    {
+     "i": "hgenshin_citlali",
+     "ad": "Citlali",
+     "alt": "Buz · Katalizör · Natlan",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Citlali.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Citlali (Genshin Impact)",
+     "m": "Interstellar Drift|HOYO-MiX|3186525141"
+    },
+    {
+     "i": "hgenshin_xilonen",
+     "ad": "Xilonen",
+     "alt": "Toprak · Kılıç · Natlan",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xilonen.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Xilonen (Genshin Impact)",
+     "m": "Lights on Me|HOYO-MiX|3186525071"
+    },
+    {
+     "i": "hgenshin_klee",
+     "ad": "Klee",
+     "alt": "Ateş · Katalizör · Mondstadt",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Klee.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Klee (Genshin Impact)",
+     "m": "Let's Go, Crimson Knight!|HOYO-MiX|1218099992"
+    },
+    {
+     "i": "hgenshin_tartaglia",
+     "ad": "Tartaglia",
+     "alt": "Su · Yay · Snezhnaya",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tartaglia.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Tartaglia (Genshin Impact)",
+     "m": "Letter From Ajax|HOYO-MiX|1218100062"
+    },
+    {
+     "i": "hgenshin_diluc",
+     "ad": "Diluc",
+     "alt": "Ateş · Çift Elli Kılıç · Mondstadt",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Diluc.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Diluc (Genshin Impact)",
+     "m": "Dawn Winery Theme|HOYO-MiX|995694682"
+    },
+    {
+     "i": "hgenshin_eula",
+     "ad": "Eula",
+     "alt": "Buz · Çift Elli Kılıç · Mondstadt",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Eula.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Eula (Genshin Impact)",
+     "m": "Dance of Aphros|HOYO-MiX|1626546522"
+    },
+    {
+     "i": "hgenshin_aratakiitto",
+     "ad": "Arataki Itto",
+     "alt": "Toprak · Çift Elli Kılıç · Inazuma",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Itto.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Arataki Itto (Genshin Impact)",
+     "m": "Time to Shine|HOYO-MiX|2094196427"
+    },
+    {
+     "i": "hgenshin_nilou",
+     "ad": "Nilou",
+     "alt": "Su · Kılıç · Sumeru",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nilou.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Nilou (Genshin Impact)",
+     "m": "Lotus of Haftkarsvar|HOYO-MiX|2094196647"
+    },
+    {
+     "i": "hgenshin_wriothesley",
+     "ad": "Wriothesley",
+     "alt": "Buz · Katalizör · Fontaine",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Wriothesley.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Wriothesley (Genshin Impact)",
+     "m": "Nippy Bout|HOYO-MiX|2612322852"
+    },
+    {
+     "i": "hgenshin_navia",
+     "ad": "Navia",
+     "alt": "Toprak · Çift Elli Kılıç · Fontaine",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Navia.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Navia (Genshin Impact)",
+     "m": "Largo alla donzella|HOYO-MiX|3186524821"
+    },
+    {
+     "i": "hgenshin_clorinde",
+     "ad": "Clorinde",
+     "alt": "Elektrik · Kılıç · Fontaine",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Clorinde.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Clorinde (Genshin Impact)",
+     "m": "Possente legge e formidabil nume|HOYO-MiX|3186524941"
+    },
+    {
+     "i": "hgenshin_flins",
+     "ad": "Flins",
+     "alt": "Elektrik · Mızrak · Nod-Krai",
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Flins.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+     "w": "Flins (Genshin Impact)",
+     "m": "Entombed in Pale Fire|HOYO-MiX|3784661482"
+    }
+   ]
+  },
+  {
    "k": "kotu",
    "ad": "Efsane kötüler",
    "alt": "En iyi kötü kim?",
@@ -831,6 +1094,533 @@
   }
  ],
  "sorular": [
+  {
+   "k": "genshin",
+   "ad": "Genshin Impact",
+   "alt": "Teyvat'ı ne kadar tanıyorsun?",
+   "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Furina.png&w=1000&h=1024&fit=cover&output=webp&q=82",
+   "s": [
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Furina",
+      "Nilou",
+      "Mona",
+      "Barbara"
+     ],
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Furina.png&w=1000&h=1024&fit=cover&output=webp&q=82"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Xiao",
+      "Venti",
+      "Kaedehara Kazuha",
+      "Alhaitham"
+     ],
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xiao.png&w=1000&h=1024&fit=cover&output=webp&q=82"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Nahida",
+      "Klee",
+      "Yaoyao",
+      "Collei"
+     ],
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nahida.png&w=1000&h=1024&fit=cover&output=webp&q=82"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Ganyu",
+      "Shenhe",
+      "Kamisato Ayaka",
+      "Keqing"
+     ],
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ganyu.png&w=1000&h=1024&fit=cover&output=webp&q=82"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Lauma",
+      "Emilie",
+      "Nefer",
+      "Kirara"
+     ],
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lauma.png&w=1000&h=1024&fit=cover&output=webp&q=82"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Wriothesley",
+      "Neuvillette",
+      "Arataki Itto",
+      "Diluc"
+     ],
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Wriothesley.png&w=1000&h=1024&fit=cover&output=webp&q=82"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Yae Miko",
+      "Sangonomiya Kokomi",
+      "Raiden Shogun",
+      "Yoimiya"
+     ],
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yae.png&w=1000&h=1024&fit=cover&output=webp&q=82"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Skirk",
+      "Rosaria",
+      "Eula",
+      "Citlali"
+     ],
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_SkirkNew.png&w=1000&h=1024&fit=cover&output=webp&q=82"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Kinich",
+      "Ororon",
+      "Tighnari",
+      "Cyno"
+     ],
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kinich.png&w=1000&h=1024&fit=cover&output=webp&q=82"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Flins",
+      "Varka",
+      "Lohen",
+      "Albedo"
+     ],
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Flins.png&w=1000&h=1024&fit=cover&output=webp&q=82"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Xingqiu",
+      "Chongyun",
+      "Bennett",
+      "Razor"
+     ],
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xingqiu.png&w=1000&h=1024&fit=cover&output=webp&q=82"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Layla",
+      "Faruzan",
+      "Candace",
+      "Dori"
+     ],
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Layla.png&w=1000&h=1024&fit=cover&output=webp&q=82"
+    },
+    {
+     "s": "Hu Tao hangi elementi kullanır?",
+     "c": [
+      "Ateş (Pyro)",
+      "Toprak (Geo)",
+      "Su (Hydro)",
+      "Doğa (Dendro)"
+     ]
+    },
+    {
+     "s": "Keqing hangi elementi kullanır?",
+     "c": [
+      "Elektrik (Electro)",
+      "Buz (Cryo)",
+      "Rüzgar (Anemo)",
+      "Su (Hydro)"
+     ]
+    },
+    {
+     "s": "Zhongli hangi elementi kullanır?",
+     "c": [
+      "Toprak (Geo)",
+      "Buz (Cryo)",
+      "Doğa (Dendro)",
+      "Elektrik (Electro)"
+     ]
+    },
+    {
+     "s": "Kaedehara Kazuha hangi elementi kullanır?",
+     "c": [
+      "Rüzgar (Anemo)",
+      "Buz (Cryo)",
+      "Doğa (Dendro)",
+      "Toprak (Geo)"
+     ]
+    },
+    {
+     "s": "Neuvillette hangi elementi kullanır?",
+     "c": [
+      "Su (Hydro)",
+      "Buz (Cryo)",
+      "Elektrik (Electro)",
+      "Rüzgar (Anemo)"
+     ]
+    },
+    {
+     "s": "Citlali hangi elementi kullanır?",
+     "c": [
+      "Buz (Cryo)",
+      "Su (Hydro)",
+      "Elektrik (Electro)",
+      "Ateş (Pyro)"
+     ]
+    },
+    {
+     "s": "Baizhu hangi elementi kullanır?",
+     "c": [
+      "Doğa (Dendro)",
+      "Toprak (Geo)",
+      "Buz (Cryo)",
+      "Elektrik (Electro)"
+     ]
+    },
+    {
+     "s": "Xilonen hangi elementi kullanır?",
+     "c": [
+      "Toprak (Geo)",
+      "Elektrik (Electro)",
+      "Doğa (Dendro)",
+      "Buz (Cryo)"
+     ]
+    },
+    {
+     "s": "Fischl hangi elementi kullanır?",
+     "c": [
+      "Elektrik (Electro)",
+      "Doğa (Dendro)",
+      "Rüzgar (Anemo)",
+      "Buz (Cryo)"
+     ]
+    },
+    {
+     "s": "Raiden Shogun hangi silahı kullanır?",
+     "c": [
+      "Mızrak",
+      "Çift elli kılıç",
+      "Katalizör",
+      "Kılıç"
+     ],
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shougun.png&w=1000&h=1024&fit=cover&output=webp&q=82"
+    },
+    {
+     "s": "Eula hangi silahı kullanır?",
+     "c": [
+      "Çift elli kılıç",
+      "Yay",
+      "Katalizör",
+      "Mızrak"
+     ],
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Eula.png&w=1000&h=1024&fit=cover&output=webp&q=82"
+    },
+    {
+     "s": "Yelan hangi silahı kullanır?",
+     "c": [
+      "Yay",
+      "Kılıç",
+      "Çift elli kılıç",
+      "Mızrak"
+     ],
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yelan.png&w=1000&h=1024&fit=cover&output=webp&q=82"
+    },
+    {
+     "s": "Furina hangi silahı kullanır?",
+     "c": [
+      "Kılıç",
+      "Çift elli kılıç",
+      "Katalizör",
+      "Yay"
+     ],
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Furina.png&w=1000&h=1024&fit=cover&output=webp&q=82"
+    },
+    {
+     "s": "Mona hangi silahı kullanır?",
+     "c": [
+      "Katalizör",
+      "Mızrak",
+      "Kılıç",
+      "Çift elli kılıç"
+     ],
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mona.png&w=1000&h=1024&fit=cover&output=webp&q=82"
+    },
+    {
+     "s": "Arlecchino hangi silahı kullanır?",
+     "c": [
+      "Mızrak",
+      "Katalizör",
+      "Kılıç",
+      "Yay"
+     ],
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Arlecchino.png&w=1000&h=1024&fit=cover&output=webp&q=82"
+    },
+    {
+     "s": "Navia hangi silahı kullanır?",
+     "c": [
+      "Çift elli kılıç",
+      "Katalizör",
+      "Yay",
+      "Mızrak"
+     ],
+     "g": "https://wsrv.nl/?url=gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Navia.png&w=1000&h=1024&fit=cover&output=webp&q=82"
+    },
+    {
+     "s": "Hu Tao hangi bölgedendir?",
+     "c": [
+      "Liyue",
+      "Mondstadt",
+      "Inazuma",
+      "Nod-Krai"
+     ]
+    },
+    {
+     "s": "Yoimiya hangi bölgedendir?",
+     "c": [
+      "Inazuma",
+      "Nod-Krai",
+      "Liyue",
+      "Fontaine"
+     ]
+    },
+    {
+     "s": "Cyno hangi bölgedendir?",
+     "c": [
+      "Sumeru",
+      "Mondstadt",
+      "Natlan",
+      "Fontaine"
+     ]
+    },
+    {
+     "s": "Clorinde hangi bölgedendir?",
+     "c": [
+      "Fontaine",
+      "Natlan",
+      "Sumeru",
+      "Liyue"
+     ]
+    },
+    {
+     "s": "Mualani hangi bölgedendir?",
+     "c": [
+      "Natlan",
+      "Liyue",
+      "Inazuma",
+      "Mondstadt"
+     ]
+    },
+    {
+     "s": "Diluc hangi bölgedendir?",
+     "c": [
+      "Mondstadt",
+      "Nod-Krai",
+      "Inazuma",
+      "Natlan"
+     ]
+    },
+    {
+     "s": "Lauma hangi bölgedendir?",
+     "c": [
+      "Nod-Krai",
+      "Mondstadt",
+      "Inazuma",
+      "Liyue"
+     ]
+    },
+    {
+     "s": "Bu müzik hangi karakterin teması?",
+     "c": [
+      "Zhongli",
+      "Venti",
+      "Nahida",
+      "Xiao"
+     ],
+     "m": "Rex Incognito|HOYO-MiX|1218100142"
+    },
+    {
+     "s": "Bu müzik hangi karakterin teması?",
+     "c": [
+      "Raiden Shogun",
+      "Yae Miko",
+      "Kujou Sara",
+      "Yoimiya"
+     ],
+     "m": "Termination of Desires|HOYO-MiX|1626546662"
+    },
+    {
+     "s": "Bu müzik hangi karakterin teması?",
+     "c": [
+      "Hu Tao",
+      "Xiao",
+      "Yelan",
+      "Shenhe"
+     ],
+     "m": "Any Last Words?|HOYO-MiX|1626546482"
+    },
+    {
+     "s": "Bu müzik hangi karakterin teması?",
+     "c": [
+      "Mavuika",
+      "Xilonen",
+      "Citlali",
+      "Chasca"
+     ],
+     "m": "Blazing Heart (English Version)|HOYO-MiX|3151883491"
+    },
+    {
+     "s": "Bu müzik hangi karakterin teması?",
+     "c": [
+      "Durin",
+      "Albedo",
+      "Venti",
+      "Varka"
+     ],
+     "m": "Summa Perfectionis|HOYO-MiX|3784661532"
+    },
+    {
+     "s": "Gezginin (Traveler) uçan yol arkadaşının adı nedir?",
+     "c": [
+      "Paimon",
+      "Klee",
+      "Dvalin",
+      "Katheryne"
+     ]
+    },
+    {
+     "s": "Genshin Impact'in ilk bölgesi hangisidir?",
+     "c": [
+      "Mondstadt",
+      "Liyue",
+      "Inazuma",
+      "Sumeru"
+     ]
+    },
+    {
+     "s": "Teyvat'ta kaç element vardır?",
+     "c": [
+      "7",
+      "5",
+      "6",
+      "8"
+     ]
+    },
+    {
+     "s": "Liyue'nin arkhonu Morax hangi isimle insanların arasında yaşar?",
+     "c": [
+      "Zhongli",
+      "Xiao",
+      "Baizhu",
+      "Tartaglia"
+     ]
+    },
+    {
+     "s": "Rüzgar arkhonu Barbatos hangi karakterdir?",
+     "c": [
+      "Venti",
+      "Xiao",
+      "Jean",
+      "Kaedehara Kazuha"
+     ]
+    },
+    {
+     "s": "Sumeru'nun arkhonu kimdir?",
+     "c": [
+      "Nahida",
+      "Nilou",
+      "Alhaitham",
+      "Tighnari"
+     ]
+    },
+    {
+     "s": "Natlan'ın Ateş arkhonu kimdir?",
+     "c": [
+      "Mavuika",
+      "Hu Tao",
+      "Dehya",
+      "Arlecchino"
+     ]
+    },
+    {
+     "s": "Hu Tao'nun yönettiği yer nedir?",
+     "c": [
+      "Cenaze evi",
+      "Restoran",
+      "Eczane",
+      "Çay evi"
+     ]
+    },
+    {
+     "s": "Tartaglia Fatui elçileri arasında kaçıncı sıradadır?",
+     "c": [
+      "11",
+      "1",
+      "6",
+      "9"
+     ]
+    },
+    {
+     "s": "Teyvat'ın her yerinde kullanılan para birimi nedir?",
+     "c": [
+      "Mora",
+      "Primogem",
+      "Reçine",
+      "Yıldız Tozu"
+     ]
+    },
+    {
+     "s": "Dilek (Wish) yapmak için biriktirilen mücevher hangisidir?",
+     "c": [
+      "Primogem",
+      "Mora",
+      "Mücevher Tozu",
+      "Anemoculus"
+     ]
+    },
+    {
+     "s": "Genshin Impact'i hangi şirket geliştirdi?",
+     "c": [
+      "miHoYo (HoYoverse)",
+      "Riot Games",
+      "Tencent",
+      "Nintendo"
+     ]
+    },
+    {
+     "s": "Oyun ilk kez hangi yıl çıktı?",
+     "c": [
+      "2020",
+      "2018",
+      "2019",
+      "2021"
+     ]
+    },
+    {
+     "s": "Klee'nin en sevdiği iş nedir?",
+     "c": [
+      "Bomba patlatmak",
+      "Şiir okumak",
+      "Yemek yapmak",
+      "Balık tutup satmak"
+     ]
+    },
+    {
+     "s": "Xiao'nun en sevdiği yemek hangisidir?",
+     "c": [
+      "Badem tofu",
+      "Ramen",
+      "Balık çorbası",
+      "Çikolata"
+     ]
+    }
+   ]
+  },
   {
    "k": "sinema",
    "ad": "Sinema",
