@@ -699,63 +699,72 @@
      "ad": "Döner",
      "alt": "dürüm mü, porsiyon mu?",
      "w": "Doner kebab",
-     "m": "Dönence|Barış Manço|66156222"
+     "m": "Dönence|Barış Manço|66156222",
+     "g": "https://upload.wikimedia.org/wikipedia/commons/a/ad/D%C3%B6ner_kebab_slicing.jpg"
     },
     {
      "i": "hsokak2",
      "ad": "Kokoreç",
      "alt": "gece yarısının kralı",
      "w": "Kokoretsi",
-     "m": "Uykusuz Her Gece|Ajda Pekkan|1036883732"
+     "m": "Uykusuz Her Gece|Ajda Pekkan|1036883732",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Kokore%C3%A7.JPG/1280px-Kokore%C3%A7.JPG"
     },
     {
      "i": "hsokak3",
      "ad": "Midye dolma",
      "alt": "son bir tane daha",
      "w": "Midye dolma",
-     "m": "Under the Sea|Samuel E. Wright|145187392"
+     "m": "Under the Sea|Samuel E. Wright|145187392",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Midye_dolma_%286%29.JPG/1280px-Midye_dolma_%286%29.JPG"
     },
     {
      "i": "hsokak4",
      "ad": "Lahmacun",
      "alt": "limonu sık, dür",
      "w": "Lahmacun",
-     "m": "Lahburger|Barış Manço|74279206"
+     "m": "Lahburger|Barış Manço|74279206",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Lahmacun.jpg/1280px-Lahmacun.jpg"
     },
     {
      "i": "hsokak5",
      "ad": "Çiğ köfte",
      "alt": "bol acılı, nar ekşili",
      "w": "Çiğ köfte",
-     "m": "Urfa'nın Etrafı Dumanlı Dağlar|Kazancı Bedih|3594028632"
+     "m": "Urfa'nın Etrafı Dumanlı Dağlar|Kazancı Bedih|3594028632",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Turkish_%C3%A7i%C4%9F_k%C3%B6fte.jpg/1280px-Turkish_%C3%A7i%C4%9F_k%C3%B6fte.jpg"
     },
     {
      "i": "hsokak6",
      "ad": "Kumpir",
      "alt": "içinde yok yok",
      "w": "Kumpir",
-     "m": "Domates Biber Patlıcan|Barış Manço|66133768"
+     "m": "Domates Biber Patlıcan|Barış Manço|66133768",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Kumpir_-_Turkish_Cuisine.jpg/1280px-Kumpir_-_Turkish_Cuisine.jpg"
     },
     {
      "i": "hsokak7",
      "ad": "Simit",
      "alt": "çayın en yakın dostu",
      "w": "Simit",
-     "m": "İstanbul İstanbul Olalı|Sezen Aksu|3518889141"
+     "m": "İstanbul İstanbul Olalı|Sezen Aksu|3518889141",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Simit-2x.JPG/1280px-Simit-2x.JPG"
     },
     {
      "i": "hsokak8",
      "ad": "Balık ekmek",
      "alt": "Eminönü klasiği",
      "w": "Balık ekmek",
-     "m": "Istanbul (Not Constantinople)|They Might Be Giants|2794831"
+     "m": "Istanbul (Not Constantinople)|They Might Be Giants|2794831",
+     "g": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Fish_sandwich%2C_Istanbul%2C_Turkey.JPG"
     },
     {
      "i": "hsokak9",
      "ad": "Tantuni",
      "alt": "Mersin'in gururu",
      "w": "Tantuni",
-     "m": "Halil İbrahim Sofrası|Barış Manço|66133764"
+     "m": "Halil İbrahim Sofrası|Barış Manço|66133764",
+     "g": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Tantuni_sokak_yeme%C4%9Fi.jpg"
     },
     {
      "i": "hsokak10",
@@ -770,42 +779,48 @@
      "ad": "Pide",
      "alt": "kıymalı, kaşarlı, kuşbaşılı",
      "w": "Pide",
-     "m": "Ben Seni Sevduğumi|Kazım Koyuncu|89700287"
+     "m": "Ben Seni Sevduğumi|Kazım Koyuncu|89700287",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Pide_%28meal%29.jpg/960px-Pide_%28meal%29.jpg"
     },
     {
      "i": "hsokak12",
      "ad": "Falafel",
      "alt": "dışı çıtır, içi yumuşak",
      "w": "Falafel",
-     "m": "Nour El Ein|Amr Diab|80714152"
+     "m": "Nour El Ein|Amr Diab|80714152",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Falafels_2.jpg/1280px-Falafels_2.jpg"
     },
     {
      "i": "hsokak13",
      "ad": "Şavurma",
      "alt": "sarımsak soslu dürüm",
      "w": "Shawarma",
-     "m": "Ya Rayah|Rachid Taha|2120967"
+     "m": "Ya Rayah|Rachid Taha|2120967",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Shawarma_2.jpg/1280px-Shawarma_2.jpg"
     },
     {
      "i": "hsokak14",
      "ad": "Pizza",
      "alt": "son dilim kavga sebebi",
      "w": "Pizza",
-     "m": "That's Amore|Dean Martin|3435056"
+     "m": "That's Amore|Dean Martin|3435056",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Pizza-3007395.jpg/1280px-Pizza-3007395.jpg"
     },
     {
      "i": "hsokak15",
      "ad": "Patates kızartması",
      "alt": "tek başına yeter",
      "w": "French fries",
-     "m": "Hot Potato|The Wiggles|3792420292"
+     "m": "Hot Potato|The Wiggles|3792420292",
+     "g": "https://upload.wikimedia.org/wikipedia/commons/8/83/French_Fries.JPG"
     },
     {
      "i": "hsokak16",
      "ad": "Kestane",
      "alt": "kışın kokusu",
      "w": "Roasted chestnut",
-     "m": "The Christmas Song (Merry Christmas To You)|Nat King Cole|4228126"
+     "m": "The Christmas Song (Merry Christmas To You)|Nat King Cole|4228126",
+     "g": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Chestnuts_roasted.jpg"
     }
    ]
   },
