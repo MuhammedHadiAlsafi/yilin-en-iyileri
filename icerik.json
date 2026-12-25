@@ -2008,6 +2008,566 @@
    "gr": "Oyun"
   },
   {
+   "k": "wuwad",
+   "ad": "Wuthering Waves",
+   "alt": "32 karakter, tek şampiyon",
+   "gr": "Oyun",
+   "a": [
+    {
+     "i": "hwuwa_jiyan",
+     "ad": "Jiyan",
+     "alt": "Rüzgar · Büyük kılıç · Huanglong",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F5%2F56%2FJiyan_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=14352f&output=webp&q=84",
+     "w": "Jiyan (Wuthering Waves)",
+     "m": "Through the Darkest of Nights|Wuthering Waves|3143084161"
+    },
+    {
+     "i": "hwuwa_yinlin",
+     "ad": "Yinlin",
+     "alt": "Elektrik · Rectifier · Huanglong",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F4%2F45%2FYinlin_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=2b1d42&output=webp&q=84",
+     "w": "Yinlin (Wuthering Waves)",
+     "m": "Surrender or Die|Wuthering Waves|3143084151"
+    },
+    {
+     "i": "hwuwa_jinhsi",
+     "ad": "Jinhsi",
+     "alt": "Işık · Büyük kılıç · Huanglong",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fb%2Fb2%2FJinhsi_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=37311c&output=webp&q=84",
+     "w": "Jinhsi (Wuthering Waves)",
+     "m": "Heed My Calling|Wuthering Waves|3143084131"
+    },
+    {
+     "i": "hwuwa_changli",
+     "ad": "Changli",
+     "alt": "Ateş · Kılıç · Huanglong",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fd%2Fd2%2FChangli_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=3d1c1a&output=webp&q=84",
+     "w": "Changli (Wuthering Waves)",
+     "m": "Seize the Initiative|Wuthering Waves|3143084121"
+    },
+    {
+     "i": "hwuwa_zhezhi",
+     "ad": "Zhezhi",
+     "alt": "Buz · Rectifier · Huanglong",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F8%2F81%2FZhezhi_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=15303c&output=webp&q=84",
+     "w": "Zhezhi (Wuthering Waves)",
+     "m": "A Professional|Wuthering Waves|3143084111"
+    },
+    {
+     "i": "hwuwa_xiangliyao",
+     "ad": "Xiangli Yao",
+     "alt": "Elektrik · Eldiven · Huanglong",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fc%2Fc8%2FXiangli_Yao_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=2b1d42&output=webp&q=84",
+     "w": "Xiangli Yao (Wuthering Waves)",
+     "m": "The Ultimate Truth|Wuthering Waves|3143084101"
+    },
+    {
+     "i": "hwuwa_shorekeeper",
+     "ad": "Shorekeeper",
+     "alt": "Işık · Rectifier · Black Shores",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F8%2F8c%2FShorekeeper_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=37311c&output=webp&q=84",
+     "w": "Shorekeeper (Wuthering Waves)",
+     "m": "An Unfinished Song|Wuthering Waves|3037957641"
+    },
+    {
+     "i": "hwuwa_camellya",
+     "ad": "Camellya",
+     "alt": "Karanlık · Kılıç · Black Shores",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fd%2Fd4%2FCamellya_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=331a31&output=webp&q=84",
+     "w": "Camellya (Wuthering Waves)",
+     "m": "Seed of Fate|Wuthering Waves|3143084081"
+    },
+    {
+     "i": "hwuwa_encore",
+     "ad": "Encore",
+     "alt": "Ateş · Rectifier · Black Shores",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Ff%2Ff7%2FEncore_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=3d1c1a&output=webp&q=84",
+     "w": "Encore (Wuthering Waves)",
+     "m": "Baa Baa!!|Wuthering Waves|3143084191"
+    },
+    {
+     "i": "hwuwa_carlotta",
+     "ad": "Carlotta",
+     "alt": "Buz · Tabanca · Rinascita",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fd%2Fda%2FCarlotta_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=15303c&output=webp&q=84",
+     "w": "Carlotta (Wuthering Waves)",
+     "m": "The Banquet|Wuthering Waves|3632815202"
+    },
+    {
+     "i": "hwuwa_roccia",
+     "ad": "Roccia",
+     "alt": "Karanlık · Eldiven · Rinascita",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fc%2Fc6%2FRoccia_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=331a31&output=webp&q=84",
+     "w": "Roccia (Wuthering Waves)",
+     "m": "ONE|Wuthering Waves|3199791211"
+    },
+    {
+     "i": "hwuwa_phoebe",
+     "ad": "Phoebe",
+     "alt": "Işık · Rectifier · Rinascita",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fc%2Fc5%2FPhoebe_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=37311c&output=webp&q=84",
+     "w": "Phoebe (Wuthering Waves)",
+     "m": "Daisy Crown|Wuthering Waves|3240965481"
+    },
+    {
+     "i": "hwuwa_brant",
+     "ad": "Brant",
+     "alt": "Ateş · Kılıç · Rinascita",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F1%2F1c%2FBrant_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=3d1c1a&output=webp&q=84",
+     "w": "Brant (Wuthering Waves)",
+     "m": "The King of Wayward Souls|Wuthering Waves|3285052041"
+    },
+    {
+     "i": "hwuwa_cantarella",
+     "ad": "Cantarella",
+     "alt": "Karanlık · Rectifier · Rinascita",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fb%2Fb3%2FCantarella_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=331a31&output=webp&q=84",
+     "w": "Cantarella (Wuthering Waves)",
+     "m": "Elusive Seas|Wuthering Waves|3494308331"
+    },
+    {
+     "i": "hwuwa_zani",
+     "ad": "Zani",
+     "alt": "Işık · Eldiven · Rinascita",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fe%2Fea%2FZani_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=37311c&output=webp&q=84",
+     "w": "Zani (Wuthering Waves)",
+     "m": "Off Work?|Wuthering Waves|3494301601"
+    },
+    {
+     "i": "hwuwa_ciaccona",
+     "ad": "Ciaccona",
+     "alt": "Rüzgar · Tabanca · Rinascita",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Ff%2Ff9%2FCiaccona_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=14352f&output=webp&q=84",
+     "w": "Ciaccona (Wuthering Waves)",
+     "m": "Lulala! Lululala!|Wuthering Waves|3494266581"
+    },
+    {
+     "i": "hwuwa_cartethyia",
+     "ad": "Cartethyia",
+     "alt": "Rüzgar · Kılıç · Rinascita",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fe%2Fee%2FCartethyia_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=14352f&output=webp&q=84",
+     "w": "Cartethyia (Wuthering Waves)",
+     "m": "Against the Tide|Wuthering Waves|3494265981"
+    },
+    {
+     "i": "hwuwa_lupa",
+     "ad": "Lupa",
+     "alt": "Ateş · Büyük kılıç · Rinascita",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F1%2F12%2FLupa_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=3d1c1a&output=webp&q=84",
+     "w": "Lupa (Wuthering Waves)",
+     "m": "Running For Your Life|Wuthering Waves|3494257571"
+    },
+    {
+     "i": "hwuwa_phrolova",
+     "ad": "Phrolova",
+     "alt": "Karanlık · Rectifier · Fractsidus",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F3%2F32%2FPhrolova_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=331a31&output=webp&q=84",
+     "w": "Phrolova (Wuthering Waves)",
+     "m": "Requiem of the Beyond|Wuthering Waves|3494249011"
+    },
+    {
+     "i": "hwuwa_augusta",
+     "ad": "Augusta",
+     "alt": "Elektrik · Büyük kılıç · Rinascita",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fb%2Fb5%2FAugusta_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=2b1d42&output=webp&q=84",
+     "w": "Augusta (Wuthering Waves)",
+     "m": "Endless Pulse|Wuthering Waves|3542201281"
+    },
+    {
+     "i": "hwuwa_iuno",
+     "ad": "Iuno",
+     "alt": "Rüzgar · Eldiven · Rinascita",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F2%2F20%2FIuno_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=14352f&output=webp&q=84",
+     "w": "Iuno (Wuthering Waves)",
+     "m": "There's No Moonlight This Night|Wuthering Waves|3556441261"
+    },
+    {
+     "i": "hwuwa_galbrena",
+     "ad": "Galbrena",
+     "alt": "Ateş · Tabanca · Black Shores",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Ff%2Ff0%2FGalbrena_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=3d1c1a&output=webp&q=84",
+     "w": "Galbrena (Wuthering Waves)",
+     "m": "Aphelion [Galbrena's Lullaby]|Wuthering Waves|3577752991"
+    },
+    {
+     "i": "hwuwa_qiuyuan",
+     "ad": "Qiuyuan",
+     "alt": "Rüzgar · Kılıç · Huanglong",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F1%2F14%2FQiuyuan_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=14352f&output=webp&q=84",
+     "w": "Qiuyuan (Wuthering Waves)",
+     "m": "Where the Blade Never Sleeps|Wuthering Waves|3625301272"
+    },
+    {
+     "i": "hwuwa_chisa",
+     "ad": "Chisa",
+     "alt": "Karanlık · Büyük kılıç · Startorch Academy",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F8%2F8a%2FChisa_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=331a31&output=webp&q=84",
+     "w": "Chisa (Wuthering Waves)",
+     "m": "Slashing Bloom|Wuthering Waves|3689431182"
+    },
+    {
+     "i": "hwuwa_lynae",
+     "ad": "Lynae",
+     "alt": "Işık · Tabanca · Lahai-Roi",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F7%2F72%2FLynae_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=37311c&output=webp&q=84",
+     "w": "Lynae (Wuthering Waves)",
+     "m": "Catch Me If You Can|Wuthering Waves|3734839972"
+    },
+    {
+     "i": "hwuwa_mornye",
+     "ad": "Mornye",
+     "alt": "Ateş · Büyük kılıç · Lahai-Roi",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fd%2Fdb%2FMornye_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=3d1c1a&output=webp&q=84",
+     "w": "Mornye (Wuthering Waves)",
+     "m": "Unwritten in the Stars|Wuthering Waves|3770419792"
+    },
+    {
+     "i": "hwuwa_aemeath",
+     "ad": "Aemeath",
+     "alt": "Ateş · Kılıç · Lahai-Roi",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F6%2F60%2FAemeath_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=3d1c1a&output=webp&q=84",
+     "w": "Aemeath (Wuthering Waves)",
+     "m": "Paper Plane|Wuthering Waves|3780812372"
+    },
+    {
+     "i": "hwuwa_sigrika",
+     "ad": "Sigrika",
+     "alt": "Rüzgar · Eldiven · Lahai-Roi",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F7%2F7c%2FSigrika_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=14352f&output=webp&q=84",
+     "w": "Sigrika (Wuthering Waves)",
+     "m": "L!!!!ght|Wuthering Waves|3905169821"
+    },
+    {
+     "i": "hwuwa_hiyuki",
+     "ad": "Hiyuki",
+     "alt": "Buz · Kılıç · Lahai-Roi",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F7%2F72%2FHiyuki_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=15303c&output=webp&q=84",
+     "w": "Hiyuki (Wuthering Waves)",
+     "m": "Let There Be Snow|Wuthering Waves|4090464871"
+    },
+    {
+     "i": "hwuwa_denia",
+     "ad": "Denia",
+     "alt": "Ateş · Rectifier · Fractsidus",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fb%2Fb8%2FDenia_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=3d1c1a&output=webp&q=84",
+     "w": "Denia (Wuthering Waves)",
+     "m": "Dasvidaniya|Wuthering Waves|4030850861"
+    },
+    {
+     "i": "hwuwa_hsin",
+     "ad": "Hsin",
+     "alt": "Elektrik · Rectifier · Huanglong",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F0%2F08%2FHsin_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=2b1d42&output=webp&q=84",
+     "w": "Hsin (Wuthering Waves)",
+     "m": "Hsin's Wish|Wuthering Waves|4312613362"
+    },
+    {
+     "i": "hwuwa_lily",
+     "ad": "Lily",
+     "alt": "Işık · Tabanca · Somnoire",
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F3%2F3f%2FLily_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=37311c&output=webp&q=84",
+     "w": "Lily (Wuthering Waves)",
+     "m": "Lily Grace|Wuthering Waves|4396369691"
+    }
+   ]
+  },
+  {
+   "k": "endfd",
+   "ad": "Arknights: Endfield",
+   "alt": "32 operatör, tek şampiyon",
+   "gr": "Oyun",
+   "a": [
+    {
+     "i": "hendf_laevatain",
+     "ad": "Laevatain",
+     "alt": "Ateş · Hücumcu · Rhodes Island",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FLaevatain_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Laevatain (Arknights: Endfield)",
+     "u": [
+      "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/2b/ab/9a2bab85-6c60-cc47-9ac0-a6eb4d3d909b/mzaf_441361220579241737.plus.aac.p.m4a",
+      "Blurring",
+      "Metal Scar Radio"
+     ]
+    },
+    {
+     "i": "hendf_yvonne",
+     "ad": "Yvonne",
+     "alt": "Buz · Hücumcu · Endfield Industries",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FYvonne_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Yvonne (Arknights: Endfield)",
+     "u": [
+      "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/ef/69/c1ef69fd-671b-3fc6-107c-f4597164ef06/mzaf_2112271933053111395.plus.aac.p.m4a",
+      "Lollipop Neo-nista",
+      "Metal Scar Radio"
+     ]
+    },
+    {
+     "i": "hendf_gilberta",
+     "ad": "Gilberta",
+     "alt": "Doğa · Destek · Rhodes Island",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FGilberta_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Gilberta (Arknights: Endfield)",
+     "m": "Snapshot|Metal Scar Radio|3822296931"
+    },
+    {
+     "i": "hendf_rossi",
+     "ad": "Rossi",
+     "alt": "Fiziksel · Muhafız · Endfield Industries",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FRossi_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Rossi (Arknights: Endfield)",
+     "m": "My World (Blood Oath)|Metal Scar Radio|3931196811"
+    },
+    {
+     "i": "hendf_zhuangfangyi",
+     "ad": "Zhuang Fangyi",
+     "alt": "Elektrik · Hücumcu · Hongshan",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FZhuang_Fangyi_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Zhuang Fangyi (Arknights: Endfield)",
+     "m": "Yi|Metal Scar Radio|3975726261"
+    },
+    {
+     "i": "hendf_arcane",
+     "ad": "Arcane",
+     "alt": "Doğa · Büyücü · Hongshan",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FArcane_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Arcane (Arknights: Endfield)",
+     "m": "Guided by Echoes|Metal Scar Radio|4171130432"
+    },
+    {
+     "i": "hendf_camille",
+     "ad": "Camille",
+     "alt": "Ateş · Öncü · Seš'qa",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FCamille_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Camille (Arknights: Endfield)",
+     "u": [
+      "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/b0/bd/59b0bd50-4540-f316-9c60-fcf1fe4ddf5e/mzaf_287920440766432623.plus.aac.p.m4a",
+      "Under My Breath",
+      "Metal Scar Radio"
+     ]
+    },
+    {
+     "i": "hendf_typhoeus",
+     "ad": "Typhoeus",
+     "alt": "Doğa · Hücumcu · Rhodes Island",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FTyphoeus_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Typhoeus (Arknights: Endfield)",
+     "u": [
+      "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/ab/c5/f0abc530-861c-7034-9975-9eb660e547cf/mzaf_16600098403982408884.plus.aac.p.m4a",
+      "Fragmented Dreams",
+      "Metal Scar Radio"
+     ]
+    },
+    {
+     "i": "hendf_si",
+     "ad": "Si",
+     "alt": "Buz · Destek · Hongshan",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FSi_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Si (Arknights: Endfield)",
+     "u": [
+      "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/fd/69/21fd69e3-49bd-75f4-e008-0c7cdef39f48/mzaf_5373953816895056395.plus.aac.p.m4a",
+      "The Hour of Floral Rites",
+      "Metal Scar Radio"
+     ]
+    },
+    {
+     "i": "hendf_argentflow",
+     "ad": "Argent Flow",
+     "alt": "Elektrik · Muhafız · Hongshan",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FArgent_Flow_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Argent Flow (Arknights: Endfield)",
+     "u": [
+      "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/ca/03/aaca03af-574e-090a-b4b3-b41a9e01ed49/mzaf_591205717510038503.plus.aac.p.m4a",
+      "The Starry Flow Winds On",
+      "Metal Scar Radio"
+     ]
+    },
+    {
+     "i": "hendf_mifu",
+     "ad": "Mi Fu",
+     "alt": "Fiziksel · Muhafız · Hongshan",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FMi_Fu_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Mi Fu (Arknights: Endfield)",
+     "m": "Forevermore|Metal Scar Radio|4090505711"
+    },
+    {
+     "i": "hendf_liino",
+     "ad": "Liino",
+     "alt": "Elektrik · Destek · TGCC",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FLiino_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Liino (Arknights: Endfield)",
+     "m": "Mirairo Rider|Metal Scar Radio|4200576582"
+    },
+    {
+     "i": "hendf_kay",
+     "ad": "Kay",
+     "alt": "Doğa · Öncü · Rhodes Island",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FKay_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Kay (Arknights: Endfield)",
+     "u": [
+      "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/a6/75/02a67507-9f87-30ba-0f89-0c4d045598bf/mzaf_8802043291271544785.plus.aac.p.m4a",
+      "Just the Start",
+      "Metal Scar Radio"
+     ]
+    },
+    {
+     "i": "hendf_tangtang",
+     "ad": "Tangtang",
+     "alt": "Buz · Büyücü · Endfield Industries",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FTangtang_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Tangtang (Arknights: Endfield)",
+     "u": [
+      "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/2f/4a/652f4a8c-b39b-3bec-5d70-4ae6bbd951fc/mzaf_5806360114584344489.plus.aac.p.m4a",
+      "A Promise Makes a Home",
+      "Metal Scar Radio"
+     ]
+    },
+    {
+     "i": "hendf_endministrator",
+     "ad": "Endministrator",
+     "alt": "Fiziksel · Muhafız · Endfield Industries",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FEndministrator_%28Female%29_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Endministrator (Arknights: Endfield)",
+     "m": "Give Me Something (for Arknights Endfield)|OneRepublic|3840037991"
+    },
+    {
+     "i": "hendf_perlica",
+     "ad": "Perlica",
+     "alt": "Elektrik · Büyücü · Endfield Industries",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FPerlica_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Perlica (Arknights: Endfield)",
+     "m": "Rising Horizon|Metal Scar Radio|3945968831"
+    },
+    {
+     "i": "hendf_chenqianyu",
+     "ad": "Chen Qianyu",
+     "alt": "Fiziksel · Muhafız · Endfield Industries",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FChen_Qianyu_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Chen Qianyu (Arknights: Endfield)",
+     "m": "Blossoms Bring an Old Friend|Metal Scar Radio|3839172651"
+    },
+    {
+     "i": "hendf_ember",
+     "ad": "Ember",
+     "alt": "Ateş · Savunmacı · Order of Steel Oath",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FEmber_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Ember (Arknights: Endfield)",
+     "m": "Pheonix on the Rise|Metal Scar Radio|3945968801"
+    },
+    {
+     "i": "hendf_lastrite",
+     "ad": "Last Rite",
+     "alt": "Buz · Hücumcu · Seš'qa",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FLast_Rite_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Last Rite (Arknights: Endfield)",
+     "m": "Army of Angels|Metal Scar Radio|3945968821"
+    },
+    {
+     "i": "hendf_lifeng",
+     "ad": "Lifeng",
+     "alt": "Fiziksel · Muhafız · Hongshan",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FLifeng_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Lifeng (Arknights: Endfield)",
+     "m": "Of Grace and Gentle Might|Metal Scar Radio|3839172771"
+    },
+    {
+     "i": "hendf_ardelia",
+     "ad": "Ardelia",
+     "alt": "Doğa · Destek · Rhodes Island",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FArdelia_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Ardelia (Arknights: Endfield)",
+     "m": "Misty Grove|Metal Scar Radio|3839172591"
+    },
+    {
+     "i": "hendf_pogranichnik",
+     "ad": "Pogranichnik",
+     "alt": "Fiziksel · Öncü · Rhodes Island",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FPogranichnik_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Pogranichnik (Arknights: Endfield)",
+     "m": "Marching Onwards|Metal Scar Radio|3839172611"
+    },
+    {
+     "i": "hendf_xaihi",
+     "ad": "Xaihi",
+     "alt": "Buz · Destek · Cabal of Tranquility",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FXaihi_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Xaihi (Arknights: Endfield)",
+     "m": "The Settling Gaze|Metal Scar Radio|3839172601"
+    },
+    {
+     "i": "hendf_wulfgard",
+     "ad": "Wulfgard",
+     "alt": "Ateş · Büyücü · Endfield Industries",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FWulfgard_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Wulfgard (Arknights: Endfield)",
+     "m": "Forge|Metal Scar Radio|3839172811"
+    },
+    {
+     "i": "hendf_avywenna",
+     "ad": "Avywenna",
+     "alt": "Elektrik · Hücumcu · TGCC",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FAvywenna_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Avywenna (Arknights: Endfield)",
+     "m": "New Frontier|Metal Scar Radio|3945968811"
+    },
+    {
+     "i": "hendf_arclight",
+     "ad": "Arclight",
+     "alt": "Elektrik · Öncü · Hannabit Circuit",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FArclight_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Arclight (Arknights: Endfield)",
+     "m": "Rekindled|Metal Scar Radio|4095951271"
+    },
+    {
+     "i": "hendf_alesh",
+     "ad": "Alesh",
+     "alt": "Buz · Öncü · UWST",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FAlesh_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Alesh (Arknights: Endfield)",
+     "m": "Pools in the Ice Cave|Metal Scar Radio|3839172621"
+    },
+    {
+     "i": "hendf_dapan",
+     "ad": "Da Pan",
+     "alt": "Fiziksel · Hücumcu · Hongshan",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FDa_Pan_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Da Pan (Arknights: Endfield)",
+     "m": "Crimson in the Crag|Metal Scar Radio|3839172751"
+    },
+    {
+     "i": "hendf_snowshine",
+     "ad": "Snowshine",
+     "alt": "Buz · Savunmacı · Rhodes Island",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FSnowshine_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Snowshine (Arknights: Endfield)",
+     "m": "Frozen Mist|Metal Scar Radio|4260410221"
+    },
+    {
+     "i": "hendf_akekuri",
+     "ad": "Akekuri",
+     "alt": "Ateş · Öncü · Endfield Industries",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FAkekuri_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Akekuri (Arknights: Endfield)",
+     "m": "New Foundation|Metal Scar Radio|3839172801"
+    },
+    {
+     "i": "hendf_purrchena",
+     "ad": "Purrchena",
+     "alt": "Fiziksel · Savunmacı · TGCC",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FPurrchena_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Purrchena (Arknights: Endfield)",
+     "m": "Strings of Hue|Metal Scar Radio|3839172691"
+    },
+    {
+     "i": "hendf_mimino",
+     "ad": "Mimino",
+     "alt": "Fiziksel · Destek · UWST",
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FMimino_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+     "w": "Mimino (Arknights: Endfield)",
+     "m": "Waffle-Hued Spinning Rays of Light|Metal Scar Radio|4435249411"
+    }
+   ]
+  },
+  {
    "k": "okah",
    "ad": "Oyun yıldızları",
    "alt": "16 oyun, tek kahraman",
@@ -4791,6 +5351,947 @@
     }
    ],
    "gr": "Oyun"
+  },
+  {
+   "k": "wuwa",
+   "ad": "Wuthering Waves",
+   "alt": "Solaris-3'te ne kadar gezdin?",
+   "gr": "Oyun",
+   "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fd%2Fd4%2FCamellya_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=331a31&output=webp&q=84",
+   "s": [
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Camellya",
+      "Cantarella",
+      "Phrolova",
+      "Roccia"
+     ],
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fd%2Fd4%2FCamellya_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=331a31&output=webp&q=84"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Shorekeeper",
+      "Jinhsi",
+      "Iuno",
+      "Hiyuki"
+     ],
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F8%2F8c%2FShorekeeper_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=37311c&output=webp&q=84"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Carlotta",
+      "Phoebe",
+      "Augusta",
+      "Galbrena"
+     ],
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fd%2Fda%2FCarlotta_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=15303c&output=webp&q=84"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Changli",
+      "Yinlin",
+      "Lupa",
+      "Brant"
+     ],
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fd%2Fd2%2FChangli_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=3d1c1a&output=webp&q=84"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Jiyan",
+      "Qiuyuan",
+      "Xiangli Yao",
+      "Brant"
+     ],
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F5%2F56%2FJiyan_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=14352f&output=webp&q=84"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Encore",
+      "Lily",
+      "Denia",
+      "Sigrika"
+     ],
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Ff%2Ff7%2FEncore_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=3d1c1a&output=webp&q=84"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Aemeath",
+      "Lynae",
+      "Mornye",
+      "Ciaccona"
+     ],
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F6%2F60%2FAemeath_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=3d1c1a&output=webp&q=84"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Zani",
+      "Chisa",
+      "Zhezhi",
+      "Jianxin"
+     ],
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fe%2Fea%2FZani_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=37311c&output=webp&q=84"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Sigrika",
+      "Encore",
+      "Phoebe",
+      "Cartethyia"
+     ],
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F7%2F7c%2FSigrika_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=14352f&output=webp&q=84"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Cantarella",
+      "Shorekeeper",
+      "Lily",
+      "Mornye"
+     ],
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fb%2Fb3%2FCantarella_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=331a31&output=webp&q=84"
+    },
+    {
+     "s": "Jinhsi hangi elementi kullanır?",
+     "c": [
+      "Işık (Spectro)",
+      "Elektrik (Electro)",
+      "Buz (Glacio)",
+      "Ateş (Fusion)"
+     ]
+    },
+    {
+     "s": "Carlotta hangi elementi kullanır?",
+     "c": [
+      "Buz (Glacio)",
+      "Karanlık (Havoc)",
+      "Ateş (Fusion)",
+      "Rüzgar (Aero)"
+     ]
+    },
+    {
+     "s": "Augusta hangi elementi kullanır?",
+     "c": [
+      "Elektrik (Electro)",
+      "Rüzgar (Aero)",
+      "Karanlık (Havoc)",
+      "Ateş (Fusion)"
+     ]
+    },
+    {
+     "s": "Jiyan hangi elementi kullanır?",
+     "c": [
+      "Rüzgar (Aero)",
+      "Işık (Spectro)",
+      "Ateş (Fusion)",
+      "Elektrik (Electro)"
+     ]
+    },
+    {
+     "s": "Camellya hangi elementi kullanır?",
+     "c": [
+      "Karanlık (Havoc)",
+      "Işık (Spectro)",
+      "Buz (Glacio)",
+      "Elektrik (Electro)"
+     ]
+    },
+    {
+     "s": "Lupa hangi elementi kullanır?",
+     "c": [
+      "Ateş (Fusion)",
+      "Elektrik (Electro)",
+      "Rüzgar (Aero)",
+      "Işık (Spectro)"
+     ]
+    },
+    {
+     "s": "Hiyuki hangi elementi kullanır?",
+     "c": [
+      "Buz (Glacio)",
+      "Işık (Spectro)",
+      "Ateş (Fusion)",
+      "Rüzgar (Aero)"
+     ]
+    },
+    {
+     "s": "Jinhsi hangi silahı kullanır?",
+     "c": [
+      "Büyük kılıç",
+      "Kılıç",
+      "Eldiven",
+      "Tabanca"
+     ],
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fb%2Fb2%2FJinhsi_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=37311c&output=webp&q=84"
+    },
+    {
+     "s": "Xiangli Yao hangi silahı kullanır?",
+     "c": [
+      "Eldiven",
+      "Rectifier",
+      "Kılıç",
+      "Tabanca"
+     ],
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fc%2Fc8%2FXiangli_Yao_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=2b1d42&output=webp&q=84"
+    },
+    {
+     "s": "Carlotta hangi silahı kullanır?",
+     "c": [
+      "Tabanca",
+      "Rectifier",
+      "Kılıç",
+      "Büyük kılıç"
+     ],
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fd%2Fda%2FCarlotta_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=15303c&output=webp&q=84"
+    },
+    {
+     "s": "Changli hangi silahı kullanır?",
+     "c": [
+      "Kılıç",
+      "Rectifier",
+      "Eldiven",
+      "Tabanca"
+     ],
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Fd%2Fd2%2FChangli_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=3d1c1a&output=webp&q=84"
+    },
+    {
+     "s": "Galbrena hangi silahı kullanır?",
+     "c": [
+      "Tabanca",
+      "Büyük kılıç",
+      "Kılıç",
+      "Eldiven"
+     ],
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2Ff%2Ff0%2FGalbrena_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=3d1c1a&output=webp&q=84"
+    },
+    {
+     "s": "Lupa hangi silahı kullanır?",
+     "c": [
+      "Büyük kılıç",
+      "Rectifier",
+      "Kılıç",
+      "Tabanca"
+     ],
+     "g": "https://wsrv.nl/?url=static.wikia.nocookie.net%2Fwutheringwaves%2Fimages%2F1%2F12%2FLupa_Full_Sprite.png&trim=10&w=900&h=1200&fit=cover&a=top&bg=3d1c1a&output=webp&q=84"
+    },
+    {
+     "s": "Bu şarkı hangi karakterin?",
+     "c": [
+      "Cartethyia",
+      "Phoebe",
+      "Zani",
+      "Iuno"
+     ],
+     "m": "Against the Tide|Wuthering Waves|3494265981"
+    },
+    {
+     "s": "Bu şarkı hangi karakterin?",
+     "c": [
+      "Phrolova",
+      "Cantarella",
+      "Camellya",
+      "Roccia"
+     ],
+     "m": "Requiem of the Beyond|Wuthering Waves|3494249011"
+    },
+    {
+     "s": "Bu şarkı hangi karakterin?",
+     "c": [
+      "Aemeath",
+      "Lynae",
+      "Sigrika",
+      "Mornye"
+     ],
+     "m": "Paper Plane|Wuthering Waves|3780812372"
+    },
+    {
+     "s": "Bu şarkı hangi karakterin?",
+     "c": [
+      "Zani",
+      "Carlotta",
+      "Augusta",
+      "Galbrena"
+     ],
+     "m": "Off Work?|Wuthering Waves|3494301601"
+    },
+    {
+     "s": "Bu şarkı hangi karakterin?",
+     "c": [
+      "Lupa",
+      "Brant",
+      "Changli",
+      "Encore"
+     ],
+     "m": "Running For Your Life|Wuthering Waves|3494257571"
+    },
+    {
+     "s": "Oyunun ana karakterinin adı nedir?",
+     "c": [
+      "Rover",
+      "Yangyang",
+      "Traveler",
+      "Wanderer"
+     ]
+    },
+    {
+     "s": "Oyun hangi gezegende geçer?",
+     "c": [
+      "Solaris-3",
+      "Teyvat",
+      "Talos-II",
+      "Lahai-Roi"
+     ]
+    },
+    {
+     "s": "Rover'ın ilk gezdiği ulus hangisidir?",
+     "c": [
+      "Huanglong",
+      "Rinascita",
+      "Black Shores",
+      "New Federation"
+     ]
+    },
+    {
+     "s": "Rover'ın ikinci durağı olan adalar ülkesi hangisidir?",
+     "c": [
+      "Rinascita",
+      "Huanglong",
+      "Lahai-Roi",
+      "Mt. Firmament"
+     ]
+    },
+    {
+     "s": "Jinzhou'yu koruyan Sentinel kimdir?",
+     "c": [
+      "Jué",
+      "Imperator",
+      "Abby",
+      "Fleurdelys"
+     ]
+    },
+    {
+     "s": "Jinzhou'nun yöneticisi (Magistrate) kimdir?",
+     "c": [
+      "Jinhsi",
+      "Changli",
+      "Yinlin",
+      "Sanhua"
+     ]
+    },
+    {
+     "s": "Jinhsi'nin hocası kimdir?",
+     "c": [
+      "Changli",
+      "Yinlin",
+      "Baizhi",
+      "Shorekeeper"
+     ]
+    },
+    {
+     "s": "Midnight Rangers'ın generali kimdir?",
+     "c": [
+      "Jiyan",
+      "Calcharo",
+      "Yuanwu",
+      "Qiuyuan"
+     ]
+    },
+    {
+     "s": "Oyunun en büyük kötü örgütü hangisidir?",
+     "c": [
+      "Fractsidus",
+      "Fatui",
+      "Black Shores",
+      "Landbreakers"
+     ]
+    },
+    {
+     "s": "Rover'ın işaretinin içinde yaşayan yol arkadaşı kimdir?",
+     "c": [
+      "Abby",
+      "Cosmos",
+      "Paimon",
+      "Pom-Pom"
+     ]
+    },
+    {
+     "s": "Oyundaki canavarlara ne ad verilir?",
+     "c": [
+      "Tacet Discord",
+      "Hilichurl",
+      "Aggeloi",
+      "Heartless"
+     ]
+    },
+    {
+     "s": "Yenilen canavardan kalıp savaşta kullanılan güce ne denir?",
+     "c": [
+      "Echo",
+      "Artifact",
+      "Relic",
+      "Vision"
+     ]
+    },
+    {
+     "s": "Karakter çekmek için biriktirilen değerli para hangisidir?",
+     "c": [
+      "Astrite",
+      "Shell Credit",
+      "Primogem",
+      "Oroberyl"
+     ]
+    },
+    {
+     "s": "Günlük harcanan enerjinin adı nedir?",
+     "c": [
+      "Waveplate",
+      "Resin",
+      "Stamina",
+      "Astrite"
+     ]
+    },
+    {
+     "s": "Encore'un yanından ayırmadığı iki kuzunun adı nedir?",
+     "c": [
+      "Cloudy ve Cosmos",
+      "Baa ve Boo",
+      "Luna ve Sol",
+      "Coco ve Milk"
+     ]
+    },
+    {
+     "s": "Cartethyia'nın savaşta dönüştüğü hâlinin adı nedir?",
+     "c": [
+      "Fleurdelys",
+      "Imperator",
+      "Phrolova",
+      "Leviathan"
+     ]
+    },
+    {
+     "s": "Brant ve Roccia hangi topluluktandır?",
+     "c": [
+      "Troupe of Fools",
+      "Midnight Rangers",
+      "Order of the Deep",
+      "Séance Society"
+     ]
+    },
+    {
+     "s": "Aemeath'in sahne adı nedir?",
+     "c": [
+      "Fleet Snowfluff",
+      "Daisy Crown",
+      "Snow Bunny",
+      "Little Comet"
+     ]
+    },
+    {
+     "s": "Startorch Academy hangi bölgededir?",
+     "c": [
+      "Lahai-Roi",
+      "Rinascita",
+      "Huanglong",
+      "Black Shores"
+     ]
+    },
+    {
+     "s": "Lucy ve Rebecca hangi yapımdan konuk geldi?",
+     "c": [
+      "Cyberpunk: Edgerunners",
+      "NieR: Automata",
+      "Persona 5",
+      "Ghost in the Shell"
+     ]
+    },
+    {
+     "s": "Wuthering Waves'i hangi şirket geliştirdi?",
+     "c": [
+      "Kuro Games",
+      "miHoYo",
+      "Hypergryph",
+      "Tencent"
+     ]
+    },
+    {
+     "s": "Oyun hangi yıl çıktı?",
+     "c": [
+      "2024",
+      "2022",
+      "2023",
+      "2025"
+     ]
+    }
+   ]
+  },
+  {
+   "k": "endfield",
+   "ad": "Arknights: Endfield",
+   "alt": "Talos-II'yi ne kadar tanıyorsun?",
+   "gr": "Oyun",
+   "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FYvonne_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84",
+   "s": [
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Laevatain",
+      "Ember",
+      "Akekuri",
+      "Rossi"
+     ],
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FLaevatain_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Yvonne",
+      "Typhoeus",
+      "Liino",
+      "Kay"
+     ],
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FYvonne_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Gilberta",
+      "Ardelia",
+      "Avywenna",
+      "Purrchena"
+     ],
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FGilberta_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Zhuang Fangyi",
+      "Arcane",
+      "Si",
+      "Chen Qianyu"
+     ],
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FZhuang_Fangyi_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Typhoeus",
+      "Yvonne",
+      "Camille",
+      "Xaihi"
+     ],
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FTyphoeus_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Last Rite",
+      "Snowshine",
+      "Perlica",
+      "Alesh"
+     ],
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FLast_Rite_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Wulfgard",
+      "Lifeng",
+      "Pogranichnik",
+      "Arclight"
+     ],
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FWulfgard_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Mi Fu",
+      "Tangtang",
+      "Si",
+      "Mimino"
+     ],
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FMi_Fu_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Camille",
+      "Lifeng",
+      "Wulfgard",
+      "Alesh"
+     ],
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FCamille_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84"
+    },
+    {
+     "s": "Bu karakter kim?",
+     "c": [
+      "Da Pan",
+      "Snowshine",
+      "Endministrator",
+      "Ember"
+     ],
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FDa_Pan_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84"
+    },
+    {
+     "s": "Laevatain hangi elementi kullanır?",
+     "c": [
+      "Ateş (Heat)",
+      "Elektrik (Electric)",
+      "Fiziksel (Physical)",
+      "Buz (Cryo)"
+     ]
+    },
+    {
+     "s": "Yvonne hangi elementi kullanır?",
+     "c": [
+      "Buz (Cryo)",
+      "Doğa (Nature)",
+      "Fiziksel (Physical)",
+      "Elektrik (Electric)"
+     ]
+    },
+    {
+     "s": "Zhuang Fangyi hangi elementi kullanır?",
+     "c": [
+      "Elektrik (Electric)",
+      "Fiziksel (Physical)",
+      "Ateş (Heat)",
+      "Buz (Cryo)"
+     ]
+    },
+    {
+     "s": "Gilberta hangi elementi kullanır?",
+     "c": [
+      "Doğa (Nature)",
+      "Buz (Cryo)",
+      "Fiziksel (Physical)",
+      "Elektrik (Electric)"
+     ]
+    },
+    {
+     "s": "Rossi hangi elementi kullanır?",
+     "c": [
+      "Fiziksel (Physical)",
+      "Doğa (Nature)",
+      "Elektrik (Electric)",
+      "Ateş (Heat)"
+     ]
+    },
+    {
+     "s": "Tangtang hangi elementi kullanır?",
+     "c": [
+      "Buz (Cryo)",
+      "Ateş (Heat)",
+      "Doğa (Nature)",
+      "Elektrik (Electric)"
+     ]
+    },
+    {
+     "s": "Ember hangi sınıftandır?",
+     "c": [
+      "Savunmacı (Defender)",
+      "Muhafız (Guard)",
+      "Öncü (Vanguard)",
+      "Büyücü (Caster)"
+     ],
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FEmber_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84"
+    },
+    {
+     "s": "Arcane hangi sınıftandır?",
+     "c": [
+      "Büyücü (Caster)",
+      "Savunmacı (Defender)",
+      "Muhafız (Guard)",
+      "Hücumcu (Striker)"
+     ],
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FArcane_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84"
+    },
+    {
+     "s": "Ardelia hangi sınıftandır?",
+     "c": [
+      "Destek (Supporter)",
+      "Öncü (Vanguard)",
+      "Savunmacı (Defender)",
+      "Muhafız (Guard)"
+     ],
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FArdelia_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84"
+    },
+    {
+     "s": "Kay hangi sınıftandır?",
+     "c": [
+      "Öncü (Vanguard)",
+      "Destek (Supporter)",
+      "Hücumcu (Striker)",
+      "Büyücü (Caster)"
+     ],
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FKay_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84"
+    },
+    {
+     "s": "Last Rite hangi sınıftandır?",
+     "c": [
+      "Hücumcu (Striker)",
+      "Savunmacı (Defender)",
+      "Destek (Supporter)",
+      "Büyücü (Caster)"
+     ],
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FLast_Rite_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84"
+    },
+    {
+     "s": "Chen Qianyu hangi sınıftandır?",
+     "c": [
+      "Muhafız (Guard)",
+      "Destek (Supporter)",
+      "Hücumcu (Striker)",
+      "Savunmacı (Defender)"
+     ],
+     "g": "https://wsrv.nl/?url=endfield.wiki.gg%2Fimages%2FChen_Qianyu_Splash_Art.png&precrop&cx=524&cy=340&cw=1000&ch=1333&w=900&h=1200&fit=cover&bg=17191d&output=webp&q=84"
+    },
+    {
+     "s": "Bu şarkı hangi karakterin?",
+     "c": [
+      "Laevatain",
+      "Ember",
+      "Camille",
+      "Yvonne"
+     ],
+     "u": [
+      "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/2b/ab/9a2bab85-6c60-cc47-9ac0-a6eb4d3d909b/mzaf_441361220579241737.plus.aac.p.m4a",
+      "Blurring",
+      "Metal Scar Radio"
+     ]
+    },
+    {
+     "s": "Bu şarkı hangi karakterin?",
+     "c": [
+      "Yvonne",
+      "Liino",
+      "Tangtang",
+      "Kay"
+     ],
+     "u": [
+      "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/ef/69/c1ef69fd-671b-3fc6-107c-f4597164ef06/mzaf_2112271933053111395.plus.aac.p.m4a",
+      "Lollipop Neo-nista",
+      "Metal Scar Radio"
+     ]
+    },
+    {
+     "s": "Bu şarkı hangi karakterin?",
+     "c": [
+      "Gilberta",
+      "Ardelia",
+      "Rossi",
+      "Si"
+     ],
+     "m": "Snapshot|Metal Scar Radio|3822296931"
+    },
+    {
+     "s": "Bu şarkı hangi karakterin?",
+     "c": [
+      "Zhuang Fangyi",
+      "Argent Flow",
+      "Mi Fu",
+      "Arcane"
+     ],
+     "m": "Yi|Metal Scar Radio|3975726261"
+    },
+    {
+     "s": "Bu şarkı hangi karakterin?",
+     "c": [
+      "Liino",
+      "Yvonne",
+      "Kay",
+      "Tangtang"
+     ],
+     "m": "Mirairo Rider|Metal Scar Radio|4200576582"
+    },
+    {
+     "s": "Oyun hangi uyduda geçer?",
+     "c": [
+      "Talos-II",
+      "Solaris-3",
+      "Terra",
+      "Europa"
+     ]
+    },
+    {
+     "s": "Bu uydu hangi gaz devinin çevresinde döner?",
+     "c": [
+      "Talos",
+      "Jüpiter",
+      "Terra",
+      "Hongshan"
+     ]
+    },
+    {
+     "s": "Oyuncunun yönettiği karakterin unvanı nedir?",
+     "c": [
+      "Endministrator",
+      "Doctor",
+      "Commander",
+      "Trailblazer"
+     ]
+    },
+    {
+     "s": "Oyuncunun başında olduğu şirket hangisidir?",
+     "c": [
+      "Endfield Industries",
+      "Rhodes Island",
+      "Penguin Logistics",
+      "Hyperion Corp"
+     ]
+    },
+    {
+     "s": "Uygarlığın ana enerji kaynağı olan kristal hangisidir?",
+     "c": [
+      "Originium",
+      "Oroberyl",
+      "Kyber",
+      "Vibranium"
+     ]
+    },
+    {
+     "s": "Halkalı, taştan ve topraktan oluşan düşmanlara ne denir?",
+     "c": [
+      "Aggeloi",
+      "Tacet Discord",
+      "Reunion",
+      "Hilichurl"
+     ]
+    },
+    {
+     "s": "Talos-II'deki haydut gruplarına verilen ad nedir?",
+     "c": [
+      "Landbreakers",
+      "Fractsidus",
+      "Midnight Rangers",
+      "Fatui"
+     ]
+    },
+    {
+     "s": "Hikâyenin ilk bölümü hangi bölgede geçer?",
+     "c": [
+      "Valley IV",
+      "Wuling",
+      "Lungmen",
+      "Jinzhou"
+     ]
+    },
+    {
+     "s": "Bambu ormanlarıyla ünlü ikinci bölge hangisidir?",
+     "c": [
+      "Wuling",
+      "Valley IV",
+      "Liyue",
+      "Chernobog"
+     ]
+    },
+    {
+     "s": "Oyundaki fabrika sisteminin kısaltması nedir?",
+     "c": [
+      "AIC",
+      "UWST",
+      "TGCC",
+      "HAS"
+     ]
+    },
+    {
+     "s": "Operatör çekmek için kullanılan değerli taş hangisidir?",
+     "c": [
+      "Oroberyl",
+      "T-Creds",
+      "Originium",
+      "Astrite"
+     ]
+    },
+    {
+     "s": "Yükseltmelerde her yerde geçen para birimi hangisidir?",
+     "c": [
+      "T-Creds",
+      "Mora",
+      "LMD",
+      "Shell Credit"
+     ]
+    },
+    {
+     "s": "Endfield hangi oyunun evreninden doğdu?",
+     "c": [
+      "Arknights",
+      "Honkai",
+      "Punishing: Gray Raven",
+      "Azur Lane"
+     ]
+    },
+    {
+     "s": "Endfield'i hangi şirket geliştirdi?",
+     "c": [
+      "Hypergryph",
+      "Kuro Games",
+      "miHoYo",
+      "NetEase"
+     ]
+    },
+    {
+     "s": "Oyun hangi yıl çıktı?",
+     "c": [
+      "2026",
+      "2023",
+      "2024",
+      "2025"
+     ]
+    },
+    {
+     "s": "\"Give Me Something\" şarkısını oyun için kim söyledi?",
+     "c": [
+      "OneRepublic",
+      "Imagine Dragons",
+      "Coldplay",
+      "Linkin Park"
+     ]
+    },
+    {
+     "s": "Çıkış fragmanındaki \"WE ARE EMPIRE\" hangi grubun?",
+     "c": [
+      "Starset",
+      "Skillet",
+      "Muse",
+      "Evanescence"
+     ]
+    },
+    {
+     "s": "Kay'in gerçek adı nedir?",
+     "c": [
+      "Cerube",
+      "Rossina",
+      "Wulfperl",
+      "Cosmos"
+     ]
+    },
+    {
+     "s": "Rossi hangi klanla bağlantılıdır?",
+     "c": [
+      "The Pack",
+      "Bonekrushers",
+      "Sandreavers",
+      "Black Shores"
+     ]
+    },
+    {
+     "s": "Zhuang Fangyi hangi ırktandır?",
+     "c": [
+      "Kylin",
+      "Lupo",
+      "Sankta",
+      "Feline"
+     ]
+    }
+   ]
   },
   {
    "k": "oyunlar",
