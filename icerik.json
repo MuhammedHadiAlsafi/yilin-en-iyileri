@@ -8,7 +8,8 @@
    "karsi": [
     "marvel",
     "dc"
-   ]
+   ],
+   "gr": "Kahramanlar"
   },
   {
    "k": "marvel",
@@ -143,7 +144,8 @@
      "w": "Moon Knight",
      "m": "Moon Knight|Hesham Nazih|1728976967"
     }
-   ]
+   ],
+   "gr": "Kahramanlar"
   },
   {
    "k": "dc",
@@ -277,6 +279,1459 @@
      "g": "p:tt13146488",
      "w": "Peacemaker (character)",
      "m": "Do Ya Wanna Taste It|Wig Wam|16171484"
+    }
+   ],
+   "gr": "Kahramanlar"
+  },
+  {
+   "k": "kotu",
+   "ad": "Efsane kötüler",
+   "alt": "En iyi kötü kim?",
+   "a": [
+    {
+     "i": "hkotu1",
+     "ad": "Joker",
+     "alt": "neden bu kadar ciddisin?",
+     "g": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@master/api/images/lg/370-joker.jpg",
+     "w": "Joker (character)",
+     "m": "That's Life (2008 Remastered)|Frank Sinatra|71483074"
+    },
+    {
+     "i": "hkotu2",
+     "ad": "Darth Vader",
+     "alt": "nefesi bile yeter",
+     "g": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@master/api/images/lg/208-darth-vader.jpg",
+     "w": "Darth Vader",
+     "m": "The Imperial March (Darth Vader's Theme)|John Williams|493842012"
+    },
+    {
+     "i": "hkotu3",
+     "ad": "Thanos",
+     "alt": "tek şıklatma",
+     "g": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@master/api/images/lg/655-thanos.jpg",
+     "w": "Thanos",
+     "m": "Even for You|Alan Silvestri|491889382"
+    },
+    {
+     "i": "hkotu4",
+     "ad": "Loki",
+     "alt": "hilenin tanrısı",
+     "g": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@master/api/images/lg/414-loki.jpg",
+     "w": "Loki (Marvel Comics)",
+     "m": "Loki Green Theme|Natalie Holt|1418010072"
+    },
+    {
+     "i": "hkotu5",
+     "ad": "Voldemort",
+     "alt": "adı anılmaması gereken kişi",
+     "g": "https://static.wikia.nocookie.net/harrypotter/images/9/97/Voldemort_Headshot_DHF1.png/revision/latest?cb=20161203031453",
+     "w": "Lord Voldemort",
+     "m": "Voldemort|Patrick Doyle|789633"
+    },
+    {
+     "i": "hkotu6",
+     "ad": "Sauron",
+     "alt": "her şeyi gören göz",
+     "g": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@master/api/images/lg/574-sauron.jpg",
+     "w": "Sauron",
+     "m": "The Prophecy|Howard Shore|14628815"
+    },
+    {
+     "i": "hkotu7",
+     "ad": "Hannibal Lecter",
+     "alt": "akşam yemeğine gitme",
+     "g": "p:tt0212985",
+     "w": "Hannibal Lecter",
+     "m": "Lecter In Memphis|Howard Shore|2523702"
+    },
+    {
+     "i": "hkotu8",
+     "ad": "Terminator",
+     "alt": "geri döneceğim",
+     "g": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@master/api/images/lg/650-t-800.jpg",
+     "w": "Terminator (character)",
+     "m": "Main Title Terminator 2 Theme|Brad Fiedel|142745594"
+    },
+    {
+     "i": "hkotu9",
+     "ad": "Freddy Krueger",
+     "alt": "sakın uyuma",
+     "g": "p:tt1179056",
+     "w": "Freddy Krueger",
+     "m": "Main Title (A Nightmare on Elm Street)|Charles Bernstein|647289582"
+    },
+    {
+     "i": "hkotu10",
+     "ad": "Michael Myers",
+     "alt": "yavaş yürür, hep yetişir",
+     "g": "https://static.wikia.nocookie.net/villains/images/4/4f/MICHAELMYERSHD.jpg/revision/latest?cb=20240224020023",
+     "w": "Michael Myers (Halloween)",
+     "m": "Halloween Theme|John Carpenter|555263792"
+    },
+    {
+     "i": "hkotu11",
+     "ad": "Predator",
+     "alt": "ormandaki görünmez avcı",
+     "g": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@master/api/images/lg/526-predator.jpg",
+     "w": "Predator (fictional species)",
+     "m": "Predator- Main Title|Alan Silvestri|21582541"
+    },
+    {
+     "i": "hkotu12",
+     "ad": "Scar",
+     "alt": "kardeşini uçurumdan attı",
+     "g": "https://static.wikia.nocookie.net/disney/images/6/66/Profile_-_Scar.jpeg/revision/latest?cb=20260309065514",
+     "w": "Scar (The Lion King)",
+     "m": "Be Prepared|Jeremy Irons|24307591"
+    },
+    {
+     "i": "hkotu13",
+     "ad": "Malefiz",
+     "alt": "davet edilmeyince lanetledi",
+     "g": "p:tt1587310",
+     "w": "Maleficent",
+     "m": "Once Upon a Dream|Lana Del Rey|74461781"
+    },
+    {
+     "i": "hkotu14",
+     "ad": "Ajan Smith",
+     "alt": "Bay Anderson'ın kâbusu",
+     "g": "https://static.wikia.nocookie.net/matrix/images/4/4d/Agent-smith-the-matrix-movie-hd-wallpaper-2880x1800-4710.png/revision/latest?cb=20250617223739",
+     "w": "Agent Smith",
+     "u": [
+      "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/81/ab/cc81ab1f-978b-e170-b773-3d2ec5cb6043/mzaf_6735656694933035279.plus.aac.p.m4a",
+      "Clubbed to Death",
+      "Rob Dougan"
+     ]
+    },
+    {
+     "i": "hkotu15",
+     "ad": "Pennywise",
+     "alt": "kırmızı balon ister misin?",
+     "g": "p:tt1396484",
+     "w": "It (character)",
+     "m": "Every 27 Years|Benjamin Wallfisch|647378082"
+    },
+    {
+     "i": "hkotu16",
+     "ad": "Ghostface",
+     "alt": "en sevdiğin korku filmi ne?",
+     "g": "https://static.wikia.nocookie.net/scream/images/a/a5/Ghostface-Profile.jpg/revision/latest?cb=20260321212944",
+     "w": "Ghostface (Scream)",
+     "m": "Red Right Hand|Nick Cave & The Bad Seeds|3782900242"
+    }
+   ],
+   "gr": "Kahramanlar"
+  },
+  {
+   "k": "akah",
+   "ad": "Anime yıldızları",
+   "alt": "16 anime, tek kahraman",
+   "a": [
+    {
+     "i": "hakah1",
+     "ad": "Goku",
+     "alt": "Dragon Ball",
+     "g": "https://static.wikia.nocookie.net/dragonball/images/b/ba/Goku_anime_profile.png/revision/latest?cb=20250723190513",
+     "w": "Goku",
+     "m": "CHA-LA HEAD-CHA-LA (2005 ver.)|Kageyama Hironobu|1576033002"
+    },
+    {
+     "i": "hakah2",
+     "ad": "Naruto",
+     "alt": "Naruto",
+     "g": "https://static.wikia.nocookie.net/naruto/images/d/d6/Naruto_Part_I.png/revision/latest?cb=20251228135525",
+     "w": "Naruto Uzumaki",
+     "m": "Blue Bird|Ikimonogakari|121134202"
+    },
+    {
+     "i": "hakah3",
+     "ad": "Luffy",
+     "alt": "One Piece",
+     "g": "https://static.wikia.nocookie.net/onepiece/images/6/6d/Monkey_D._Luffy_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20260611004637",
+     "w": "Monkey D. Luffy",
+     "m": "We Are!|Hiroshi Kitadani|3033808841"
+    },
+    {
+     "i": "hakah4",
+     "ad": "Eren Yeager",
+     "alt": "Attack on Titan",
+     "g": "https://cdn.myanimelist.net/images/anime/10/47347l.jpg",
+     "w": "Eren Yeager",
+     "m": "Guren No Yumiya|Linked Horizon|472698952"
+    },
+    {
+     "i": "hakah5",
+     "ad": "Light Yagami",
+     "alt": "Death Note",
+     "g": "https://static.wikia.nocookie.net/deathnote/images/0/05/299276.jpg/revision/latest?cb=20160609084120",
+     "w": "Light Yagami",
+     "m": "the WORLD (TV Size)|Nightmare|2665292502"
+    },
+    {
+     "i": "hakah6",
+     "ad": "Saitama",
+     "alt": "One-Punch Man",
+     "g": "https://static.wikia.nocookie.net/onepunchman/images/f/ff/Saitama_Manga_Profile.png/revision/latest?cb=20220825051134",
+     "w": "Saitama (One-Punch Man)",
+     "m": "THE HERO!!: Ikareru Kobushi ni Hi o Tsukero|JAM Project|4293128972"
+    },
+    {
+     "i": "hakah7",
+     "ad": "Tanjiro",
+     "alt": "Demon Slayer",
+     "g": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/0/05/Tanjiro_anime_right_face.png/revision/latest?cb=20241228000706",
+     "w": "Tanjiro Kamado",
+     "m": "Gurenge|LiSA|1093334492"
+    },
+    {
+     "i": "hakah8",
+     "ad": "Gojo Satoru",
+     "alt": "Jujutsu Kaisen",
+     "g": "https://static.wikia.nocookie.net/jujutsu-kaisen/images/e/ef/Satoru_Gojo_%28Anime_2%29.png/revision/latest?cb=20250726003655",
+     "w": "Satoru Gojo",
+     "m": "Kaikai Kitan|Eve|1143848452"
+    },
+    {
+     "i": "hakah9",
+     "ad": "Ichigo",
+     "alt": "Bleach",
+     "g": "https://static.wikia.nocookie.net/bleach/images/4/41/NBFHIchigo_profile.png/revision/latest?cb=20260410211133&path-prefix=en",
+     "w": "Ichigo Kurosaki",
+     "m": "*Asterisk|ORANGE RANGE|975900332"
+    },
+    {
+     "i": "hakah10",
+     "ad": "Edward Elric",
+     "alt": "Fullmetal Alchemist",
+     "g": "https://static.wikia.nocookie.net/fma/images/b/b4/EdwardManga.png/revision/latest?cb=20250220063707",
+     "w": "Edward Elric",
+     "m": "Again|YUI|975952742"
+    },
+    {
+     "i": "hakah11",
+     "ad": "Spike Spiegel",
+     "alt": "Cowboy Bebop",
+     "g": "https://static.wikia.nocookie.net/cowboybebop/images/b/b2/Spike_Spiegel_Main.png/revision/latest?cb=20250315014957",
+     "w": "Spike Spiegel",
+     "m": "Tank!|Seatbelts|1006888182"
+    },
+    {
+     "i": "hakah12",
+     "ad": "Lelouch",
+     "alt": "Code Geass",
+     "g": "https://static.wikia.nocookie.net/codegeass/images/6/6a/LelouchviBritannia.jpg/revision/latest?cb=20120107132514",
+     "w": "Lelouch Lamperouge",
+     "m": "Colors|FLOW|976202432"
+    },
+    {
+     "i": "hakah13",
+     "ad": "Gon",
+     "alt": "Hunter x Hunter",
+     "g": "https://static.wikia.nocookie.net/hunterxhunter/images/3/3e/HxH2011_EP147_Gon_Portrait.png/revision/latest?cb=20230904181801",
+     "w": "Gon Freecss",
+     "m": "太陽は夜も輝く|Wino|2122847657"
+    },
+    {
+     "i": "hakah14",
+     "ad": "Frieren",
+     "alt": "Frieren",
+     "g": "https://static.wikia.nocookie.net/frieren/images/3/35/Frieren_anime_profile.png/revision/latest?cb=20230521074853",
+     "w": "Frieren (character)",
+     "m": "勇者|YOASOBI|2449469235"
+    },
+    {
+     "i": "hakah15",
+     "ad": "Denji",
+     "alt": "Chainsaw Man",
+     "g": "https://static.wikia.nocookie.net/chainsaw-man/images/b/b0/Denji_Reze_Arc_anime_design.png/revision/latest?cb=20250324010006",
+     "w": "Denji (Chainsaw Man)",
+     "m": "KICK BACK|Kenshi Yonezu|1946911957"
+    },
+    {
+     "i": "hakah16",
+     "ad": "Kaneki",
+     "alt": "Tokyo Ghoul",
+     "g": "https://cdn.myanimelist.net/images/anime/1498/134443l.jpg",
+     "w": "Ken Kaneki",
+     "m": "Unravel|TK from Ling tosite sigure|975968052"
+    }
+   ],
+   "gr": "Kahramanlar"
+  },
+  {
+   "k": "filmkral",
+   "ad": "Filmlerin kralı",
+   "alt": "32 efsane film",
+   "gr": "Film ve dizi",
+   "a": [
+    {
+     "ad": "The Dark Knight",
+     "alt": "2008",
+     "m": "Why so Serious?|Hans Zimmer|904628",
+     "g": "p:tt0468569",
+     "i": "hfilmkral_1"
+    },
+    {
+     "ad": "The Lord of the Rings: The Return of the King",
+     "alt": "2003",
+     "m": "Into the West|Annie Lennox|678635",
+     "g": "p:tt0167260",
+     "i": "hfilmkral_2"
+    },
+    {
+     "ad": "Schindler's List",
+     "alt": "1993",
+     "m": "Theme From Schindler's List|John Williams|6066638",
+     "g": "p:tt0108052",
+     "i": "hfilmkral_3"
+    },
+    {
+     "ad": "Inception",
+     "alt": "2010",
+     "m": "Time|Hans Zimmer|6524423",
+     "g": "p:tt1375666",
+     "i": "hfilmkral_4"
+    },
+    {
+     "ad": "Fight Club",
+     "alt": "1999",
+     "m": "Where Is My Mind?|Pixies|936899",
+     "g": "p:tt0137523",
+     "i": "hfilmkral_5"
+    },
+    {
+     "ad": "Forrest Gump",
+     "alt": "1994",
+     "m": "Forrest Gump Suite|Alan Silvestri|17479922",
+     "g": "p:tt0109830",
+     "i": "hfilmkral_6"
+    },
+    {
+     "ad": "Pulp Fiction",
+     "alt": "1994",
+     "m": "Misirlou|Dick Dale|1582164192",
+     "g": "p:tt0110912",
+     "i": "hfilmkral_7"
+    },
+    {
+     "ad": "Interstellar",
+     "alt": "2014",
+     "m": "Cornfield Chase|Hans Zimmer|1137370842",
+     "g": "p:tt0816692",
+     "i": "hfilmkral_8"
+    },
+    {
+     "ad": "The Matrix",
+     "alt": "1999",
+     "m": "Wake Up|Rage Against the Machine|15177271",
+     "g": "p:tt0133093",
+     "i": "hfilmkral_9"
+    },
+    {
+     "ad": "GoodFellas",
+     "alt": "1990",
+     "m": "Layla|Derek & The Dominos|1175612",
+     "g": "p:tt0099685",
+     "i": "hfilmkral_10"
+    },
+    {
+     "ad": "Seven",
+     "alt": "1995",
+     "m": "The Hearts Filthy Lesson|David Bowie|110975238",
+     "g": "p:tt0114369",
+     "i": "hfilmkral_11"
+    },
+    {
+     "ad": "The Silence of the Lambs",
+     "alt": "1991",
+     "m": "Goodbye Horses - Single|Q Lazzarus|372714321",
+     "g": "p:tt0102926",
+     "i": "hfilmkral_12"
+    },
+    {
+     "ad": "The Green Mile",
+     "alt": "1999",
+     "m": "Cheek to Cheek|Fred Astaire|72300704",
+     "g": "p:tt0120689",
+     "i": "hfilmkral_13"
+    },
+    {
+     "ad": "Terminator 2: Judgment Day",
+     "alt": "1991",
+     "m": "You Could Be Mine|Guns N' Roses|505510312",
+     "g": "p:tt0103064",
+     "i": "hfilmkral_14"
+    },
+    {
+     "ad": "Django Unchained",
+     "alt": "2012",
+     "m": "Django|Luis Bacalov|62953943",
+     "g": "p:tt1853728",
+     "i": "hfilmkral_15"
+    },
+    {
+     "ad": "Gladiator",
+     "alt": "2000",
+     "m": "Now We Are Free (From \"Gladiator\")|Hans Zimmer|3507921871",
+     "g": "p:tt0172495",
+     "i": "hfilmkral_16"
+    },
+    {
+     "ad": "The Prestige",
+     "alt": "2006",
+     "m": "Analyse|Thom Yorke|937573",
+     "g": "p:tt0482571",
+     "i": "hfilmkral_17"
+    },
+    {
+     "ad": "The Departed",
+     "alt": "2006",
+     "m": "I'm Shipping Up To Boston|Dropkick Murphys|378350101",
+     "g": "p:tt0407887",
+     "i": "hfilmkral_18"
+    },
+    {
+     "ad": "Léon: The Professional",
+     "alt": "1994",
+     "m": "Shape Of My Heart|Sting|530979521",
+     "g": "p:tt0110413",
+     "i": "hfilmkral_19"
+    },
+    {
+     "ad": "Parasite",
+     "alt": "2019",
+     "m": "The Belt of Faith|Jung Jaeil|1760376747",
+     "g": "p:tt6751668",
+     "i": "hfilmkral_20"
+    },
+    {
+     "ad": "Whiplash",
+     "alt": "2014",
+     "m": "Caravan|John Wasson|1398706592",
+     "g": "p:tt2582802",
+     "i": "hfilmkral_21"
+    },
+    {
+     "ad": "The Intouchables",
+     "alt": "2011",
+     "m": "Una Mattina|Ludovico Einaudi|1386411892",
+     "g": "p:tt1675434",
+     "i": "hfilmkral_22"
+    },
+    {
+     "ad": "Inglourious Basterds",
+     "alt": "2009",
+     "m": "Cat People (Putting Out Fire) (2002 Digital Remaster)|David Bowie|3155649",
+     "g": "p:tt0361748",
+     "i": "hfilmkral_23"
+    },
+    {
+     "ad": "Avengers: Endgame",
+     "alt": "2019",
+     "m": "Portals|Alan Silvestri|669424052",
+     "g": "p:tt4154796",
+     "i": "hfilmkral_24"
+    },
+    {
+     "ad": "Joker",
+     "alt": "2019",
+     "m": "That's Life (2008 Remastered)|Frank Sinatra|71483074",
+     "g": "p:tt7286456",
+     "i": "hfilmkral_25"
+    },
+    {
+     "ad": "Braveheart",
+     "alt": "1994",
+     "m": "For The Love Of A Princess|James Horner|65442214",
+     "g": "p:tt0112573",
+     "i": "hfilmkral_26"
+    },
+    {
+     "ad": "The Wolf of Wall Street",
+     "alt": "2013",
+     "m": "Mercy, Mercy, Mercy|Cannonball Adderley|3152183",
+     "g": "p:tt0993846",
+     "i": "hfilmkral_27"
+    },
+    {
+     "ad": "The Truman Show",
+     "alt": "1998",
+     "m": "Truman Sleeps|Philip Glass|1166571922",
+     "g": "p:tt0120382",
+     "i": "hfilmkral_28"
+    },
+    {
+     "ad": "Jurassic Park",
+     "alt": "1993",
+     "m": "Theme From Jurassic Park (From \"Jurassic Park\" Soundtrack)|John Williams|135006426",
+     "g": "p:tt0107290",
+     "i": "hfilmkral_29"
+    },
+    {
+     "ad": "Oppenheimer",
+     "alt": "2023",
+     "m": "Can You Hear The Music|Ludwig Goransson|2364462315",
+     "g": "p:tt15398776",
+     "i": "hfilmkral_30"
+    },
+    {
+     "ad": "Titanic",
+     "alt": "1997",
+     "m": "My Heart Will Go On (Love Theme from \"Titanic\")|Céline Dion|14552280",
+     "g": "p:tt0120338",
+     "i": "hfilmkral_31"
+    },
+    {
+     "ad": "Pirates of the Caribbean: The Curse of the Black Pearl",
+     "alt": "2003",
+     "m": "He's a Pirate|Klaus Badelt|3117931",
+     "g": "p:tt0325980",
+     "i": "hfilmkral_32"
+    }
+   ]
+  },
+  {
+   "k": "dizikral",
+   "ad": "Dizilerin kralı",
+   "alt": "32 dizi, tek taht",
+   "gr": "Film ve dizi",
+   "a": [
+    {
+     "ad": "Breaking Bad",
+     "alt": "2007",
+     "m": "Breaking Bad Main Title Theme (Extended)|Dave Porter|69838319",
+     "g": "p:tt0903747",
+     "i": "hdizikral_1"
+    },
+    {
+     "ad": "Game of Thrones",
+     "alt": "2010",
+     "m": "Main Title|Ramin Djawadi|117729426",
+     "g": "p:tt0944947",
+     "i": "hdizikral_2"
+    },
+    {
+     "ad": "Stranger Things",
+     "alt": "2016",
+     "m": "Stranger Things|Kyle Dixon & Michael Stein|130871168",
+     "g": "p:tt4574334",
+     "i": "hdizikral_3"
+    },
+    {
+     "ad": "The Walking Dead",
+     "alt": "2010",
+     "m": "The Day Will Come|Bear McCreary|414308552",
+     "g": "p:tt1520211",
+     "i": "hdizikral_4"
+    },
+    {
+     "ad": "Friends",
+     "alt": "1990",
+     "m": "I'll Be There for You (Theme from Friends) (Single Version)|The Rembrandts|769477",
+     "g": "p:tt0108778",
+     "i": "hdizikral_5"
+    },
+    {
+     "ad": "Sherlock",
+     "alt": "2010",
+     "m": "The Game is On|David Arnold|3507519751",
+     "g": "p:tt1475582",
+     "i": "hdizikral_6"
+    },
+    {
+     "ad": "The Boys",
+     "alt": "2019",
+     "m": "Never Truly Vanish|Erin Moriarty|1098519842",
+     "g": "p:tt1190634",
+     "i": "hdizikral_7"
+    },
+    {
+     "ad": "The Big Bang Theory",
+     "alt": "2005",
+     "m": "The Big Bang Theory (Dueling Guitar Version)|Barenaked Ladies|680013372",
+     "g": "p:tt0898266",
+     "i": "hdizikral_8"
+    },
+    {
+     "ad": "Better Call Saul",
+     "alt": "2015",
+     "m": "Better Call Saul Main Title Theme (Extended)|Little Barrie|134797774",
+     "g": "p:tt3032476",
+     "i": "hdizikral_9"
+    },
+    {
+     "ad": "Peaky Blinders",
+     "alt": "2013",
+     "m": "Red Right Hand (Remastered 2011)|Nick Cave & The Bad Seeds|3782900242",
+     "g": "p:tt2442560",
+     "i": "hdizikral_10"
+    },
+    {
+     "ad": "How I Met Your Mother",
+     "alt": "2005",
+     "m": "Hey Beautiful (From \"How I Met Your Mother\"/Theme)|The Solids|923204312",
+     "g": "p:tt0460649",
+     "i": "hdizikral_11"
+    },
+    {
+     "ad": "Squid Game",
+     "alt": "2021",
+     "m": "Way Back then|Jung Jaeil|1744505937",
+     "g": "p:tt10919420",
+     "i": "hdizikral_12"
+    },
+    {
+     "ad": "True Detective",
+     "alt": "2014",
+     "m": "Far from Any Road|The Handsome Family|134819392",
+     "g": "p:tt2356777",
+     "i": "hdizikral_13"
+    },
+    {
+     "ad": "The Last of Us",
+     "alt": "2023",
+     "m": "The Last of Us|Gustavo Santaolalla|67770820",
+     "g": "p:tt3581920",
+     "i": "hdizikral_14"
+    },
+    {
+     "ad": "Black Mirror",
+     "alt": "2011",
+     "m": "Anyone Who Knows What Love Is (Will Understand)|Irma Thomas|11219974",
+     "g": "p:tt2085059",
+     "i": "hdizikral_15"
+    },
+    {
+     "ad": "Rick and Morty",
+     "alt": "2013",
+     "m": "Goodbye Moonmen|Rick and Morty|1392861612",
+     "g": "p:tt2861424",
+     "i": "hdizikral_16"
+    },
+    {
+     "ad": "Lost",
+     "alt": "2003",
+     "m": "Life And Death|Michael Giacchino|119872742",
+     "g": "p:tt0411008",
+     "i": "hdizikral_17"
+    },
+    {
+     "ad": "The Queen's Gambit",
+     "alt": "2020",
+     "m": "Main Title|Carlos Rafael Rivera|1110338182",
+     "g": "p:tt10048342",
+     "i": "hdizikral_18"
+    },
+    {
+     "ad": "Prison Break",
+     "alt": "2005",
+     "m": "Prison Break Theme (From \"Prison Break\"/Ferry Corsten Breakout Mix Radio Edit)|Ramin Djawadi|936579482",
+     "g": "p:tt0455275",
+     "i": "hdizikral_19"
+    },
+    {
+     "ad": "The Mandalorian",
+     "alt": "2019",
+     "m": "The Mandalorian|Ludwig Goransson|798742662",
+     "g": "p:tt8111088",
+     "i": "hdizikral_20"
+    },
+    {
+     "ad": "Vikings",
+     "alt": "2013",
+     "m": "If I Had a Heart|Fever Ray|69001869",
+     "g": "p:tt2306299",
+     "i": "hdizikral_21"
+    },
+    {
+     "ad": "The Witcher",
+     "alt": "2019",
+     "m": "Toss A Coin To Your Witcher|Sonya Belousova|854475212",
+     "g": "p:tt5180504",
+     "i": "hdizikral_22"
+    },
+    {
+     "ad": "Money Heist",
+     "alt": "2017",
+     "m": "My Life Is Going On (Música Original De La Serie De TV La Casa De Papel / Money Heist)|Cecilia Krull|3260668671",
+     "g": "p:tt6468322",
+     "i": "hdizikral_23"
+    },
+    {
+     "ad": "The Sopranos",
+     "alt": "1997",
+     "m": "Woke Up This Morning (Chosen One Mix)|Alabama 3|2629600512",
+     "g": "p:tt0141842",
+     "i": "hdizikral_24"
+    },
+    {
+     "ad": "House",
+     "alt": "1999",
+     "m": "Teardrop|Massive Attack|3129748",
+     "g": "p:tt0412142",
+     "i": "hdizikral_25"
+    },
+    {
+     "ad": "Dark",
+     "alt": "2017",
+     "m": "Goodbye|Apparat|70962944",
+     "g": "p:tt5753856",
+     "i": "hdizikral_26"
+    },
+    {
+     "ad": "Westworld",
+     "alt": "2016",
+     "m": "Main Title|Ramin Djawadi|117729426",
+     "g": "p:tt0475784",
+     "i": "hdizikral_27"
+    },
+    {
+     "ad": "Supernatural",
+     "alt": "2005",
+     "m": "Carry on Wayward Son|Kansas|4006895",
+     "g": "p:tt0460681",
+     "i": "hdizikral_28"
+    },
+    {
+     "ad": "Narcos",
+     "alt": "2015",
+     "m": "Tuyo (Narcos Theme) [Extended Version] (A Netflix Original Series Soundtrack)|Rodrigo Amarante|585426702",
+     "g": "p:tt2707408",
+     "i": "hdizikral_29"
+    },
+    {
+     "ad": "Wednesday",
+     "alt": "2022",
+     "m": "Goo Goo Muck|The Cramps|3105075",
+     "g": "p:tt13443470",
+     "i": "hdizikral_30"
+    },
+    {
+     "ad": "Arcane",
+     "alt": "2021",
+     "m": "Enemy (from the series Arcane League of Legends)|Imagine Dragons|1535046792",
+     "g": "p:tt11126994",
+     "i": "hdizikral_31"
+    },
+    {
+     "ad": "Severance",
+     "alt": "2006",
+     "m": "Main Titles|Theodore Shapiro|1644141492",
+     "g": "p:tt0464196",
+     "i": "hdizikral_32"
+    }
+   ]
+  },
+  {
+   "k": "animkral",
+   "ad": "En iyi animasyon",
+   "alt": "16 film, bol nostalji",
+   "gr": "Film ve dizi",
+   "a": [
+    {
+     "ad": "The Lion King",
+     "alt": "1994",
+     "m": "Circle of Life|Carmen Twillie|24307571",
+     "g": "p:tt0110357",
+     "i": "hanimkral_1"
+    },
+    {
+     "ad": "WALL·E",
+     "alt": "2008",
+     "m": "Define Dancing|Thomas Newman|6517241",
+     "g": "p:tt0910970",
+     "i": "hanimkral_2"
+    },
+    {
+     "ad": "Up",
+     "alt": "2009",
+     "m": "Married Life|Michael Giacchino|3852711",
+     "g": "p:tt1049413",
+     "i": "hanimkral_3"
+    },
+    {
+     "ad": "Finding Nemo",
+     "alt": "2003",
+     "m": "Beyond the Sea|Robbie Williams|16162672",
+     "g": "p:tt0266543",
+     "i": "hanimkral_4"
+    },
+    {
+     "ad": "Toy Story",
+     "alt": "1995",
+     "m": "You've Got a Friend in Me|Randy Newman|696962792",
+     "g": "p:tt0114709",
+     "i": "hanimkral_5"
+    },
+    {
+     "ad": "Monsters, Inc.",
+     "alt": "2001",
+     "m": "If I Didn't Have You|Billy Crystal|3203369",
+     "g": "p:tt0198781",
+     "i": "hanimkral_6"
+    },
+    {
+     "ad": "Ratatouille",
+     "alt": "2007",
+     "m": "Le Festin|Camille|3107455",
+     "g": "p:tt0382932",
+     "i": "hanimkral_7"
+    },
+    {
+     "ad": "Inside Out",
+     "alt": "2015",
+     "m": "Bundle of Joy|Michael Giacchino|101112858",
+     "g": "p:tt2096673",
+     "i": "hanimkral_8"
+    },
+    {
+     "ad": "The Incredibles",
+     "alt": "2004",
+     "m": "The Incredits|Michael Giacchino|24185421",
+     "g": "p:tt0317705",
+     "i": "hanimkral_9"
+    },
+    {
+     "ad": "How to Train Your Dragon",
+     "alt": "2010",
+     "m": "Test Drive (From How To Train Your Dragon Music From The Motion Picture)|John Powell|119437636",
+     "g": "p:tt0892769",
+     "i": "hanimkral_10"
+    },
+    {
+     "ad": "Shrek",
+     "alt": "2001",
+     "m": "All Star|Smash Mouth|917717",
+     "g": "p:tt0126029",
+     "i": "hanimkral_11"
+    },
+    {
+     "ad": "Coco",
+     "alt": "2017",
+     "m": "Remember Me (Dúo)|Miguel|430264312",
+     "g": "p:tt2380307",
+     "i": "hanimkral_12"
+    },
+    {
+     "ad": "Frozen",
+     "alt": "2013",
+     "m": "Let It Go (From \"Frozen\"/Soundtrack Version)|Idina Menzel|72371930",
+     "g": "p:tt2294629",
+     "i": "hanimkral_13"
+    },
+    {
+     "ad": "Kung Fu Panda",
+     "alt": "2008",
+     "m": "Kung Fu Fighting (From \"Kung Fu Panda\")|Cee-Lo|623727802",
+     "g": "p:tt0441773",
+     "i": "hanimkral_14"
+    },
+    {
+     "ad": "Ice Age",
+     "alt": "2002",
+     "m": "Send Me On My Way|Rusted Root|7375715",
+     "g": "p:tt0268380",
+     "i": "hanimkral_15"
+    },
+    {
+     "ad": "Spider-Man: Into the Spider-Verse",
+     "alt": "2018",
+     "m": "Sunflower (Spider-Man: Into the Spider-Verse)|Post Malone|602456552",
+     "g": "p:tt4633694",
+     "i": "hanimkral_16"
+    }
+   ]
+  },
+  {
+   "k": "cizgi",
+   "ad": "Çizgi film nostaljisi",
+   "alt": "Okuldan eve koştuğun günler",
+   "gr": "Film ve dizi",
+   "a": [
+    {
+     "ad": "Tom ve Jerry",
+     "alt": "bitmeyen kovalamaca",
+     "g": "p:tt0780438",
+     "m": "Tom And Jerry Theme|Nelsontyc|1753393197",
+     "i": "hcizgi_1"
+    },
+    {
+     "ad": "SüngerBob",
+     "alt": "Bikini Kasabası'nın neşesi",
+     "g": "p:tt0206512",
+     "m": "SpongeBob SquarePants Theme|Company of SpongeBob SquarePants|394945022",
+     "i": "hcizgi_2"
+    },
+    {
+     "ad": "Scooby-Doo",
+     "alt": "o maskenin altında kim var?",
+     "g": "p:tt0063950",
+     "m": "Scooby Doo, Where Are You!|The Shake Ups|684022482",
+     "i": "hcizgi_3"
+    },
+    {
+     "ad": "Pembe Panter",
+     "alt": "sessiz ama çok havalı",
+     "g": "p:tt0063939",
+     "m": "The Pink Panther Theme|Henry Mancini|13163276",
+     "i": "hcizgi_4"
+    },
+    {
+     "ad": "Ben 10",
+     "alt": "bir saat, on uzaylı",
+     "g": "p:tt0760437",
+     "m": "Ben 10 Theme|Niall Stenson|2100971777",
+     "i": "hcizgi_5"
+    },
+    {
+     "ad": "Powerpuff Girls",
+     "alt": "şeker, baharat ve Kimyasal X",
+     "g": "p:tt0175058",
+     "m": "The Powerpuff Girls Theme Song|Kids Superstars|1439664402",
+     "i": "hcizgi_6"
+    },
+    {
+     "ad": "Dexter'ın Laboratuvarı",
+     "alt": "o düğmeye basma!",
+     "g": "p:tt0115157",
+     "m": "Dexter's Laboratory (Theme Song)|Dexter's Laboratory|1554752062",
+     "i": "hcizgi_7"
+    },
+    {
+     "ad": "Courage the Cowardly Dog",
+     "alt": "korkak ama cesur köpek",
+     "g": "p:tt0220880",
+     "m": "Courage the Cowardly Dog Theme|Mr Dooves|858461212",
+     "i": "hcizgi_8"
+    },
+    {
+     "ad": "Kim Possible",
+     "alt": "ara beni, bip'le beni",
+     "g": "p:tt0278866",
+     "m": "Call Me, Beep Me!|Christina Milian|3153721",
+     "i": "hcizgi_9"
+    },
+    {
+     "ad": "Ninja Kaplumbağalar",
+     "alt": "pizza ve adalet",
+     "g": "p:tt0131613",
+     "m": "Teenage Mutant Ninja Turtles Cartoon Opening Theme|Teenage Mutant Ninja Turtles|108475686",
+     "i": "hcizgi_10"
+    },
+    {
+     "ad": "Taş Devri",
+     "alt": "Yabba dabba doo!",
+     "g": "p:tt0053502",
+     "m": "The Flintstones|TV Themes|3629981282",
+     "i": "hcizgi_11"
+    },
+    {
+     "ad": "Simpsonlar",
+     "alt": "Springfield'ın sarı ailesi",
+     "g": "p:tt0096697",
+     "m": "Main Title Theme (From \"The Simpsons\")|Danny Elfman|2786250902",
+     "i": "hcizgi_12"
+    },
+    {
+     "ad": "DuckTales",
+     "alt": "altın dolu kasada yüzmek",
+     "g": "p:tt0092345",
+     "m": "Duck Tales (1987) - Theme Song|Geek Music|572368322",
+     "i": "hcizgi_13"
+    },
+    {
+     "ad": "Winx Club",
+     "alt": "altı peri, tek takım",
+     "g": "p:tt0421482",
+     "m": "Under the Sign of Winx|Winx Club|3535571551",
+     "i": "hcizgi_14"
+    },
+    {
+     "ad": "Totally Spies!",
+     "alt": "alışveriş ve casusluk",
+     "g": "p:tt0283226",
+     "m": "Here We Go (25th Anniversary Version)|Totally Spies!|4428389461",
+     "i": "hcizgi_15"
+    },
+    {
+     "ad": "Gravity Falls",
+     "alt": "o kasabada bir tuhaflık var",
+     "g": "p:tt1865718",
+     "m": "Gravity Falls Main Title Theme|Brad Breeck|2608999752",
+     "i": "hcizgi_16"
+    }
+   ]
+  },
+  {
+   "k": "acilis",
+   "ad": "En iyi anime açılışı",
+   "alt": "32 şarkı, biri takılacak diline",
+   "gr": "Müzik",
+   "a": [
+    {
+     "ad": "Attack on Titan",
+     "alt": "Guren No Yumiya · Linked Horizon",
+     "m": "Guren No Yumiya|Linked Horizon|472698952",
+     "g": "https://cdn.myanimelist.net/images/anime/10/47347l.jpg",
+     "i": "hacilis_1"
+    },
+    {
+     "ad": "Death Note",
+     "alt": "the WORLD (TV Size) · Nightmare",
+     "m": "the WORLD (TV Size)|Nightmare|2665292502",
+     "g": "https://cdn.myanimelist.net/images/anime/1079/138100l.jpg",
+     "i": "hacilis_2"
+    },
+    {
+     "ad": "One-Punch Man",
+     "alt": "THE HERO!!: Ikareru Kobushi ni Hi o Tsukero · JAM Project",
+     "m": "THE HERO!!: Ikareru Kobushi ni Hi o Tsukero|JAM Project|4293128972",
+     "g": "https://cdn.myanimelist.net/images/anime/12/76049l.jpg",
+     "i": "hacilis_3"
+    },
+    {
+     "ad": "Demon Slayer: Kimetsu no Yaiba",
+     "alt": "Gurenge · LiSA",
+     "m": "Gurenge|LiSA|1093334492",
+     "g": "https://cdn.myanimelist.net/images/anime/1286/99889l.jpg",
+     "i": "hacilis_4"
+    },
+    {
+     "ad": "Fullmetal Alchemist: Brotherhood",
+     "alt": "Again · YUI",
+     "m": "Again|YUI|975952742",
+     "g": "https://cdn.myanimelist.net/images/anime/1208/94745l.jpg",
+     "i": "hacilis_5"
+    },
+    {
+     "ad": "Sword Art Online",
+     "alt": "Crossing Field · LiSA",
+     "m": "Crossing Field|LiSA|976378422",
+     "g": "https://cdn.myanimelist.net/images/anime/11/39717l.jpg",
+     "i": "hacilis_6"
+    },
+    {
+     "ad": "My Hero Academia Season 2",
+     "alt": "Peace Sign · Kenshi Yonezu",
+     "m": "Peace Sign|Kenshi Yonezu|1355416752",
+     "g": "https://cdn.myanimelist.net/images/anime/12/85221l.jpg",
+     "i": "hacilis_7"
+    },
+    {
+     "ad": "Naruto Shippuden",
+     "alt": "Blue Bird · Ikimonogakari",
+     "m": "Blue Bird|Ikimonogakari|121134202",
+     "g": "https://cdn.myanimelist.net/images/anime/1565/111305l.jpg",
+     "i": "hacilis_8"
+    },
+    {
+     "ad": "Attack on Titan Season 2",
+     "alt": "Shinzo wo Sasageyo ! · Linked Horizon",
+     "m": "Shinzo wo Sasageyo !|Linked Horizon|2122215167",
+     "g": "https://cdn.myanimelist.net/images/anime/4/84177l.jpg",
+     "i": "hacilis_9"
+    },
+    {
+     "ad": "Jujutsu Kaisen",
+     "alt": "Kaikai Kitan · Eve",
+     "m": "Kaikai Kitan|Eve|1143848452",
+     "g": "https://cdn.myanimelist.net/images/anime/1171/109222l.jpg",
+     "i": "hacilis_10"
+    },
+    {
+     "ad": "Tokyo Ghoul",
+     "alt": "Unravel · TK from Ling tosite sigure",
+     "m": "Unravel|TK from Ling tosite sigure|975968052",
+     "g": "https://cdn.myanimelist.net/images/anime/1498/134443l.jpg",
+     "i": "hacilis_11"
+    },
+    {
+     "ad": "No Game, No Life",
+     "alt": "THIS GAME · Konomi Suzuki",
+     "m": "THIS GAME|Konomi Suzuki|2809886802",
+     "g": "https://cdn.myanimelist.net/images/anime/1074/111944l.jpg",
+     "i": "hacilis_12"
+    },
+    {
+     "ad": "One Piece",
+     "alt": "We Are! · Hiroshi Kitadani",
+     "m": "We Are!|Hiroshi Kitadani|3033808841",
+     "g": "https://cdn.myanimelist.net/images/anime/1244/138851l.jpg",
+     "i": "hacilis_13"
+    },
+    {
+     "ad": "Attack on Titan: Final Season",
+     "alt": "Boku no Sensou · Shinsei kamattechan",
+     "m": "Boku no Sensou|Shinsei kamattechan|1236495642",
+     "g": "https://cdn.myanimelist.net/images/anime/1000/110531l.jpg",
+     "i": "hacilis_14"
+    },
+    {
+     "ad": "Code Geass: Lelouch of the Rebellion",
+     "alt": "Colors · FLOW",
+     "m": "Colors|FLOW|976202432",
+     "g": "https://cdn.myanimelist.net/images/anime/1032/135088l.jpg",
+     "i": "hacilis_15"
+    },
+    {
+     "ad": "Erased",
+     "alt": "Re:Re: · ASIAN KUNG-FU GENERATION",
+     "m": "Re:Re:|ASIAN KUNG-FU GENERATION|1100590722",
+     "g": "https://cdn.myanimelist.net/images/anime/10/77957l.jpg",
+     "i": "hacilis_16"
+    },
+    {
+     "ad": "Your Lie in April",
+     "alt": "Hikarunara · Goose house",
+     "m": "Hikarunara|Goose house|976093942",
+     "g": "https://cdn.myanimelist.net/images/anime/1405/143284l.jpg",
+     "i": "hacilis_17"
+    },
+    {
+     "ad": "Mob Psycho 100",
+     "alt": "99 · Mob Choir",
+     "m": "99|Mob Choir|4381161651",
+     "g": "https://cdn.myanimelist.net/images/anime/8/80356l.jpg",
+     "i": "hacilis_18"
+    },
+    {
+     "ad": "The Promised Neverland",
+     "alt": "Touch off · UVERworld",
+     "m": "Touch off|UVERworld|1024962302",
+     "g": "https://cdn.myanimelist.net/images/anime/1830/118780l.jpg",
+     "i": "hacilis_19"
+    },
+    {
+     "ad": "Haikyu!!",
+     "alt": "Imagination · Spyair",
+     "m": "Imagination|Spyair|1439536642",
+     "g": "https://cdn.myanimelist.net/images/anime/7/76014l.jpg",
+     "i": "hacilis_20"
+    },
+    {
+     "ad": "Bleach",
+     "alt": "*Asterisk · ORANGE RANGE",
+     "m": "*Asterisk|ORANGE RANGE|975900332",
+     "g": "https://cdn.myanimelist.net/images/anime/1541/147774l.jpg",
+     "i": "hacilis_21"
+    },
+    {
+     "ad": "The Future Diary",
+     "alt": "Blood teller · faylan",
+     "m": "Blood teller|faylan|2731601841",
+     "g": "https://cdn.myanimelist.net/images/anime/13/33465l.jpg",
+     "i": "hacilis_22"
+    },
+    {
+     "ad": "Neon Genesis Evangelion",
+     "alt": "Zankoku na Tenshi no Thesis 2009 version · Yoko Takahashi",
+     "m": "Zankoku na Tenshi no Thesis 2009 version|Yoko Takahashi|2228603537",
+     "g": "https://cdn.myanimelist.net/images/anime/1314/108941l.jpg",
+     "i": "hacilis_23"
+    },
+    {
+     "ad": "Kaguya-sama: Love is War",
+     "alt": "Love Dramatic · Masayuki Suzuki",
+     "m": "Love Dramatic|Masayuki Suzuki|976086872",
+     "g": "https://cdn.myanimelist.net/images/anime/1295/106551l.jpg",
+     "i": "hacilis_24"
+    },
+    {
+     "ad": "JoJo's Bizarre Adventure (2012)",
+     "alt": "BLOODY STREAM · Coda",
+     "m": "BLOODY STREAM|Coda|4381159811",
+     "g": "https://cdn.myanimelist.net/images/anime/3/40409l.jpg",
+     "i": "hacilis_25"
+    },
+    {
+     "ad": "Chainsaw Man",
+     "alt": "KICK BACK · Kenshi Yonezu",
+     "m": "KICK BACK|Kenshi Yonezu|1946911957",
+     "g": "https://cdn.myanimelist.net/images/anime/1806/126216l.jpg",
+     "i": "hacilis_26"
+    },
+    {
+     "ad": "Spy x Family",
+     "alt": "Mixed Nuts · OFFICIAL HIGE DANDISM",
+     "m": "Mixed Nuts|OFFICIAL HIGE DANDISM|1701852587",
+     "g": "https://cdn.myanimelist.net/images/anime/1441/122795l.jpg",
+     "i": "hacilis_27"
+    },
+    {
+     "ad": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
+     "alt": "Zankyosanka · Aimer",
+     "m": "Zankyosanka|Aimer|1562451422",
+     "g": "https://cdn.myanimelist.net/images/anime/1908/120036l.jpg",
+     "i": "hacilis_28"
+    },
+    {
+     "ad": "Violet Evergarden",
+     "alt": "Sincerely · True",
+     "m": "Sincerely|True|3198922411",
+     "g": "https://cdn.myanimelist.net/images/anime/1795/95088l.jpg",
+     "i": "hacilis_29"
+    },
+    {
+     "ad": "Vinland Saga",
+     "alt": "Mukanjyo · Survive Said The Prophet",
+     "m": "Mukanjyo|Survive Said The Prophet|975899312",
+     "g": "https://cdn.myanimelist.net/images/anime/1500/103005l.jpg",
+     "i": "hacilis_30"
+    },
+    {
+     "ad": "Cowboy Bebop",
+     "alt": "Tank! · Seatbelts",
+     "m": "Tank!|Seatbelts|1006888182",
+     "g": "https://cdn.myanimelist.net/images/anime/4/19644l.jpg",
+     "i": "hacilis_31"
+    },
+    {
+     "ad": "Fairy Tail",
+     "alt": "Snow Fairy · FUNKIST",
+     "m": "Snow Fairy|FUNKIST|369864211",
+     "g": "https://cdn.myanimelist.net/images/anime/5/18179l.jpg",
+     "i": "hacilis_32"
+    }
+   ]
+  },
+  {
+   "k": "fmuzik",
+   "ad": "En iyi film müziği",
+   "alt": "Gözünü kapat, dinle",
+   "gr": "Müzik",
+   "a": [
+    {
+     "ad": "Interstellar",
+     "alt": "Cornfield Chase · Hans Zimmer",
+     "m": "Cornfield Chase|Hans Zimmer|1137370842",
+     "g": "p:tt0816692",
+     "i": "hfmuzik_1"
+    },
+    {
+     "ad": "Inception",
+     "alt": "Time · Hans Zimmer",
+     "m": "Time|Hans Zimmer|6524423",
+     "g": "p:tt1375666",
+     "i": "hfmuzik_2"
+    },
+    {
+     "ad": "The Lord of the Rings: The Fellowship of the Ring",
+     "alt": "May It Be · Enya",
+     "m": "May It Be|Enya|903448482",
+     "g": "p:tt0120737",
+     "i": "hfmuzik_3"
+    },
+    {
+     "ad": "Gladiator",
+     "alt": "Now We Are Free (From \"Gladiator\") · Hans Zimmer",
+     "m": "Now We Are Free (From \"Gladiator\")|Hans Zimmer|3507921871",
+     "g": "p:tt0172495",
+     "i": "hfmuzik_4"
+    },
+    {
+     "ad": "Titanic",
+     "alt": "My Heart Will Go On (Love Theme from \"Titanic\") · Céline Dion",
+     "m": "My Heart Will Go On (Love Theme from \"Titanic\")|Céline Dion|14552280",
+     "g": "p:tt0120338",
+     "i": "hfmuzik_5"
+    },
+    {
+     "ad": "Pirates of the Caribbean: The Curse of the Black Pearl",
+     "alt": "He's a Pirate · Klaus Badelt",
+     "m": "He's a Pirate|Klaus Badelt|3117931",
+     "g": "p:tt0325980",
+     "i": "hfmuzik_6"
+    },
+    {
+     "ad": "Requiem for a Dream",
+     "alt": "Lux Aeterna · Clint Mansell",
+     "m": "Lux Aeterna|Clint Mansell|5416678",
+     "g": "p:tt0180093",
+     "i": "hfmuzik_7"
+    },
+    {
+     "ad": "The Intouchables",
+     "alt": "Una Mattina · Ludovico Einaudi",
+     "m": "Una Mattina|Ludovico Einaudi|1386411892",
+     "g": "p:tt1675434",
+     "i": "hfmuzik_8"
+    },
+    {
+     "ad": "Forrest Gump",
+     "alt": "Forrest Gump Suite · Alan Silvestri",
+     "m": "Forrest Gump Suite|Alan Silvestri|17479922",
+     "g": "p:tt0109830",
+     "i": "hfmuzik_9"
+    },
+    {
+     "ad": "Pulp Fiction",
+     "alt": "Misirlou · Dick Dale",
+     "m": "Misirlou|Dick Dale|1582164192",
+     "g": "p:tt0110912",
+     "i": "hfmuzik_10"
+    },
+    {
+     "ad": "The Lion King",
+     "alt": "Circle of Life · Carmen Twillie",
+     "m": "Circle of Life|Carmen Twillie|24307571",
+     "g": "p:tt0110357",
+     "i": "hfmuzik_11"
+    },
+    {
+     "ad": "Léon: The Professional",
+     "alt": "Shape Of My Heart · Sting",
+     "m": "Shape Of My Heart|Sting|530979521",
+     "g": "p:tt0110413",
+     "i": "hfmuzik_12"
+    },
+    {
+     "ad": "Howl's Moving Castle",
+     "alt": "Merry-Go-Round of Life (from 'Howl's Moving Castle') · Joe Hisaishi",
+     "m": "Merry-Go-Round of Life (from 'Howl's Moving Castle')|Joe Hisaishi|872359722",
+     "g": "p:tt0347149",
+     "i": "hfmuzik_13"
+    },
+    {
+     "ad": "Guardians of the Galaxy",
+     "alt": "Hooked On A Feeling · Blue Swede",
+     "m": "Hooked On A Feeling|Blue Swede|3402413",
+     "g": "p:tt2015381",
+     "i": "hfmuzik_14"
+    },
+    {
+     "ad": "Oppenheimer",
+     "alt": "Can You Hear The Music · Ludwig Goransson",
+     "m": "Can You Hear The Music|Ludwig Goransson|2364462315",
+     "g": "p:tt15398776",
+     "i": "hfmuzik_15"
+    },
+    {
+     "ad": "Shrek",
+     "alt": "All Star · Smash Mouth",
+     "m": "All Star|Smash Mouth|917717",
+     "g": "p:tt0126029",
+     "i": "hfmuzik_16"
+    }
+   ]
+  },
+  {
+   "k": "jenerik",
+   "ad": "En iyi dizi jeneriği",
+   "alt": "İntroyu geçme!",
+   "gr": "Müzik",
+   "a": [
+    {
+     "ad": "Game of Thrones",
+     "alt": "Main Title · Ramin Djawadi",
+     "m": "Main Title|Ramin Djawadi|117729426",
+     "g": "p:tt0944947",
+     "i": "hjenerik_1"
+    },
+    {
+     "ad": "Stranger Things",
+     "alt": "Stranger Things · Kyle Dixon & Michael Stein",
+     "m": "Stranger Things|Kyle Dixon & Michael Stein|130871168",
+     "g": "p:tt4574334",
+     "i": "hjenerik_2"
+    },
+    {
+     "ad": "Friends",
+     "alt": "I'll Be There for You (Theme from Friends) (Single Version) · The Rembrandts",
+     "m": "I'll Be There for You (Theme from Friends) (Single Version)|The Rembrandts|769477",
+     "g": "p:tt0108778",
+     "i": "hjenerik_3"
+    },
+    {
+     "ad": "Breaking Bad",
+     "alt": "Breaking Bad Main Title Theme (Extended) · Dave Porter",
+     "m": "Breaking Bad Main Title Theme (Extended)|Dave Porter|69838319",
+     "g": "p:tt0903747",
+     "i": "hjenerik_4"
+    },
+    {
+     "ad": "Peaky Blinders",
+     "alt": "Red Right Hand (Remastered 2011) · Nick Cave & The Bad Seeds",
+     "m": "Red Right Hand (Remastered 2011)|Nick Cave & The Bad Seeds|3782900242",
+     "g": "p:tt2442560",
+     "i": "hjenerik_5"
+    },
+    {
+     "ad": "The Big Bang Theory",
+     "alt": "The Big Bang Theory (Dueling Guitar Version) · Barenaked Ladies",
+     "m": "The Big Bang Theory (Dueling Guitar Version)|Barenaked Ladies|680013372",
+     "g": "p:tt0898266",
+     "i": "hjenerik_6"
+    },
+    {
+     "ad": "Westworld",
+     "alt": "Main Title · Ramin Djawadi",
+     "m": "Main Title|Ramin Djawadi|117729426",
+     "g": "p:tt0475784",
+     "i": "hjenerik_7"
+    },
+    {
+     "ad": "The Mandalorian",
+     "alt": "The Mandalorian · Ludwig Goransson",
+     "m": "The Mandalorian|Ludwig Goransson|798742662",
+     "g": "p:tt8111088",
+     "i": "hjenerik_8"
+    },
+    {
+     "ad": "Narcos",
+     "alt": "Tuyo (Narcos Theme) [Extended Version] (A Netflix Original Series Soundtrack) · Rodrigo Amarante",
+     "m": "Tuyo (Narcos Theme) [Extended Version] (A Netflix Original Series Soundtrack)|Rodrigo Amarante|585426702",
+     "g": "p:tt2707408",
+     "i": "hjenerik_9"
+    },
+    {
+     "ad": "The Sopranos",
+     "alt": "Woke Up This Morning (Chosen One Mix) · Alabama 3",
+     "m": "Woke Up This Morning (Chosen One Mix)|Alabama 3|2629600512",
+     "g": "p:tt0141842",
+     "i": "hjenerik_10"
+    },
+    {
+     "ad": "House",
+     "alt": "Teardrop · Massive Attack",
+     "m": "Teardrop|Massive Attack|3129748",
+     "g": "p:tt0412142",
+     "i": "hjenerik_11"
+    },
+    {
+     "ad": "Money Heist",
+     "alt": "My Life Is Going On (Música Original De La Serie De TV La Casa De Papel / Money Heist) · Cecilia Krull",
+     "m": "My Life Is Going On (Música Original De La Serie De TV La Casa De Papel / Money Heist)|Cecilia Krull|3260668671",
+     "g": "p:tt6468322",
+     "i": "hjenerik_12"
+    },
+    {
+     "ad": "Vikings",
+     "alt": "If I Had a Heart · Fever Ray",
+     "m": "If I Had a Heart|Fever Ray|69001869",
+     "g": "p:tt2306299",
+     "i": "hjenerik_13"
+    },
+    {
+     "ad": "Succession",
+     "alt": "Succession (Main Title Theme) · Nicholas Britell",
+     "m": "Succession (Main Title Theme)|Nicholas Britell|890421312",
+     "g": "p:tt7660850",
+     "i": "hjenerik_14"
+    },
+    {
+     "ad": "Dark",
+     "alt": "Goodbye · Apparat",
+     "m": "Goodbye|Apparat|70962944",
+     "g": "p:tt5753856",
+     "i": "hjenerik_15"
+    },
+    {
+     "ad": "Arcane",
+     "alt": "Enemy (from the series Arcane League of Legends) · Imagine Dragons",
+     "m": "Enemy (from the series Arcane League of Legends)|Imagine Dragons|1535046792",
+     "g": "p:tt11126994",
+     "i": "hjenerik_16"
     }
    ]
   },
@@ -541,281 +1996,8 @@
      "w": "Flins (Genshin Impact)",
      "m": "Entombed in Pale Fire|HOYO-MiX|3784661482"
     }
-   ]
-  },
-  {
-   "k": "kotu",
-   "ad": "Efsane kötüler",
-   "alt": "En iyi kötü kim?",
-   "a": [
-    {
-     "i": "hkotu1",
-     "ad": "Joker",
-     "alt": "neden bu kadar ciddisin?",
-     "g": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@master/api/images/lg/370-joker.jpg",
-     "w": "Joker (character)",
-     "m": "That's Life (2008 Remastered)|Frank Sinatra|71483074"
-    },
-    {
-     "i": "hkotu2",
-     "ad": "Darth Vader",
-     "alt": "nefesi bile yeter",
-     "g": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@master/api/images/lg/208-darth-vader.jpg",
-     "w": "Darth Vader",
-     "m": "The Imperial March (Darth Vader's Theme)|John Williams|493842012"
-    },
-    {
-     "i": "hkotu3",
-     "ad": "Thanos",
-     "alt": "tek şıklatma",
-     "g": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@master/api/images/lg/655-thanos.jpg",
-     "w": "Thanos",
-     "m": "Even for You|Alan Silvestri|491889382"
-    },
-    {
-     "i": "hkotu4",
-     "ad": "Loki",
-     "alt": "hilenin tanrısı",
-     "g": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@master/api/images/lg/414-loki.jpg",
-     "w": "Loki (Marvel Comics)",
-     "m": "Loki Green Theme|Natalie Holt|1418010072"
-    },
-    {
-     "i": "hkotu5",
-     "ad": "Voldemort",
-     "alt": "adı anılmaması gereken kişi",
-     "g": "https://static.wikia.nocookie.net/harrypotter/images/9/97/Voldemort_Headshot_DHF1.png/revision/latest?cb=20161203031453",
-     "w": "Lord Voldemort",
-     "m": "Voldemort|Patrick Doyle|789633"
-    },
-    {
-     "i": "hkotu6",
-     "ad": "Sauron",
-     "alt": "her şeyi gören göz",
-     "g": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@master/api/images/lg/574-sauron.jpg",
-     "w": "Sauron",
-     "m": "The Prophecy|Howard Shore|14628815"
-    },
-    {
-     "i": "hkotu7",
-     "ad": "Hannibal Lecter",
-     "alt": "akşam yemeğine gitme",
-     "g": "p:tt0212985",
-     "w": "Hannibal Lecter",
-     "m": "Lecter In Memphis|Howard Shore|2523702"
-    },
-    {
-     "i": "hkotu8",
-     "ad": "Terminator",
-     "alt": "geri döneceğim",
-     "g": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@master/api/images/lg/650-t-800.jpg",
-     "w": "Terminator (character)",
-     "m": "Main Title Terminator 2 Theme|Brad Fiedel|142745594"
-    },
-    {
-     "i": "hkotu9",
-     "ad": "Freddy Krueger",
-     "alt": "sakın uyuma",
-     "g": "p:tt1179056",
-     "w": "Freddy Krueger",
-     "m": "Main Title (A Nightmare on Elm Street)|Charles Bernstein|647289582"
-    },
-    {
-     "i": "hkotu10",
-     "ad": "Michael Myers",
-     "alt": "yavaş yürür, hep yetişir",
-     "g": "https://static.wikia.nocookie.net/villains/images/4/4f/MICHAELMYERSHD.jpg/revision/latest?cb=20240224020023",
-     "w": "Michael Myers (Halloween)",
-     "m": "Halloween Theme|John Carpenter|555263792"
-    },
-    {
-     "i": "hkotu11",
-     "ad": "Predator",
-     "alt": "ormandaki görünmez avcı",
-     "g": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@master/api/images/lg/526-predator.jpg",
-     "w": "Predator (fictional species)",
-     "m": "Predator- Main Title|Alan Silvestri|21582541"
-    },
-    {
-     "i": "hkotu12",
-     "ad": "Scar",
-     "alt": "kardeşini uçurumdan attı",
-     "g": "https://static.wikia.nocookie.net/disney/images/6/66/Profile_-_Scar.jpeg/revision/latest?cb=20260309065514",
-     "w": "Scar (The Lion King)",
-     "m": "Be Prepared|Jeremy Irons|24307591"
-    },
-    {
-     "i": "hkotu13",
-     "ad": "Malefiz",
-     "alt": "davet edilmeyince lanetledi",
-     "g": "p:tt1587310",
-     "w": "Maleficent",
-     "m": "Once Upon a Dream|Lana Del Rey|74461781"
-    },
-    {
-     "i": "hkotu14",
-     "ad": "Ajan Smith",
-     "alt": "Bay Anderson'ın kâbusu",
-     "g": "https://static.wikia.nocookie.net/matrix/images/4/4d/Agent-smith-the-matrix-movie-hd-wallpaper-2880x1800-4710.png/revision/latest?cb=20250617223739",
-     "w": "Agent Smith",
-     "u": [
-      "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/81/ab/cc81ab1f-978b-e170-b773-3d2ec5cb6043/mzaf_6735656694933035279.plus.aac.p.m4a",
-      "Clubbed to Death",
-      "Rob Dougan"
-     ]
-    },
-    {
-     "i": "hkotu15",
-     "ad": "Pennywise",
-     "alt": "kırmızı balon ister misin?",
-     "g": "p:tt1396484",
-     "w": "It (character)",
-     "m": "Every 27 Years|Benjamin Wallfisch|647378082"
-    },
-    {
-     "i": "hkotu16",
-     "ad": "Ghostface",
-     "alt": "en sevdiğin korku filmi ne?",
-     "g": "https://static.wikia.nocookie.net/scream/images/a/a5/Ghostface-Profile.jpg/revision/latest?cb=20260321212944",
-     "w": "Ghostface (Scream)",
-     "m": "Red Right Hand|Nick Cave & The Bad Seeds|3782900242"
-    }
-   ]
-  },
-  {
-   "k": "akah",
-   "ad": "Anime yıldızları",
-   "alt": "16 anime, tek kahraman",
-   "a": [
-    {
-     "i": "hakah1",
-     "ad": "Goku",
-     "alt": "Dragon Ball",
-     "g": "https://static.wikia.nocookie.net/dragonball/images/b/ba/Goku_anime_profile.png/revision/latest?cb=20250723190513",
-     "w": "Goku",
-     "m": "CHA-LA HEAD-CHA-LA (2005 ver.)|Kageyama Hironobu|1576033002"
-    },
-    {
-     "i": "hakah2",
-     "ad": "Naruto",
-     "alt": "Naruto",
-     "g": "https://static.wikia.nocookie.net/naruto/images/d/d6/Naruto_Part_I.png/revision/latest?cb=20251228135525",
-     "w": "Naruto Uzumaki",
-     "m": "Blue Bird|Ikimonogakari|121134202"
-    },
-    {
-     "i": "hakah3",
-     "ad": "Luffy",
-     "alt": "One Piece",
-     "g": "https://static.wikia.nocookie.net/onepiece/images/6/6d/Monkey_D._Luffy_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20260611004637",
-     "w": "Monkey D. Luffy",
-     "m": "We Are!|Hiroshi Kitadani|3033808841"
-    },
-    {
-     "i": "hakah4",
-     "ad": "Eren Yeager",
-     "alt": "Attack on Titan",
-     "g": "https://cdn.myanimelist.net/images/anime/10/47347l.jpg",
-     "w": "Eren Yeager",
-     "m": "Guren No Yumiya|Linked Horizon|472698952"
-    },
-    {
-     "i": "hakah5",
-     "ad": "Light Yagami",
-     "alt": "Death Note",
-     "g": "https://static.wikia.nocookie.net/deathnote/images/0/05/299276.jpg/revision/latest?cb=20160609084120",
-     "w": "Light Yagami",
-     "m": "the WORLD (TV Size)|Nightmare|2665292502"
-    },
-    {
-     "i": "hakah6",
-     "ad": "Saitama",
-     "alt": "One-Punch Man",
-     "g": "https://static.wikia.nocookie.net/onepunchman/images/f/ff/Saitama_Manga_Profile.png/revision/latest?cb=20220825051134",
-     "w": "Saitama (One-Punch Man)",
-     "m": "THE HERO!!: Ikareru Kobushi ni Hi o Tsukero|JAM Project|4293128972"
-    },
-    {
-     "i": "hakah7",
-     "ad": "Tanjiro",
-     "alt": "Demon Slayer",
-     "g": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/0/05/Tanjiro_anime_right_face.png/revision/latest?cb=20241228000706",
-     "w": "Tanjiro Kamado",
-     "m": "Gurenge|LiSA|1093334492"
-    },
-    {
-     "i": "hakah8",
-     "ad": "Gojo Satoru",
-     "alt": "Jujutsu Kaisen",
-     "g": "https://static.wikia.nocookie.net/jujutsu-kaisen/images/e/ef/Satoru_Gojo_%28Anime_2%29.png/revision/latest?cb=20250726003655",
-     "w": "Satoru Gojo",
-     "m": "Kaikai Kitan|Eve|1143848452"
-    },
-    {
-     "i": "hakah9",
-     "ad": "Ichigo",
-     "alt": "Bleach",
-     "g": "https://static.wikia.nocookie.net/bleach/images/4/41/NBFHIchigo_profile.png/revision/latest?cb=20260410211133&path-prefix=en",
-     "w": "Ichigo Kurosaki",
-     "m": "*Asterisk|ORANGE RANGE|975900332"
-    },
-    {
-     "i": "hakah10",
-     "ad": "Edward Elric",
-     "alt": "Fullmetal Alchemist",
-     "g": "https://static.wikia.nocookie.net/fma/images/b/b4/EdwardManga.png/revision/latest?cb=20250220063707",
-     "w": "Edward Elric",
-     "m": "Again|YUI|975952742"
-    },
-    {
-     "i": "hakah11",
-     "ad": "Spike Spiegel",
-     "alt": "Cowboy Bebop",
-     "g": "https://static.wikia.nocookie.net/cowboybebop/images/b/b2/Spike_Spiegel_Main.png/revision/latest?cb=20250315014957",
-     "w": "Spike Spiegel",
-     "m": "Tank!|Seatbelts|1006888182"
-    },
-    {
-     "i": "hakah12",
-     "ad": "Lelouch",
-     "alt": "Code Geass",
-     "g": "https://static.wikia.nocookie.net/codegeass/images/6/6a/LelouchviBritannia.jpg/revision/latest?cb=20120107132514",
-     "w": "Lelouch Lamperouge",
-     "m": "Colors|FLOW|976202432"
-    },
-    {
-     "i": "hakah13",
-     "ad": "Gon",
-     "alt": "Hunter x Hunter",
-     "g": "https://static.wikia.nocookie.net/hunterxhunter/images/3/3e/HxH2011_EP147_Gon_Portrait.png/revision/latest?cb=20230904181801",
-     "w": "Gon Freecss",
-     "m": "太陽は夜も輝く|Wino|2122847657"
-    },
-    {
-     "i": "hakah14",
-     "ad": "Frieren",
-     "alt": "Frieren",
-     "g": "https://static.wikia.nocookie.net/frieren/images/3/35/Frieren_anime_profile.png/revision/latest?cb=20230521074853",
-     "w": "Frieren (character)",
-     "m": "勇者|YOASOBI|2449469235"
-    },
-    {
-     "i": "hakah15",
-     "ad": "Denji",
-     "alt": "Chainsaw Man",
-     "g": "https://static.wikia.nocookie.net/chainsaw-man/images/b/b0/Denji_Reze_Arc_anime_design.png/revision/latest?cb=20250324010006",
-     "w": "Denji (Chainsaw Man)",
-     "m": "KICK BACK|Kenshi Yonezu|1946911957"
-    },
-    {
-     "i": "hakah16",
-     "ad": "Kaneki",
-     "alt": "Tokyo Ghoul",
-     "g": "https://cdn.myanimelist.net/images/anime/1498/134443l.jpg",
-     "w": "Ken Kaneki",
-     "m": "Unravel|TK from Ling tosite sigure|975968052"
-    }
-   ]
+   ],
+   "gr": "Oyun"
   },
   {
    "k": "okah",
@@ -949,6 +2131,591 @@
      "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204100/library_600x900_2x.jpg",
      "w": "Max Payne (character)",
      "m": "Max Payne Theme|KÄRTSY HATAKKA|117921482"
+    }
+   ],
+   "gr": "Oyun"
+  },
+  {
+   "k": "oyunkral",
+   "ad": "Oyunların kralı",
+   "alt": "32 oyun, tek kral",
+   "gr": "Oyun",
+   "a": [
+    {
+     "ad": "Counter-Strike 2",
+     "alt": "2012",
+     "m": "Counter-Strike 2|Valve Studio Orchestra|3945342151",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/library_600x900_2x.jpg",
+     "i": "hoyunkral_1"
+    },
+    {
+     "ad": "Terraria",
+     "alt": "2011",
+     "m": "Underworld|Re-Logic|109344552",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/library_600x900_2x.jpg",
+     "i": "hoyunkral_2"
+    },
+    {
+     "ad": "Cyberpunk 2077",
+     "alt": "2020",
+     "m": "I Really Want to Stay at Your House|Rosa Walton|1144909952",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900_2x.jpg",
+     "i": "hoyunkral_3"
+    },
+    {
+     "ad": "Stardew Valley",
+     "alt": "2016",
+     "m": "Stardew Valley Overture|ConcernedApe|132826014",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/library_600x900_2x.jpg",
+     "i": "hoyunkral_4"
+    },
+    {
+     "ad": "Red Dead Redemption 2",
+     "alt": "2018",
+     "m": "That's The Way It Is|Daniel Lanois|688442502",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900_2x.jpg",
+     "i": "hoyunkral_5"
+    },
+    {
+     "ad": "Elden Ring",
+     "alt": "2022",
+     "m": "Elden Ring|Tsukasa Saitoh|1892294737",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900_2x.jpg",
+     "i": "hoyunkral_6"
+    },
+    {
+     "ad": "Baldur's Gate 3",
+     "alt": "2023",
+     "m": "Down by the River|Borislav Slavov|2435633395",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900_2x.jpg",
+     "i": "hoyunkral_7"
+    },
+    {
+     "ad": "Hollow Knight",
+     "alt": "2017",
+     "m": "Hollow Knight|Christopher Larkin|3495446801",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/library_600x900_2x.jpg",
+     "i": "hoyunkral_8"
+    },
+    {
+     "ad": "The Binding of Isaac: Rebirth",
+     "alt": "2014",
+     "m": "Genesis 22:10 (Title)|Ridiculon|103899992",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/library_600x900_2x.jpg",
+     "i": "hoyunkral_9"
+    },
+    {
+     "ad": "Portal 2",
+     "alt": "2011",
+     "m": "Want You Gone|Aperture Science Psychoacoustic Laboratories|3947009911",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/library_600x900_2x.jpg",
+     "i": "hoyunkral_10"
+    },
+    {
+     "ad": "Subnautica",
+     "alt": "2018",
+     "m": "Abandon Ship|Simon Chylinski|460797752",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/library_600x900_2x.jpg",
+     "i": "hoyunkral_11"
+    },
+    {
+     "ad": "No Man's Sky",
+     "alt": "2016",
+     "m": "Supermoon|65daysofstatic|2766333381",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/library_600x900_2x.jpg",
+     "i": "hoyunkral_12"
+    },
+    {
+     "ad": "Monster Hunter: World",
+     "alt": "2018",
+     "m": "Main Theme - Stars At Our Backs|TADAYOSHI MAKINO|2709205812",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/library_600x900_2x.jpg",
+     "i": "hoyunkral_13"
+    },
+    {
+     "ad": "Undertale",
+     "alt": "2015",
+     "m": "MEGALOVANIA|Toby Fox|413935242",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/library_600x900_2x.jpg",
+     "i": "hoyunkral_14"
+    },
+    {
+     "ad": "Fallout 4",
+     "alt": "2015",
+     "m": "The Wanderer|Dion|3121437",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/377160/library_600x900_2x.jpg",
+     "i": "hoyunkral_15"
+    },
+    {
+     "ad": "Hades",
+     "alt": "2020",
+     "m": "Good Riddance (Eurydice Solo)|Darren Korb|1078756262",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/library_600x900_2x.jpg",
+     "i": "hoyunkral_16"
+    },
+    {
+     "ad": "Dark Souls III",
+     "alt": "2016",
+     "m": "Soul of Cinder|Yuka Kitamura|3069125531",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/library_600x900_2x.jpg",
+     "i": "hoyunkral_17"
+    },
+    {
+     "ad": "Titanfall 2",
+     "alt": "2016",
+     "m": "Bt-7274|Stephen Barton|881715062",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237970/library_600x900_2x.jpg",
+     "i": "hoyunkral_18"
+    },
+    {
+     "ad": "It Takes Two",
+     "alt": "2021",
+     "m": "The Chessboard is alive|Kristofer Eng|2217441397",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/library_600x900_2x.jpg",
+     "i": "hoyunkral_19"
+    },
+    {
+     "ad": "Half-Life 2",
+     "alt": "2004",
+     "m": "CP Violation|Valve|3947008221",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/library_600x900_2x.jpg",
+     "i": "hoyunkral_20"
+    },
+    {
+     "ad": "Cuphead",
+     "alt": "2017",
+     "m": "Floral Fury|Kristofer Maddigan|424486042",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/library_600x900_2x.jpg",
+     "i": "hoyunkral_21"
+    },
+    {
+     "ad": "Clair Obscur: Expedition 33",
+     "alt": "2025",
+     "m": "Lumière|Lorien Testard|3315246271",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/library_600x900_2x.jpg",
+     "i": "hoyunkral_22"
+    },
+    {
+     "ad": "Celeste",
+     "alt": "2018",
+     "m": "Resurrections|Lena Raine|1177977552",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/library_600x900_2x.jpg",
+     "i": "hoyunkral_23"
+    },
+    {
+     "ad": "God of War",
+     "alt": "2018",
+     "m": "God of War (From \"God of War\" Soundtrack)|Bear McCreary|484077812",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/library_600x900_2x.jpg",
+     "i": "hoyunkral_24"
+    },
+    {
+     "ad": "Resident Evil 2",
+     "alt": "2019",
+     "m": "Saudade|Cody Matthew Johnson|2705724992",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/library_600x900_2x.jpg",
+     "i": "hoyunkral_25"
+    },
+    {
+     "ad": "DOOM",
+     "alt": "2016",
+     "m": "Bfg Division|Mick Gordon|3905421581",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379720/library_600x900_2x.jpg",
+     "i": "hoyunkral_26"
+    },
+    {
+     "ad": "Plants vs. Zombies",
+     "alt": "2009",
+     "m": "Zombies on Your Lawn|Laura Shigihara|820650172",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3590/library_600x900_2x.jpg",
+     "i": "hoyunkral_27"
+    },
+    {
+     "ad": "Devil May Cry 5",
+     "alt": "2019",
+     "m": "Devil Trigger|Casey Edwards|2705779592",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/601150/library_600x900_2x.jpg",
+     "i": "hoyunkral_28"
+    },
+    {
+     "ad": "Hotline Miami",
+     "alt": "2012",
+     "m": "Hydrogen|M O O N|3904277521",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219150/library_600x900_2x.jpg",
+     "i": "hoyunkral_29"
+    },
+    {
+     "ad": "Persona 5 Royal",
+     "alt": "2019",
+     "m": "Colors Flying High|Lyn Inaizumi|2383504825",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/library_600x900_2x.jpg",
+     "i": "hoyunkral_30"
+    },
+    {
+     "ad": "Dying Light",
+     "alt": "2015",
+     "m": "Horizon|Pawel Blaszczak|3462403041",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/library_600x900_2x.jpg",
+     "i": "hoyunkral_31"
+    },
+    {
+     "ad": "Dead by Daylight",
+     "alt": "2016",
+     "m": "Dead by Daylight (Theme)|Michel F. April|709226682",
+     "g": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/library_600x900_2x.jpg",
+     "i": "hoyunkral_32"
+    }
+   ]
+  },
+  {
+   "k": "lol",
+   "ad": "League of Legends",
+   "alt": "32 şampiyon, tek şampiyon",
+   "gr": "Oyun",
+   "a": [
+    {
+     "ad": "Jinx",
+     "alt": "Delifişek",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Jinx_0.jpg",
+     "m": "Get Jinxed|League of Legends|3504588861",
+     "i": "hlol_1"
+    },
+    {
+     "ad": "Jhin",
+     "alt": "Virtüöz",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Jhin_0.jpg",
+     "m": "Jhin, the Virtuoso|League of Legends|3539807601",
+     "i": "hlol_2"
+    },
+    {
+     "ad": "Ahri",
+     "alt": "Dokuz Kuyruklu Tilki",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Ahri_0.jpg",
+     "m": "Ahri, the Nine-Tailed Fox|League of Legends|2113979867",
+     "i": "hlol_3"
+    },
+    {
+     "ad": "Lux",
+     "alt": "Işık Leydisi",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Lux_0.jpg",
+     "m": "Lux Theme|Gareth Coker|3504588481",
+     "i": "hlol_4"
+    },
+    {
+     "ad": "Zed",
+     "alt": "Gölgelerin Efendisi",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Zed_0.jpg",
+     "m": "Galaxy Slayer Zed|League of Legends|3504348051",
+     "i": "hlol_5"
+    },
+    {
+     "ad": "Lee Sin",
+     "alt": "Kör Keşiş",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/LeeSin_0.jpg",
+     "m": "Lee Sin, the Blind Monk|League of Legends|3497476011",
+     "i": "hlol_6"
+    },
+    {
+     "ad": "Kindred",
+     "alt": "Madalyonun İki Yüzü",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Kindred_0.jpg",
+     "m": "Kindred, the Eternal Hunters|League of Legends|3504208241",
+     "i": "hlol_7"
+    },
+    {
+     "ad": "Darius",
+     "alt": "Noxus'un Eli",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Darius_0.jpg",
+     "m": "Darius, the Hand of Noxus|League of Legends|3504112371",
+     "i": "hlol_8"
+    },
+    {
+     "ad": "Viego",
+     "alt": "Mahvolmuş Kral",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Viego_0.jpg",
+     "m": "Viego, the Ruined King|League of Legends|3504113021",
+     "i": "hlol_9"
+    },
+    {
+     "ad": "Aatrox",
+     "alt": "Darkin Kılıcı",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Aatrox_0.jpg",
+     "m": "Aatrox, the Darkin Blade|League of Legends|3505931011",
+     "i": "hlol_10"
+    },
+    {
+     "ad": "Ezreal",
+     "alt": "Dahi Kâşif",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Ezreal_0.jpg",
+     "m": "Pulsefire Ezreal|League of Legends|3504112541",
+     "i": "hlol_11"
+    },
+    {
+     "ad": "Miss Fortune",
+     "alt": "Ödül Avcısı",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/MissFortune_0.jpg",
+     "m": "Gun Goddess Miss Fortune|League of Legends|3505931191",
+     "i": "hlol_12"
+    },
+    {
+     "ad": "Teemo",
+     "alt": "Çevik İzci",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Teemo_0.jpg",
+     "m": "Teemo, the Swift Scout|League of Legends|3504809971",
+     "i": "hlol_13"
+    },
+    {
+     "ad": "Pyke",
+     "alt": "Kanlırıhtım'ın Öcü",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Pyke_0.jpg",
+     "m": "Pyke, the Bloodharbor Ripper|League of Legends|3505931331",
+     "i": "hlol_14"
+    },
+    {
+     "ad": "Ekko",
+     "alt": "Zamanı Kıran Çocuk",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Ekko_0.jpg",
+     "m": "Ekko, the Boy Who Shattered Time|League of Legends|3504208181",
+     "i": "hlol_15"
+    },
+    {
+     "ad": "Yone",
+     "alt": "Unutulmayan Kılıç",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Yone_0.jpg",
+     "m": "Yone, the Unforgotten|League of Legends|3504208341",
+     "i": "hlol_16"
+    },
+    {
+     "ad": "Caitlyn",
+     "alt": "Piltover Şerifi",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Caitlyn_0.jpg",
+     "m": "Caitlyn, the Sheriff of Piltover|League of Legends|3499827511",
+     "i": "hlol_17"
+    },
+    {
+     "ad": "Sylas",
+     "alt": "İsyanın Zinciri",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Sylas_0.jpg",
+     "m": "Sylas, the Unshackled|League of Legends|3504348151",
+     "i": "hlol_18"
+    },
+    {
+     "ad": "Bard",
+     "alt": "Kozmik Koruyucu",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Bard_0.jpg",
+     "m": "Bard, the Wandering Caretaker|League of Legends|3504208081",
+     "i": "hlol_19"
+    },
+    {
+     "ad": "Diana",
+     "alt": "Ay'ın Hiddeti",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Diana_0.jpg",
+     "m": "Diana, Scorn of the Moon|League of Legends|3504112391",
+     "i": "hlol_20"
+    },
+    {
+     "ad": "Volibear",
+     "alt": "Ebedi Fırtına",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Volibear_0.jpg",
+     "m": "Volibear, the Relentless Storm|League of Legends|3507326131",
+     "i": "hlol_21"
+    },
+    {
+     "ad": "Garen",
+     "alt": "Demacia'nın Kudreti",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Garen_0.jpg",
+     "m": "God-King Garen|League of Legends|3505931181",
+     "i": "hlol_22"
+    },
+    {
+     "ad": "Aphelios",
+     "alt": "İtikatın Silahı",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Aphelios_0.jpg",
+     "m": "Aphelios, the Weapon of the Faithful|League of Legends|3499827431",
+     "i": "hlol_23"
+    },
+    {
+     "ad": "Yasuo",
+     "alt": "Günahkâr Kılıç",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Yasuo_0.jpg",
+     "m": "Yasuo, the Unforgiven|League of Legends|3504112881",
+     "i": "hlol_24"
+    },
+    {
+     "ad": "Thresh",
+     "alt": "Zincirli Gardiyan",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Thresh_0.jpg",
+     "m": "Thresh, the Chain Warden|League of Legends|3504112871",
+     "i": "hlol_25"
+    },
+    {
+     "ad": "Vi",
+     "alt": "Piltover Fedaisi",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Vi_0.jpg",
+     "m": "Vi, the Piltover Enforcer|League of Legends|3504112631",
+     "i": "hlol_26"
+    },
+    {
+     "ad": "Kayn",
+     "alt": "Gölge Cellat",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Kayn_0.jpg",
+     "m": "Kayn, the Shadow Reaper|League of Legends|3505930601",
+     "i": "hlol_27"
+    },
+    {
+     "ad": "Xayah",
+     "alt": "Asi",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Xayah_0.jpg",
+     "m": "Xayah & Rakan, the Charmer & the Rebel|League of Legends|3505930721",
+     "i": "hlol_28"
+    },
+    {
+     "ad": "Senna",
+     "alt": "Arındırıcı",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Senna_0.jpg",
+     "m": "Senna, the Redeemer|League of Legends|3505694651",
+     "i": "hlol_29"
+    },
+    {
+     "ad": "Sett",
+     "alt": "Patron",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Sett_0.jpg",
+     "m": "Sett, the Boss|League of Legends|3504809761",
+     "i": "hlol_30"
+    },
+    {
+     "ad": "Samira",
+     "alt": "Çöl Gülü",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Samira_0.jpg",
+     "m": "Samira, the Desert Rose|League of Legends|3504809781",
+     "i": "hlol_31"
+    },
+    {
+     "ad": "Gwen",
+     "alt": "Kutlu Terzi",
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Gwen_0.jpg",
+     "m": "Gwen, the Hallowed Seamstress|League of Legends|3498634771",
+     "i": "hlol_32"
+    }
+   ]
+  },
+  {
+   "k": "poke",
+   "ad": "Pokémon",
+   "alt": "Hepsini yakala, birini seç",
+   "gr": "Oyun",
+   "a": [
+    {
+     "ad": "Pikachu",
+     "alt": "maskotların maskotu",
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
+     "m": "Pikachu (I Choose You)|Pokémon|3504038121",
+     "i": "hpoke_1"
+    },
+    {
+     "ad": "Charizard",
+     "alt": "alevli efsane",
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png",
+     "m": "Pokémon Theme|Pokémon|3504033041",
+     "i": "hpoke_2"
+    },
+    {
+     "ad": "Mewtwo",
+     "alt": "laboratuvardan çıkan güç",
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png",
+     "m": "Pokémon Theme: Mewtwo Mix|Pokémon|3503668201",
+     "i": "hpoke_3"
+    },
+    {
+     "ad": "Gengar",
+     "alt": "gölgendeki sırıtış",
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png",
+     "m": "Gotta Catch 'Em All!|Pokémon|3503990451",
+     "i": "hpoke_4"
+    },
+    {
+     "ad": "Eevee",
+     "alt": "sekiz farklı gelecek",
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+     "m": "Pokémon Johto|Pokémon|3504032641",
+     "i": "hpoke_5"
+    },
+    {
+     "ad": "Snorlax",
+     "alt": "yolu kapatan uykucu",
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
+     "m": "2.B.A. Master|Pokémon|3504033051",
+     "i": "hpoke_6"
+    },
+    {
+     "ad": "Lucario",
+     "alt": "auranın ustası",
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png",
+     "m": "Battle Frontier|Pokémon|3504037771",
+     "i": "hpoke_7"
+    },
+    {
+     "ad": "Greninja",
+     "alt": "ninja kurbağa",
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
+     "m": "Battle Frontier|Pokémon|3504037771",
+     "i": "hpoke_8"
+    },
+    {
+     "ad": "Gyarados",
+     "alt": "sazanken canavar oldu",
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/130.png",
+     "m": "Gotta Catch 'Em All!|Pokémon|3503990451",
+     "i": "hpoke_9"
+    },
+    {
+     "ad": "Dragonite",
+     "alt": "sevimli ejderha",
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png",
+     "m": "Pokémon Theme|Pokémon|3504033041",
+     "i": "hpoke_10"
+    },
+    {
+     "ad": "Bulbasaur",
+     "alt": "listenin bir numarası",
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png",
+     "m": "Pokérap (Kanto Version)|Pokémon|3504033151",
+     "i": "hpoke_11"
+    },
+    {
+     "ad": "Squirtle",
+     "alt": "gözlüklü çetenin lideri",
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+     "m": "Pokérap (Kanto Version)|Pokémon|3504033151",
+     "i": "hpoke_12"
+    },
+    {
+     "ad": "Meowth",
+     "alt": "konuşan kedi",
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/52.png",
+     "m": "Double Trouble (Team Rocket)|Pokémon|3504033121",
+     "i": "hpoke_13"
+    },
+    {
+     "ad": "Rayquaza",
+     "alt": "gökyüzünün efendisi",
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/384.png",
+     "m": "Battle Frontier|Pokémon|3504037771",
+     "i": "hpoke_14"
+    },
+    {
+     "ad": "Umbreon",
+     "alt": "ay ışığında parlar",
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/197.png",
+     "m": "Pokémon Johto|Pokémon|3504032641",
+     "i": "hpoke_15"
+    },
+    {
+     "ad": "Jigglypuff",
+     "alt": "ninnisiyle uyutur",
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png",
+     "m": "Jigglypuff's Song|Tifita|2737815051",
+     "i": "hpoke_16"
     }
    ]
   },
@@ -1085,15 +2852,1406 @@
      "m": "The Christmas Song (Merry Christmas To You)|Nat King Cole|4228126",
      "g": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Chestnuts_roasted.jpg"
     }
-   ]
+   ],
+   "gr": "Hayattan"
   },
   {
    "k": "direk",
    "ad": "En iyi elektrik direği",
-   "yerlesik": true
+   "yerlesik": true,
+   "gr": "Hayattan"
+  },
+  {
+   "k": "tatli",
+   "ad": "Tatlı krizi",
+   "alt": "Diyeti yarın başlatırsın",
+   "gr": "Hayattan",
+   "a": [
+    {
+     "ad": "Baklava",
+     "alt": "bir tane daha alırım",
+     "g": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Baklava%281%29.png",
+     "m": "Bal Böceği|Barış Manço|66171875",
+     "i": "htatli_1"
+    },
+    {
+     "ad": "Künefe",
+     "alt": "peyniri uzadıkça uzar",
+     "g": "https://upload.wikimedia.org/wikipedia/commons/c/c8/K%C3%BCnefe.jpg",
+     "m": "Honey, Honey|ABBA|76376896",
+     "i": "htatli_2"
+    },
+    {
+     "ad": "Kazandibi",
+     "alt": "yanığı makbuldür",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kazandibi_Dessert.jpg/1280px-Kazandibi_Dessert.jpg",
+     "m": "Milkshake|Kelis|2279314797",
+     "i": "htatli_3"
+    },
+    {
+     "ad": "Dondurma",
+     "alt": "dört mevsim yenir",
+     "g": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg",
+     "m": "Ice Cream|BLACKPINK|1680957547",
+     "i": "htatli_4"
+    },
+    {
+     "ad": "Tiramisu",
+     "alt": "kahveli bulut",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Tiramisu_-_Raffaele_Diomede.jpg/1280px-Tiramisu_-_Raffaele_Diomede.jpg",
+     "m": "Espresso|Sabrina Carpenter|2743578151",
+     "i": "htatli_5"
+    },
+    {
+     "ad": "Cheesecake",
+     "alt": "bir çatal yetmez",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Baked_cheesecake_with_raspberries_and_blueberries.jpg/1280px-Baked_cheesecake_with_raspberries_and_blueberries.jpg",
+     "m": "Strawberry Fields Forever|The Beatles|116348294",
+     "i": "htatli_6"
+    },
+    {
+     "ad": "Donut",
+     "alt": "ortası nerede?",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Glazed-Donut.jpg/1280px-Glazed-Donut.jpg",
+     "m": "Sugar|Maroon 5|100052800",
+     "i": "htatli_7"
+    },
+    {
+     "ad": "Waffle",
+     "alt": "sahilde şart",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Waffles_with_Strawberries.jpg/1280px-Waffles_with_Strawberries.jpg",
+     "m": "Watermelon Sugar|Harry Styles|830336922",
+     "i": "htatli_8"
+    },
+    {
+     "ad": "Krep",
+     "alt": "incecik, çikolatalı",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Crepes_dsc07085.jpg/1280px-Crepes_dsc07085.jpg",
+     "m": "Pour Some Sugar On Me|Def Leppard|447552822",
+     "i": "htatli_9"
+    },
+    {
+     "ad": "Makaron",
+     "alt": "pahalı ama şirin",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/VanillaMacaron.jpg/1280px-VanillaMacaron.jpg",
+     "m": "Candyman|Christina Aguilera|62417689",
+     "i": "htatli_10"
+    },
+    {
+     "ad": "Çikolatalı pasta",
+     "alt": "doğum gününün yıldızı",
+     "g": "https://upload.wikimedia.org/wikipedia/commons/5/55/Chocolate_fudge_cake.jpg",
+     "m": "Cake By The Ocean|DNCE|136341758",
+     "i": "htatli_11"
+    },
+    {
+     "ad": "Elmalı turta",
+     "alt": "tarçın kokusu",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Apple_pie_14.jpg/1280px-Apple_pie_14.jpg",
+     "m": "American Pie|Don McLean|3156285",
+     "i": "htatli_12"
+    },
+    {
+     "ad": "Sütlaç",
+     "alt": "fırından, üstü kızarmış",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kheer_with_condensed_milk..JPG/1280px-Kheer_with_condensed_milk..JPG",
+     "m": "Cinnamon Girl|Lana Del Rey|739421502",
+     "i": "htatli_13"
+    },
+    {
+     "ad": "Profiterol",
+     "alt": "çikolatada yüzer",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Paris_2e_-_Rue_Vivienne_-_Restaurant_Le_Vaudeville_-_Profiteroles_au_chocolat.jpg/1280px-Paris_2e_-_Rue_Vivienne_-_Restaurant_Le_Vaudeville_-_Profiteroles_au_chocolat.jpg",
+     "m": "Chocolate|The 1975|69941964",
+     "i": "htatli_14"
+    },
+    {
+     "ad": "Pamuk şeker",
+     "alt": "lunapark hatırası",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Cotton_candy_%CE%9C%CE%B1%CE%BB%CE%BB%CE%AF_%CF%84%CE%B7%CF%82_%CE%B3%CF%81%CE%B9%CE%AC%CF%82.JPG/1280px-Cotton_candy_%CE%9C%CE%B1%CE%BB%CE%BB%CE%AF_%CF%84%CE%B7%CF%82_%CE%B3%CF%81%CE%B9%CE%AC%CF%82.JPG",
+     "m": "Sugar Sugar|The Archies|1382508",
+     "i": "htatli_15"
+    },
+    {
+     "ad": "Lolipop",
+     "alt": "dilin renk değiştirir",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Farbenfrohe_Lollipops%2C_Austria.jpg/1280px-Farbenfrohe_Lollipops%2C_Austria.jpg",
+     "m": "Lollipop|MIKA|953603",
+     "i": "htatli_16"
+    }
+   ]
+  },
+  {
+   "k": "arabam",
+   "ad": "Hayalindeki araba",
+   "alt": "Anahtarı kim kapacak?",
+   "gr": "Hayattan",
+   "a": [
+    {
+     "ad": "Toyota Supra",
+     "alt": "Hızlı ve Öfkeli'nin yıldızı",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2020_Toyota_GR_Supra_%28United_States%29.png/1280px-2020_Toyota_GR_Supra_%28United_States%29.png",
+     "m": "See You Again|Wiz Khalifa|95813354",
+     "i": "harabam_1"
+    },
+    {
+     "ad": "Nissan Skyline GT-R",
+     "alt": "Godzilla",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Nissan_Skyline_GT-R_R34_V_Spec_II.jpg/1280px-Nissan_Skyline_GT-R_R34_V_Spec_II.jpg",
+     "m": "Act A Fool|Ludacris|94030608",
+     "i": "harabam_2"
+    },
+    {
+     "ad": "Ford Mustang",
+     "alt": "özgürlüğün sesi",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9234.jpg/1280px-Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9234.jpg",
+     "m": "Mustang Sally|Wilson Pickett|688931",
+     "i": "harabam_3"
+    },
+    {
+     "ad": "DeLorean",
+     "alt": "140'ı görünce zaman atlar",
+     "g": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Delorean_DMC-12_side.jpg",
+     "m": "The Power Of Love|Huey Lewis & The News|3116046",
+     "i": "harabam_4"
+    },
+    {
+     "ad": "Aston Martin DB5",
+     "alt": "James Bond'un arabası",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Aston_Martin_DB5_%28Skyfall%29.jpg/1280px-Aston_Martin_DB5_%28Skyfall%29.jpg",
+     "m": "Goldfinger|Shirley Bassey|3093484",
+     "i": "harabam_5"
+    },
+    {
+     "ad": "Chevrolet Impala",
+     "alt": "Winchester kardeşlerin evi",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Chevrolet_Impala_%2814373209694%29_%28cropped%29.jpg/1280px-Chevrolet_Impala_%2814373209694%29_%28cropped%29.jpg",
+     "m": "Carry on Wayward Son|Kansas|4006895",
+     "i": "harabam_6"
+    },
+    {
+     "ad": "Pontiac Firebird",
+     "alt": "Kara Şimşek'in atası",
+     "g": "https://upload.wikimedia.org/wikipedia/commons/d/d3/TransAm1970.jpg",
+     "m": "Main Title (Knight Rider)|Stu Phillips|1053752862",
+     "i": "harabam_7"
+    },
+    {
+     "ad": "Toyota AE86",
+     "alt": "yokuş aşağı kral",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/1983_Toyota_Corolla_Levin.jpg/1280px-1983_Toyota_Corolla_Levin.jpg",
+     "m": "Tokyo Drift|Teriyaki Boyz|2530164",
+     "i": "harabam_8"
+    },
+    {
+     "ad": "Chevrolet Corvette",
+     "alt": "Amerikan rüyası",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/2021_Chevrolet_Corvette_C8.jpg/1280px-2021_Chevrolet_Corvette_C8.jpg",
+     "m": "Little Red Corvette|Prince|690106",
+     "i": "harabam_9"
+    },
+    {
+     "ad": "Mercedes G Serisi",
+     "alt": "köşeli karizma",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mercedes-Benz_W463_G_350_BlueTEC_01_%28cropped%29.jpg/1280px-Mercedes-Benz_W463_G_350_BlueTEC_01_%28cropped%29.jpg",
+     "m": "Mercedes Benz|Janis Joplin|1040918",
+     "i": "harabam_10"
+    },
+    {
+     "ad": "Bugatti Chiron",
+     "alt": "400'ün üstü",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Bugatti_Chiron_1.jpg/1280px-Bugatti_Chiron_1.jpg",
+     "m": "Bugatti|Ace Hood|604525302",
+     "i": "harabam_11"
+    },
+    {
+     "ad": "Dodge Charger",
+     "alt": "Dom Toretto onaylı",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/1969_Dodge_Charger_R-T%2C_front_right_%282022_Ellwood_City_Fall_Fest_%26_Car_Cruise%29.jpg/1280px-1969_Dodge_Charger_R-T%2C_front_right_%282022_Ellwood_City_Fall_Fest_%26_Car_Cruise%29.jpg",
+     "m": "Danza Kuduro (Tiësto Remix)|Don Omar|2738145611",
+     "i": "harabam_12"
+    },
+    {
+     "ad": "BMW M3",
+     "alt": "Most Wanted'ın efsanesi",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/BMW_M3_Competition_%28G80%29_IMG_4041.jpg/1280px-BMW_M3_Competition_%28G80%29_IMG_4041.jpg",
+     "m": "Nine Thou (Superstars Remix)|Styles of Beyond|2566308172",
+     "i": "harabam_13"
+    },
+    {
+     "ad": "Togg T10X",
+     "alt": "yerli ve elektrikli",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Togg_T10X_Grey.jpg/1280px-Togg_T10X_Grey.jpg",
+     "m": "Araba|Mustafa Sandal|77573300",
+     "i": "harabam_14"
+    },
+    {
+     "ad": "Mini",
+     "alt": "küçük ama dev",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Morris_Mini-Minor_1959_%28621_AOK%29.jpg/1280px-Morris_Mini-Minor_1959_%28621_AOK%29.jpg",
+     "m": "Getta Bloomin' Move On!|Quincy Jones|95253918",
+     "i": "harabam_15"
+    },
+    {
+     "ad": "Ferrari Testarossa",
+     "alt": "80'lerin posteri",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Ferrari_Testarossa_IMG_3043.jpg/1280px-Ferrari_Testarossa_IMG_3043.jpg",
+     "m": "Testarossa Autodrive|Kavinsky|64920071",
+     "i": "harabam_16"
+    }
+   ]
+  },
+  {
+   "k": "hayvanlar",
+   "ad": "Hayvanlar âlemi",
+   "alt": "En iyisi kim?",
+   "gr": "Hayattan",
+   "a": [
+    {
+     "ad": "Aslan",
+     "alt": "ormanın değil, savananın kralı",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/1280px-020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+     "m": "The Lion Sleeps Tonight|The Tokens|13157911",
+     "i": "hhayvanlar_1"
+    },
+    {
+     "ad": "Kaplan",
+     "alt": "çizgili güç",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bengal_tiger_%28Panthera_tigris_tigris%29_female_3_crop.jpg/1280px-Bengal_tiger_%28Panthera_tigris_tigris%29_female_3_crop.jpg",
+     "m": "Eye of the Tiger|Survivor|576431",
+     "i": "hhayvanlar_2"
+    },
+    {
+     "ad": "Köpek",
+     "alt": "en sadık dost",
+     "g": "https://upload.wikimedia.org/wikipedia/commons/0/05/Lengthy_body_Kanni.jpg",
+     "m": "Who Let The Dogs Out|Baha Men|3389258",
+     "i": "hhayvanlar_3"
+    },
+    {
+     "ad": "Kedi",
+     "alt": "evin asıl sahibi",
+     "g": "https://upload.wikimedia.org/wikipedia/commons/2/25/Siam_lilacpoint.jpg",
+     "m": "The Lovecats|The Cure|1143631",
+     "i": "hhayvanlar_4"
+    },
+    {
+     "ad": "Fil",
+     "alt": "hiç unutmaz",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg/1280px-178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+     "m": "Baby Elephant Walk|Henry Mancini|597555",
+     "i": "hhayvanlar_5"
+    },
+    {
+     "ad": "Kurt",
+     "alt": "sürünün lideri",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Eurasian_wolf_2.jpg/1280px-Eurasian_wolf_2.jpg",
+     "m": "Hungry Like the Wolf|Duran Duran|3130433",
+     "i": "hhayvanlar_6"
+    },
+    {
+     "ad": "Tilki",
+     "alt": "ne der bu tilki?",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg/1280px-Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg",
+     "m": "The Fox (What Does the Fox Say?)|Ylvis|70054724",
+     "i": "hhayvanlar_7"
+    },
+    {
+     "ad": "Büyük beyaz köpek balığı",
+     "alt": "denize girmeden düşün",
+     "g": "https://upload.wikimedia.org/wikipedia/commons/5/56/White_shark.jpg",
+     "m": "Finding The Orca (Jaws 2)|John Williams|4305283082",
+     "i": "hhayvanlar_8"
+    },
+    {
+     "ad": "Ahtapot",
+     "alt": "üç kalpli dâhi",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Octopus2.jpg/1280px-Octopus2.jpg",
+     "m": "Octopus's Garden|The Beatles|116348460",
+     "i": "hhayvanlar_9"
+    },
+    {
+     "ad": "T-Rex",
+     "alt": "kolları kısa, dişleri uzun",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Tyrannosaurus_Rex_Holotype.jpg/1280px-Tyrannosaurus_Rex_Holotype.jpg",
+     "m": "Theme From Jurassic Park|John Williams|135006426",
+     "i": "hhayvanlar_10"
+    },
+    {
+     "ad": "At",
+     "alt": "rüzgârın arkadaşı",
+     "g": "https://upload.wikimedia.org/wikipedia/commons/d/de/Nokota_Horses_cropped.jpg",
+     "m": "Old Town Road|Lil Nas X|699056262",
+     "i": "hhayvanlar_11"
+    },
+    {
+     "ad": "Flamingo",
+     "alt": "tek ayak üstünde şık",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flamingos_Laguna_Colorada.jpg/1280px-Flamingos_Laguna_Colorada.jpg",
+     "m": "Flamingo|Kero Kero Bonito|1858722027",
+     "i": "hhayvanlar_12"
+    },
+    {
+     "ad": "Panda",
+     "alt": "ye, uyu, tekrarla",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Grosser_Panda.JPG/1280px-Grosser_Panda.JPG",
+     "m": "Panda|Desiigner|120026876",
+     "i": "hhayvanlar_13"
+    },
+    {
+     "ad": "Kapibara",
+     "alt": "sakinliğin efendisi",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Capybaracropped.jpg/1280px-Capybaracropped.jpg",
+     "m": "Capybara Song|Capybara|2374395295",
+     "i": "hhayvanlar_14"
+    },
+    {
+     "ad": "Kelebek",
+     "alt": "bir günlük değil, bir ömürlük",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg/1280px-Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg",
+     "m": "Butterfly|Crazy Town|13144759",
+     "i": "hhayvanlar_15"
+    },
+    {
+     "ad": "Arı",
+     "alt": "o olmazsa bal da olmaz",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Apis_mellifera_Western_honey_bee.jpg/1280px-Apis_mellifera_Western_honey_bee.jpg",
+     "m": "Flight of the Bumblebee|Isaac Stern|595325",
+     "i": "hhayvanlar_16"
+    }
+   ]
+  },
+  {
+   "k": "sehirler",
+   "ad": "Hangi şehre uçalım?",
+   "alt": "Bavulunu hazırla",
+   "gr": "Hayattan",
+   "a": [
+    {
+     "ad": "İstanbul",
+     "alt": "iki kıta, tek şehir",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/1280px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+     "m": "İstanbul İstanbul Olalı|Sezen Aksu|3518889141",
+     "i": "hsehirler_1"
+    },
+    {
+     "ad": "New York",
+     "alt": "hiç uyumayan şehir",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/1280px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg",
+     "m": "Empire State Of Mind|JAY Z|90533119",
+     "i": "hsehirler_2"
+    },
+    {
+     "ad": "Paris",
+     "alt": "aşk ve kruvasan",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/1280px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg",
+     "m": "La Vie en rose|Édith Piaf|3129926",
+     "i": "hsehirler_3"
+    },
+    {
+     "ad": "Roma",
+     "alt": "bütün yollar buraya çıkar",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Rom_%28IT%29%2C_Kolosseum_--_2024_--_0610.jpg/1280px-Rom_%28IT%29%2C_Kolosseum_--_2024_--_0610.jpg",
+     "m": "Arrivederci Roma|Dean Martin|3434510",
+     "i": "hsehirler_4"
+    },
+    {
+     "ad": "Tokyo",
+     "alt": "neonlar ve ramen",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Skyscrapers_of_Shinjuku_2009_January.jpg/1280px-Skyscrapers_of_Shinjuku_2009_January.jpg",
+     "m": "Tokyo Drift|Teriyaki Boyz|2530164",
+     "i": "hsehirler_5"
+    },
+    {
+     "ad": "Londra",
+     "alt": "şemsiyeni unutma",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/1280px-London_Skyline_%28125508655%29.jpeg",
+     "m": "London Calling|The Clash|69924599",
+     "i": "hsehirler_6"
+    },
+    {
+     "ad": "Barselona",
+     "alt": "Gaudí'nin oyun alanı",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Evening_light_over_Barcelona.jpg/1280px-Evening_light_over_Barcelona.jpg",
+     "m": "Barcelona|Ed Sheeran|142986222",
+     "i": "hsehirler_7"
+    },
+    {
+     "ad": "Venedik",
+     "alt": "sokakları su",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Venezia_aerial_view.jpg/1280px-Venezia_aerial_view.jpg",
+     "m": "The Four Seasons, Spring|I Musici|4182674",
+     "i": "hsehirler_8"
+    },
+    {
+     "ad": "Rio de Janeiro",
+     "alt": "karnaval ve plaj",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cidade_Maravilhosa.jpg/1280px-Cidade_Maravilhosa.jpg",
+     "m": "The Girl From Ipanema|Stan Getz|906632",
+     "i": "hsehirler_9"
+    },
+    {
+     "ad": "Las Vegas",
+     "alt": "burada olan burada kalır",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Center_Strip_Before_Sunrise.jpg/1280px-Center_Strip_Before_Sunrise.jpg",
+     "m": "Viva Las Vegas|Elvis Presley|78551866",
+     "i": "hsehirler_10"
+    },
+    {
+     "ad": "Miami",
+     "alt": "güneş gözlüğü şart",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Little_Havana%2C_Miami%2C_Florida_2021_-_Welcome.jpg/1280px-Little_Havana%2C_Miami%2C_Florida_2021_-_Welcome.jpg",
+     "m": "Miami|Will Smith|626419",
+     "i": "hsehirler_11"
+    },
+    {
+     "ad": "San Francisco",
+     "alt": "sisin içindeki köprü",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Golden_Gate_Bridge_as_seen_from_Battery_East.jpg/1280px-Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+     "m": "San Francisco|Scott McKenzie|869731",
+     "i": "hsehirler_12"
+    },
+    {
+     "ad": "Gize",
+     "alt": "piramitlerin gölgesi",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pyramids_of_the_Giza_Necropolis.jpg/1280px-Pyramids_of_the_Giza_Necropolis.jpg",
+     "m": "Walk Like An Egyptian|The Bangles|1056919",
+     "i": "hsehirler_13"
+    },
+    {
+     "ad": "Havana",
+     "alt": "klasik arabalar diyarı",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/1280px-DJI_0197_crp_wiki.jpg",
+     "m": "Havana|Camila Cabello|447098092",
+     "i": "hsehirler_14"
+    },
+    {
+     "ad": "Seul",
+     "alt": "K-pop ve gece pazarı",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/%EC%A4%91%ED%99%94%EC%A0%84%EC%9D%98_%EB%82%AE.jpg/1280px-%EC%A4%91%ED%99%94%EC%A0%84%EC%9D%98_%EB%82%AE.jpg",
+     "m": "Gangnam Style|Psy|60726278",
+     "i": "hsehirler_15"
+    },
+    {
+     "ad": "Viyana",
+     "alt": "vals ve kahve",
+     "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Palais_Schwarzenberg_Wien_Sept_2020_1.jpg/1280px-Palais_Schwarzenberg_Wien_Sept_2020_1.jpg",
+     "m": "Vienna|Billy Joel|968746",
+     "i": "hsehirler_16"
+    }
+   ]
   }
  ],
  "sorular": [
+  {
+   "k": "sinema",
+   "ad": "Sinema",
+   "alt": "Beyaz perdeden 15 soru",
+   "r": "tt0133093",
+   "s": [
+    {
+     "s": "Titanik (1997) filmini kim yönetti?",
+     "c": [
+      "James Cameron",
+      "Steven Spielberg",
+      "Ridley Scott",
+      "Peter Jackson"
+     ]
+    },
+    {
+     "s": "Matrix'te Neo gerçeği görmek için hangi renk hapı alır?",
+     "c": [
+      "Kırmızı",
+      "Mavi",
+      "Yeşil",
+      "Sarı"
+     ]
+    },
+    {
+     "s": "Yüzüklerin Efendisi üçlemesi hangi ülkede çekildi?",
+     "c": [
+      "Yeni Zelanda",
+      "İzlanda",
+      "İrlanda",
+      "Kanada"
+     ]
+    },
+    {
+     "s": "Başlangıç (Inception) filminde Cobb'un yanından ayırmadığı totem nedir?",
+     "c": [
+      "Topaç",
+      "Zar",
+      "Satranç taşı",
+      "Poker fişi"
+     ]
+    },
+    {
+     "s": "Jurassic Park'ta dinozor DNA'sı taşıyan sivrisinek neyin içinde bulunur?",
+     "c": [
+      "Kehribar",
+      "Buz",
+      "Kömür",
+      "Tuz"
+     ]
+    },
+    {
+     "s": "Ucuz Roman (Pulp Fiction) filminin yönetmeni kim?",
+     "c": [
+      "Quentin Tarantino",
+      "Martin Scorsese",
+      "Guy Ritchie",
+      "David Fincher"
+     ]
+    },
+    {
+     "s": "Geleceğe Dönüş'te zaman makinesine çevrilen araba hangisi?",
+     "c": [
+      "DeLorean",
+      "Mustang",
+      "Corvette",
+      "Cadillac"
+     ]
+    },
+    {
+     "s": "En İyi Film Oscar'ını kazanan Parazit hangi ülkenin filmi?",
+     "c": [
+      "Güney Kore",
+      "Japonya",
+      "Çin",
+      "Tayland"
+     ]
+    },
+    {
+     "s": "Cannes'da Altın Palmiye kazanan Kış Uykusu'nu kim yönetti?",
+     "c": [
+      "Nuri Bilge Ceylan",
+      "Zeki Demirkubuz",
+      "Fatih Akın",
+      "Semih Kaplanoğlu"
+     ]
+    },
+    {
+     "s": "Harry Potter Hogwarts'ta hangi binadadır?",
+     "c": [
+      "Gryffindor",
+      "Slytherin",
+      "Ravenclaw",
+      "Hufflepuff"
+     ]
+    },
+    {
+     "s": "Forrest Gump'ı kim canlandırdı?",
+     "c": [
+      "Tom Hanks",
+      "Tom Cruise",
+      "Robin Williams",
+      "Kevin Costner"
+     ]
+    },
+    {
+     "s": "Buz Devri'nde Scrat hangi yiyeceğin peşinden koşar?",
+     "c": [
+      "Meşe palamudu",
+      "Havuç",
+      "Balık",
+      "Muz"
+     ]
+    },
+    {
+     "s": "Star Wars'ta Luke Skywalker'ın babası kim çıkar?",
+     "c": [
+      "Darth Vader",
+      "Obi-Wan Kenobi",
+      "Han Solo",
+      "Yoda"
+     ]
+    },
+    {
+     "s": "Shrek'in çenesi düşük yol arkadaşı hangi hayvandır?",
+     "c": [
+      "Eşek",
+      "At",
+      "Domuz",
+      "Tavşan"
+     ]
+    },
+    {
+     "s": "Aslan Kral'da Simba'nın babasının adı nedir?",
+     "c": [
+      "Mufasa",
+      "Rafiki",
+      "Zazu",
+      "Pumbaa"
+     ]
+    }
+   ],
+   "gr": "Film ve dizi"
+  },
+  {
+   "k": "animeler",
+   "ad": "Anime bilgisi",
+   "alt": "Otakular öne çıksın",
+   "r": "m16498",
+   "s": [
+    {
+     "s": "One Piece'te Luffy yediği şeytan meyvesinden sonra ne yapabilir?",
+     "c": [
+      "Lastik gibi esner",
+      "Ateşe dönüşür",
+      "Görünmez olur",
+      "Taş kesilir"
+     ]
+    },
+    {
+     "s": "Death Note'ta defteri insan dünyasına düşüren shinigami kim?",
+     "c": [
+      "Ryuk",
+      "Rem",
+      "Gelus",
+      "Sidoh"
+     ]
+    },
+    {
+     "s": "Naruto'nun içinde hangi yaratık mühürlüdür?",
+     "c": [
+      "Dokuz kuyruklu tilki",
+      "Tek kuyruklu rakun",
+      "İki kuyruklu kedi",
+      "Sekiz kuyruklu öküz"
+     ]
+    },
+    {
+     "s": "Attack on Titan'da en dıştaki surun adı nedir?",
+     "c": [
+      "Maria",
+      "Rose",
+      "Sina",
+      "Eva"
+     ]
+    },
+    {
+     "s": "Ruhların Kaçışı (Spirited Away) filmini kim yönetti?",
+     "c": [
+      "Hayao Miyazaki",
+      "Makoto Shinkai",
+      "Satoshi Kon",
+      "Mamoru Hosoda"
+     ]
+    },
+    {
+     "s": "Senin Adın (Your Name) filmini kim yönetti?",
+     "c": [
+      "Makoto Shinkai",
+      "Hayao Miyazaki",
+      "Isao Takahata",
+      "Katsuhiro Otomo"
+     ]
+    },
+    {
+     "s": "Dragon Ball'da ejderi çağırmak için kaç ejder topu gerekir?",
+     "c": [
+      "7",
+      "5",
+      "6",
+      "9"
+     ]
+    },
+    {
+     "s": "Fullmetal Alchemist'te Elric kardeşler kimi hayata döndürmeye çalışır?",
+     "c": [
+      "Annelerini",
+      "Babalarını",
+      "Öğretmenlerini",
+      "Komşularını"
+     ]
+    },
+    {
+     "s": "Demon Slayer'da Tanjiro'nun iblise dönüşen kız kardeşi kim?",
+     "c": [
+      "Nezuko",
+      "Kanao",
+      "Shinobu",
+      "Mitsuri"
+     ]
+    },
+    {
+     "s": "One-Punch Man'de Saitama'nın öğrencisi olan siborg kim?",
+     "c": [
+      "Genos",
+      "King",
+      "Garou",
+      "Mumen Rider"
+     ]
+    },
+    {
+     "s": "Jujutsu Kaisen'de Yuji'nin bedenini paylaştığı lanet hangisi?",
+     "c": [
+      "Sukuna",
+      "Mahito",
+      "Jogo",
+      "Hanami"
+     ]
+    },
+    {
+     "s": "Pokémon'da Ash'in ilk Pokémon'u hangisidir?",
+     "c": [
+      "Pikachu",
+      "Charmander",
+      "Bulbasaur",
+      "Squirtle"
+     ]
+    },
+    {
+     "s": "Hunter x Hunter'da Gon'un suikastçı bir aileden gelen en yakın arkadaşı kim?",
+     "c": [
+      "Killua",
+      "Kurapika",
+      "Leorio",
+      "Hisoka"
+     ]
+    },
+    {
+     "s": "Cowboy Bebop'ta Spike Spiegel ne iş yapar?",
+     "c": [
+      "Ödül avcılığı",
+      "Pilotluk eğitmenliği",
+      "Doktorluk",
+      "Aşçılık"
+     ]
+    },
+    {
+     "s": "Tokyo Ghoul'da Kaneki'nin çalışmaya başladığı kafenin adı nedir?",
+     "c": [
+      "Anteiku",
+      "Akihabara",
+      "Yotsuba",
+      "Rabbit House"
+     ]
+    }
+   ],
+   "gr": "Film ve dizi"
+  },
+  {
+   "k": "kahraman",
+   "ad": "Süper kahramanlar",
+   "alt": "Pelerinini tak",
+   "r": "tt0468569",
+   "s": [
+    {
+     "s": "Batman'in gerçek adı nedir?",
+     "c": [
+      "Bruce Wayne",
+      "Clark Kent",
+      "Peter Parker",
+      "Barry Allen"
+     ]
+    },
+    {
+     "s": "Superman hangi gezegenden gelir?",
+     "c": [
+      "Kripton",
+      "Asgard",
+      "Titan",
+      "Mars"
+     ]
+    },
+    {
+     "s": "Black Panther hangi ülkenin kralıdır?",
+     "c": [
+      "Wakanda",
+      "Latveria",
+      "Sokovia",
+      "Genosha"
+     ]
+    },
+    {
+     "s": "Thanos'un eldivenini tamamlamak için kaç Sonsuzluk Taşı gerekir?",
+     "c": [
+      "6",
+      "5",
+      "7",
+      "8"
+     ]
+    },
+    {
+     "s": "Thor'un ünlü çekicinin adı nedir?",
+     "c": [
+      "Mjölnir",
+      "Gungnir",
+      "Excalibur",
+      "Narsil"
+     ]
+    },
+    {
+     "s": "Peter Parker fotoğraflarını hangi gazeteye satar?",
+     "c": [
+      "Daily Bugle",
+      "Daily Planet",
+      "Gotham Gazette",
+      "Central City Citizen"
+     ]
+    },
+    {
+     "s": "Wolverine'in pençelerini kaplayan metal hangisi?",
+     "c": [
+      "Adamantium",
+      "Vibranyum",
+      "Titanyum",
+      "Uru"
+     ]
+    },
+    {
+     "s": "Marvel filmlerinde Kaptan Amerika'nın kalkanı hangi metalden yapılmıştır?",
+     "c": [
+      "Vibranyum",
+      "Adamantium",
+      "Çelik",
+      "Uru"
+     ]
+    },
+    {
+     "s": "Green Lantern gücünü neyle kullanır?",
+     "c": [
+      "Yüzük",
+      "Kemer",
+      "Pelerin",
+      "Kılıç"
+     ]
+    },
+    {
+     "s": "Aquaman hangi krallığın hükümdarıdır?",
+     "c": [
+      "Atlantis",
+      "Themyscira",
+      "Asgard",
+      "Wakanda"
+     ]
+    },
+    {
+     "s": "Wonder Woman'ın kemendi yakaladığı kişiye ne yaptırır?",
+     "c": [
+      "Doğruyu söyletir",
+      "Uyutur",
+      "Uçurur",
+      "Küçültür"
+     ]
+    },
+    {
+     "s": "İlk Iron Man filminde Tony Stark'ın yapay zekâ yardımcısı kim?",
+     "c": [
+      "J.A.R.V.I.S.",
+      "Cortana",
+      "HAL 9000",
+      "Skynet"
+     ]
+    },
+    {
+     "s": "Joker'in sık sık kaçtığı Gotham'daki akıl hastanesi hangisi?",
+     "c": [
+      "Arkham",
+      "Belle Reve",
+      "Ravencroft",
+      "Blackgate"
+     ]
+    },
+    {
+     "s": "Daredevil çocukken hangi duyusunu kaybetmiştir?",
+     "c": [
+      "Görme",
+      "İşitme",
+      "Koku alma",
+      "Dokunma"
+     ]
+    },
+    {
+     "s": "Öfkelenince Hulk'a dönüşen bilim insanı kim?",
+     "c": [
+      "Bruce Banner",
+      "Reed Richards",
+      "Hank Pym",
+      "Otto Octavius"
+     ]
+    }
+   ],
+   "gr": "Film ve dizi"
+  },
+  {
+   "k": "diziler",
+   "ad": "Diziler",
+   "alt": "Bir bölüm daha",
+   "gr": "Film ve dizi",
+   "r": "tt0903747",
+   "s": [
+    {
+     "s": "Breaking Bad'de Walter White hangi dersin öğretmenidir?",
+     "c": [
+      "Kimya",
+      "Fizik",
+      "Matematik",
+      "Tarih"
+     ]
+    },
+    {
+     "s": "Friends'te arkadaşların sürekli buluştuğu kafe hangisi?",
+     "c": [
+      "Central Perk",
+      "Monk's Café",
+      "MacLaren's",
+      "Luke's Diner"
+     ]
+    },
+    {
+     "s": "Game of Thrones'ta “Kış geliyor” hangi ailenin sözüdür?",
+     "c": [
+      "Stark",
+      "Lannister",
+      "Targaryen",
+      "Baratheon"
+     ]
+    },
+    {
+     "s": "Stranger Things hangi kasabada geçer?",
+     "c": [
+      "Hawkins",
+      "Derry",
+      "Riverdale",
+      "Sunnydale"
+     ]
+    },
+    {
+     "s": "Sherlock Holmes'un ünlü adresi hangi sokaktadır?",
+     "c": [
+      "Baker Street",
+      "Oxford Street",
+      "Abbey Road",
+      "Downing Street"
+     ]
+    },
+    {
+     "s": "The Office'teki Dunder Mifflin ne satar?",
+     "c": [
+      "Kâğıt",
+      "Araba",
+      "Bilgisayar",
+      "Mobilya"
+     ]
+    },
+    {
+     "s": "Squid Game'de oyuncuların eşofmanı ne renktir?",
+     "c": [
+      "Yeşil",
+      "Kırmızı",
+      "Mavi",
+      "Sarı"
+     ]
+    },
+    {
+     "s": "La Casa de Papel'deki maskeler hangi ressama benzer?",
+     "c": [
+      "Salvador Dalí",
+      "Pablo Picasso",
+      "Vincent van Gogh",
+      "Francisco Goya"
+     ]
+    },
+    {
+     "s": "How I Met Your Mother'da ekibin takıldığı bar hangisi?",
+     "c": [
+      "MacLaren's",
+      "Central Perk",
+      "Moe's",
+      "Cheers"
+     ]
+    },
+    {
+     "s": "Wednesday hangi okulda okur?",
+     "c": [
+      "Nevermore",
+      "Hogwarts",
+      "Riverdale Lisesi",
+      "Beauxbatons"
+     ]
+    },
+    {
+     "s": "Leyla ile Mecnun'da Mecnun'u kim oynar?",
+     "c": [
+      "Ali Atay",
+      "Engin Günaydın",
+      "Ahmet Kural",
+      "Murat Cemcir"
+     ]
+    },
+    {
+     "s": "Kurtlar Vadisi'nde Polat Alemdar'ı kim oynar?",
+     "c": [
+      "Necati Şaşmaz",
+      "Kenan İmirzalıoğlu",
+      "Oktay Kaynarca",
+      "Kıvanç Tatlıtuğ"
+     ]
+    },
+    {
+     "s": "Behzat Ç. hangi şehirde geçer?",
+     "c": [
+      "Ankara",
+      "İstanbul",
+      "İzmir",
+      "Adana"
+     ]
+    },
+    {
+     "s": "Avrupa Yakası'nda Burhan Altıntop'u kim oynar?",
+     "c": [
+      "Engin Günaydın",
+      "Ata Demirer",
+      "Levent Üzümcü",
+      "Bülent Polat"
+     ]
+    },
+    {
+     "s": "The Last of Us dizisinde Joel'i kim oynar?",
+     "c": [
+      "Pedro Pascal",
+      "Oscar Isaac",
+      "Norman Reedus",
+      "Andrew Lincoln"
+     ]
+    }
+   ]
+  },
+  {
+   "k": "emoji",
+   "ad": "Emojiden film bul",
+   "alt": "Az kelime, çok ipucu",
+   "gr": "Film ve dizi",
+   "r": "tt2380307",
+   "s": [
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? 🦁👑",
+     "c": [
+      "Aslan Kral",
+      "Madagaskar",
+      "Narnia Günlükleri",
+      "Tarzan"
+     ]
+    },
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? 🚢🧊💔",
+     "c": [
+      "Titanik",
+      "Karayip Korsanları",
+      "Su Dünyası",
+      "Deniz Kızı"
+     ]
+    },
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? 🐠🔍🌊",
+     "c": [
+      "Kayıp Balık Nemo",
+      "Jaws",
+      "Küçük Deniz Kızı",
+      "Moana"
+     ]
+    },
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? 🧙💍🌋",
+     "c": [
+      "Yüzüklerin Efendisi",
+      "Harry Potter",
+      "Hobbit",
+      "Narnia Günlükleri"
+     ]
+    },
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? 👽🚲🌕",
+     "c": [
+      "E.T.",
+      "Alien",
+      "Arrival",
+      "Men in Black"
+     ]
+    },
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? 🦈🏖️😱",
+     "c": [
+      "Jaws",
+      "Kayıp Balık Nemo",
+      "Titanik",
+      "Anakonda"
+     ]
+    },
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? 🤡🎈",
+     "c": [
+      "O (It)",
+      "Joker",
+      "Saw",
+      "Çığlık"
+     ]
+    },
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? 🏠🎈👴",
+     "c": [
+      "Yukarı Bak",
+      "Evde Tek Başına",
+      "Oz Büyücüsü",
+      "Coco"
+     ]
+    },
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? 🐀🍲👨‍🍳",
+     "c": [
+      "Ratatuy",
+      "Stuart Little",
+      "Şef",
+      "Zootropolis"
+     ]
+    },
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? ❄️👭⛄",
+     "c": [
+      "Karlar Ülkesi",
+      "Buz Devri",
+      "Kutup Ekspresi",
+      "Rapunzel"
+     ]
+    },
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? 🦖🏝️🚙",
+     "c": [
+      "Jurassic Park",
+      "Godzilla",
+      "King Kong",
+      "Buz Devri"
+     ]
+    },
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? 👻🚫🚗",
+     "c": [
+      "Hayalet Avcıları",
+      "Casper",
+      "Çığlık",
+      "Ruhlar Bölgesi"
+     ]
+    },
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? 🍫🏭🎩",
+     "c": [
+      "Charlie'nin Çikolata Fabrikası",
+      "Alis Harikalar Diyarında",
+      "Mary Poppins",
+      "Ratatuy"
+     ]
+    },
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? 🥊🏆🥩",
+     "c": [
+      "Rocky",
+      "Dövüş Kulübü",
+      "Gladyatör",
+      "Kızgın Boğa"
+     ]
+    },
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? 🚗⚡⏰",
+     "c": [
+      "Geleceğe Dönüş",
+      "Hızlı ve Öfkeli",
+      "Terminatör",
+      "Tenet"
+     ]
+    },
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? 🐼🥋🍜",
+     "c": [
+      "Kung Fu Panda",
+      "Karate Kid",
+      "Zootropolis",
+      "Mulan"
+     ]
+    },
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? 🤠🚀🧸",
+     "c": [
+      "Oyuncak Hikâyesi",
+      "WALL·E",
+      "Rango",
+      "Marslı"
+     ]
+    },
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? 🏴‍☠️🧭💀",
+     "c": [
+      "Karayip Korsanları",
+      "Kaptan Kanca",
+      "Moana",
+      "Define Gezegeni"
+     ]
+    },
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? 🦇🃏🌃",
+     "c": [
+      "Kara Şövalye",
+      "Drakula",
+      "Süperman",
+      "Suç Şehri"
+     ]
+    },
+    {
+     "s": "Bu emojiler hangi filmi anlatıyor? 🕶️💊🐇",
+     "c": [
+      "Matrix",
+      "Başlangıç",
+      "Siyah Giyen Adamlar",
+      "Tron"
+     ]
+    }
+   ]
+  },
+  {
+   "k": "harry",
+   "ad": "Harry Potter",
+   "alt": "Hogwarts mektubun gelsin",
+   "gr": "Film ve dizi",
+   "r": "tt1201607",
+   "s": [
+    {
+     "s": "Harry'nin baykuşunun adı nedir?",
+     "c": [
+      "Hedwig",
+      "Errol",
+      "Pigwidgeon",
+      "Fawkes"
+     ]
+    },
+    {
+     "s": "Hogwarts treni hangi perondan kalkar?",
+     "c": [
+      "9¾",
+      "7½",
+      "10¼",
+      "8¾"
+     ]
+    },
+    {
+     "s": "Quidditch'te yakalanınca maçı bitiren altın top hangisi?",
+     "c": [
+      "Snitch",
+      "Quaffle",
+      "Bludger",
+      "Bezoar"
+     ]
+    },
+    {
+     "s": "Lord Voldemort'un gerçek adı nedir?",
+     "c": [
+      "Tom Riddle",
+      "Sirius Black",
+      "Lucius Malfoy",
+      "Barty Crouch"
+     ]
+    },
+    {
+     "s": "Harry'nin Patronus'u hangi hayvandır?",
+     "c": [
+      "Geyik",
+      "Kurt",
+      "Baykuş",
+      "Aslan"
+     ]
+    },
+    {
+     "s": "Ron'un evcil faresinin adı nedir?",
+     "c": [
+      "Scabbers",
+      "Crookshanks",
+      "Trevor",
+      "Norbert"
+     ]
+    },
+    {
+     "s": "Azkaban'ı kimler korur?",
+     "c": [
+      "Ruh Emiciler",
+      "Cinler",
+      "Devler",
+      "Kurt adamlar"
+     ]
+    },
+    {
+     "s": "Dobby ne tür bir yaratıktır?",
+     "c": [
+      "Ev cini",
+      "Goblin",
+      "Trol",
+      "Yarı dev"
+     ]
+    },
+    {
+     "s": "İlk kitapta Snape hangi dersi verir?",
+     "c": [
+      "İksir",
+      "Tılsım",
+      "Kehanet",
+      "Bitkibilim"
+     ]
+    },
+    {
+     "s": "Harry'nin alnındaki yara neye benzer?",
+     "c": [
+      "Şimşek",
+      "Yıldız",
+      "Hilal",
+      "Ok"
+     ]
+    },
+    {
+     "s": "Serinin yazarı kim?",
+     "c": [
+      "J.K. Rowling",
+      "J.R.R. Tolkien",
+      "Suzanne Collins",
+      "Rick Riordan"
+     ]
+    },
+    {
+     "s": "Ana seri kaç kitaptan oluşur?",
+     "c": [
+      "7",
+      "5",
+      "6",
+      "8"
+     ]
+    },
+    {
+     "s": "Harry okula başladığında Hogwarts'ın müdürü kim?",
+     "c": [
+      "Albus Dumbledore",
+      "Minerva McGonagall",
+      "Severus Snape",
+      "Rubeus Hagrid"
+     ]
+    },
+    {
+     "s": "Hermione hangi binadadır?",
+     "c": [
+      "Gryffindor",
+      "Ravenclaw",
+      "Hufflepuff",
+      "Slytherin"
+     ]
+    },
+    {
+     "s": "Hogwarts'ın bekçisi ve Harry'nin dev gibi dostu kim?",
+     "c": [
+      "Hagrid",
+      "Filch",
+      "Lupin",
+      "Moody"
+     ]
+    }
+   ]
+  },
   {
    "k": "genshin",
    "ad": "Genshin Impact",
@@ -1619,150 +4777,8 @@
       "Çikolata"
      ]
     }
-   ]
-  },
-  {
-   "k": "sinema",
-   "ad": "Sinema",
-   "alt": "Beyaz perdeden 15 soru",
-   "r": "tt0133093",
-   "s": [
-    {
-     "s": "Titanik (1997) filmini kim yönetti?",
-     "c": [
-      "James Cameron",
-      "Steven Spielberg",
-      "Ridley Scott",
-      "Peter Jackson"
-     ]
-    },
-    {
-     "s": "Matrix'te Neo gerçeği görmek için hangi renk hapı alır?",
-     "c": [
-      "Kırmızı",
-      "Mavi",
-      "Yeşil",
-      "Sarı"
-     ]
-    },
-    {
-     "s": "Yüzüklerin Efendisi üçlemesi hangi ülkede çekildi?",
-     "c": [
-      "Yeni Zelanda",
-      "İzlanda",
-      "İrlanda",
-      "Kanada"
-     ]
-    },
-    {
-     "s": "Başlangıç (Inception) filminde Cobb'un yanından ayırmadığı totem nedir?",
-     "c": [
-      "Topaç",
-      "Zar",
-      "Satranç taşı",
-      "Poker fişi"
-     ]
-    },
-    {
-     "s": "Jurassic Park'ta dinozor DNA'sı taşıyan sivrisinek neyin içinde bulunur?",
-     "c": [
-      "Kehribar",
-      "Buz",
-      "Kömür",
-      "Tuz"
-     ]
-    },
-    {
-     "s": "Ucuz Roman (Pulp Fiction) filminin yönetmeni kim?",
-     "c": [
-      "Quentin Tarantino",
-      "Martin Scorsese",
-      "Guy Ritchie",
-      "David Fincher"
-     ]
-    },
-    {
-     "s": "Geleceğe Dönüş'te zaman makinesine çevrilen araba hangisi?",
-     "c": [
-      "DeLorean",
-      "Mustang",
-      "Corvette",
-      "Cadillac"
-     ]
-    },
-    {
-     "s": "En İyi Film Oscar'ını kazanan Parazit hangi ülkenin filmi?",
-     "c": [
-      "Güney Kore",
-      "Japonya",
-      "Çin",
-      "Tayland"
-     ]
-    },
-    {
-     "s": "Cannes'da Altın Palmiye kazanan Kış Uykusu'nu kim yönetti?",
-     "c": [
-      "Nuri Bilge Ceylan",
-      "Zeki Demirkubuz",
-      "Fatih Akın",
-      "Semih Kaplanoğlu"
-     ]
-    },
-    {
-     "s": "Harry Potter Hogwarts'ta hangi binadadır?",
-     "c": [
-      "Gryffindor",
-      "Slytherin",
-      "Ravenclaw",
-      "Hufflepuff"
-     ]
-    },
-    {
-     "s": "Forrest Gump'ı kim canlandırdı?",
-     "c": [
-      "Tom Hanks",
-      "Tom Cruise",
-      "Robin Williams",
-      "Kevin Costner"
-     ]
-    },
-    {
-     "s": "Buz Devri'nde Scrat hangi yiyeceğin peşinden koşar?",
-     "c": [
-      "Meşe palamudu",
-      "Havuç",
-      "Balık",
-      "Muz"
-     ]
-    },
-    {
-     "s": "Star Wars'ta Luke Skywalker'ın babası kim çıkar?",
-     "c": [
-      "Darth Vader",
-      "Obi-Wan Kenobi",
-      "Han Solo",
-      "Yoda"
-     ]
-    },
-    {
-     "s": "Shrek'in çenesi düşük yol arkadaşı hangi hayvandır?",
-     "c": [
-      "Eşek",
-      "At",
-      "Domuz",
-      "Tavşan"
-     ]
-    },
-    {
-     "s": "Aslan Kral'da Simba'nın babasının adı nedir?",
-     "c": [
-      "Mufasa",
-      "Rafiki",
-      "Zazu",
-      "Pumbaa"
-     ]
-    }
-   ]
+   ],
+   "gr": "Oyun"
   },
   {
    "k": "oyunlar",
@@ -1905,290 +4921,998 @@
       "Çimen"
      ]
     }
-   ]
+   ],
+   "gr": "Oyun"
   },
   {
-   "k": "animeler",
-   "ad": "Anime bilgisi",
-   "alt": "Otakular öne çıksın",
-   "r": "m16498",
+   "k": "mine",
+   "ad": "Minecraft",
+   "alt": "Creeper arkanda!",
+   "gr": "Oyun",
+   "g": "p:tt3566834",
    "s": [
     {
-     "s": "One Piece'te Luffy yediği şeytan meyvesinden sonra ne yapabilir?",
+     "s": "Creeper yanına gelince ne yapar?",
      "c": [
-      "Lastik gibi esner",
-      "Ateşe dönüşür",
-      "Görünmez olur",
-      "Taş kesilir"
+      "Patlar",
+      "Zehirler",
+      "Ok atar",
+      "Işınlanır"
      ]
     },
     {
-     "s": "Death Note'ta defteri insan dünyasına düşüren shinigami kim?",
+     "s": "Oyunun son boss'u sayılan ejderha hangi boyuttadır?",
      "c": [
-      "Ryuk",
-      "Rem",
-      "Gelus",
-      "Sidoh"
+      "End",
+      "Nether",
+      "Overworld",
+      "Aether"
      ]
     },
     {
-     "s": "Naruto'nun içinde hangi yaratık mühürlüdür?",
+     "s": "Çalışma masası kaç tahta ile yapılır?",
      "c": [
-      "Dokuz kuyruklu tilki",
-      "Tek kuyruklu rakun",
-      "İki kuyruklu kedi",
-      "Sekiz kuyruklu öküz"
-     ]
-    },
-    {
-     "s": "Attack on Titan'da en dıştaki surun adı nedir?",
-     "c": [
-      "Maria",
-      "Rose",
-      "Sina",
-      "Eva"
-     ]
-    },
-    {
-     "s": "Ruhların Kaçışı (Spirited Away) filmini kim yönetti?",
-     "c": [
-      "Hayao Miyazaki",
-      "Makoto Shinkai",
-      "Satoshi Kon",
-      "Mamoru Hosoda"
-     ]
-    },
-    {
-     "s": "Senin Adın (Your Name) filmini kim yönetti?",
-     "c": [
-      "Makoto Shinkai",
-      "Hayao Miyazaki",
-      "Isao Takahata",
-      "Katsuhiro Otomo"
-     ]
-    },
-    {
-     "s": "Dragon Ball'da ejderi çağırmak için kaç ejder topu gerekir?",
-     "c": [
-      "7",
-      "5",
+      "4",
+      "2",
       "6",
       "9"
      ]
     },
     {
-     "s": "Fullmetal Alchemist'te Elric kardeşler kimi hayata döndürmeye çalışır?",
+     "s": "Enderman hangisinden zarar görür?",
      "c": [
-      "Annelerini",
-      "Babalarını",
-      "Öğretmenlerini",
-      "Komşularını"
+      "Su",
+      "Toprak",
+      "Ay ışığı",
+      "Kum"
      ]
     },
     {
-     "s": "Demon Slayer'da Tanjiro'nun iblise dönüşen kız kardeşi kim?",
+     "s": "TNT yapmak için barutun yanında ne gerekir?",
      "c": [
-      "Nezuko",
-      "Kanao",
-      "Shinobu",
-      "Mitsuri"
+      "Kum",
+      "Kömür",
+      "Demir",
+      "Kızıltaş"
      ]
     },
     {
-     "s": "One-Punch Man'de Saitama'nın öğrencisi olan siborg kim?",
+     "s": "Köylülerle takasta hangi değerli taş kullanılır?",
      "c": [
-      "Genos",
-      "King",
-      "Garou",
-      "Mumen Rider"
+      "Zümrüt",
+      "Elmas",
+      "Kuvars",
+      "Lapis lazuli"
      ]
     },
     {
-     "s": "Jujutsu Kaisen'de Yuji'nin bedenini paylaştığı lanet hangisi?",
+     "s": "Kurtları evcilleştirmek için ne verilir?",
      "c": [
-      "Sukuna",
-      "Mahito",
-      "Jogo",
-      "Hanami"
+      "Kemik",
+      "Et",
+      "Balık",
+      "Elma"
      ]
     },
     {
-     "s": "Pokémon'da Ash'in ilk Pokémon'u hangisidir?",
+     "s": "Lav kaynağına su değince ne oluşur?",
      "c": [
-      "Pikachu",
-      "Charmander",
-      "Bulbasaur",
-      "Squirtle"
+      "Obsidyen",
+      "Kırıktaş",
+      "Buz",
+      "Cam"
      ]
     },
     {
-     "s": "Hunter x Hunter'da Gon'un suikastçı bir aileden gelen en yakın arkadaşı kim?",
+     "s": "Kanat gibi takılıp süzülmeyi sağlayan eşya hangisi?",
      "c": [
-      "Killua",
-      "Kurapika",
-      "Leorio",
-      "Hisoka"
+      "Elytra",
+      "Pelerin",
+      "Trident",
+      "Totem"
      ]
     },
     {
-     "s": "Cowboy Bebop'ta Spike Spiegel ne iş yapar?",
+     "s": "Piglinler hangi madeni sever?",
      "c": [
-      "Ödül avcılığı",
-      "Pilotluk eğitmenliği",
-      "Doktorluk",
-      "Aşçılık"
+      "Altın",
+      "Demir",
+      "Bakır",
+      "Elmas"
      ]
     },
     {
-     "s": "Tokyo Ghoul'da Kaneki'nin çalışmaya başladığı kafenin adı nedir?",
+     "s": "Elmas ekipmanı geliştiren Nether malzemesi hangisi?",
      "c": [
-      "Anteiku",
-      "Akihabara",
-      "Yotsuba",
-      "Rabbit House"
+      "Netherite",
+      "Kuvars",
+      "Ametist",
+      "Obsidyen"
+     ]
+    },
+    {
+     "s": "Wither'ı çağırmak için kaç Wither iskeleti kafası gerekir?",
+     "c": [
+      "3",
+      "1",
+      "2",
+      "4"
+     ]
+    },
+    {
+     "s": "Yatak yapmak için tahtanın yanında ne gerekir?",
+     "c": [
+      "Yün",
+      "Tüy",
+      "Deri",
+      "Saman"
+     ]
+    },
+    {
+     "s": "Elektrik gibi çalışan düzenekler hangi madenle kurulur?",
+     "c": [
+      "Kızıltaş (Redstone)",
+      "Lapis lazuli",
+      "Kömür",
+      "Zümrüt"
+     ]
+    },
+    {
+     "s": "Oyunun varsayılan erkek karakterinin adı nedir?",
+     "c": [
+      "Steve",
+      "Alex",
+      "Notch",
+      "Herobrine"
      ]
     }
    ]
   },
   {
-   "k": "kahraman",
-   "ad": "Süper kahramanlar",
-   "alt": "Pelerinini tak",
-   "r": "tt0468569",
+   "k": "lolb",
+   "ad": "League of Legends",
+   "alt": "Vadiye hoş geldin",
+   "gr": "Oyun",
+   "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Jinx_0.jpg",
    "s": [
     {
-     "s": "Batman'in gerçek adı nedir?",
+     "s": "“Dokuz Kuyruklu Tilki” hangi şampiyonun unvanıdır?",
      "c": [
-      "Bruce Wayne",
-      "Clark Kent",
-      "Peter Parker",
-      "Barry Allen"
+      "Ahri",
+      "Sona",
+      "Thresh",
+      "Nasus"
      ]
     },
     {
-     "s": "Superman hangi gezegenden gelir?",
+     "s": "“Günahkâr Kılıç” hangi şampiyonun unvanıdır?",
      "c": [
-      "Kripton",
-      "Asgard",
-      "Titan",
-      "Mars"
+      "Yasuo",
+      "Dr. Mundo",
+      "Aatrox",
+      "Jhin"
      ]
     },
     {
-     "s": "Black Panther hangi ülkenin kralıdır?",
+     "s": "“Çevik İzci” hangi şampiyonun unvanıdır?",
      "c": [
-      "Wakanda",
-      "Latveria",
-      "Sokovia",
-      "Genosha"
+      "Teemo",
+      "Garen",
+      "Bard",
+      "Tryndamere"
      ]
     },
     {
-     "s": "Thanos'un eldivenini tamamlamak için kaç Sonsuzluk Taşı gerekir?",
+     "s": "“Demacia'nın Kudreti” hangi şampiyonun unvanıdır?",
      "c": [
-      "6",
-      "5",
-      "7",
-      "8"
+      "Garen",
+      "Sona",
+      "Caitlyn",
+      "Poppy"
      ]
     },
     {
-     "s": "Thor'un ünlü çekicinin adı nedir?",
+     "s": "“Kör Keşiş” hangi şampiyonun unvanıdır?",
      "c": [
-      "Mjölnir",
-      "Gungnir",
-      "Excalibur",
-      "Narsil"
+      "Lee Sin",
+      "Blitzcrank",
+      "Volibear",
+      "Irelia"
      ]
     },
     {
-     "s": "Peter Parker fotoğraflarını hangi gazeteye satar?",
+     "s": "“Işık Leydisi” hangi şampiyonun unvanıdır?",
      "c": [
-      "Daily Bugle",
-      "Daily Planet",
-      "Gotham Gazette",
-      "Central City Citizen"
+      "Lux",
+      "Thresh",
+      "Lee Sin",
+      "Nasus"
      ]
     },
     {
-     "s": "Wolverine'in pençelerini kaplayan metal hangisi?",
+     "s": "“Zincirli Gardiyan” hangi şampiyonun unvanıdır?",
      "c": [
-      "Adamantium",
-      "Vibranyum",
-      "Titanyum",
-      "Uru"
+      "Thresh",
+      "Draven",
+      "Gwen",
+      "Katarina"
      ]
     },
     {
-     "s": "Marvel filmlerinde Kaptan Amerika'nın kalkanı hangi metalden yapılmıştır?",
+     "s": "“Kötülüğün Minik Efendisi” hangi şampiyonun unvanıdır?",
      "c": [
-      "Vibranyum",
-      "Adamantium",
-      "Çelik",
-      "Uru"
+      "Veigar",
+      "Teemo",
+      "Dr. Mundo",
+      "Caitlyn"
      ]
     },
     {
-     "s": "Green Lantern gücünü neyle kullanır?",
+     "s": "“Büyük Buharlı Golem” hangi şampiyonun unvanıdır?",
      "c": [
-      "Yüzük",
-      "Kemer",
-      "Pelerin",
-      "Kılıç"
+      "Blitzcrank",
+      "Sylas",
+      "Lee Sin",
+      "Yone"
      ]
     },
     {
-     "s": "Aquaman hangi krallığın hükümdarıdır?",
+     "s": "“Zaun'un Delisi” hangi şampiyonun unvanıdır?",
      "c": [
-      "Atlantis",
-      "Themyscira",
-      "Asgard",
-      "Wakanda"
+      "Dr. Mundo",
+      "Yone",
+      "Volibear",
+      "Caitlyn"
      ]
     },
     {
-     "s": "Wonder Woman'ın kemendi yakaladığı kişiye ne yaptırır?",
+     "s": "“Piltover Şerifi” hangi şampiyonun unvanıdır?",
      "c": [
-      "Doğruyu söyletir",
-      "Uyutur",
-      "Uçurur",
-      "Küçültür"
+      "Caitlyn",
+      "Diana",
+      "Katarina",
+      "Draven"
      ]
     },
     {
-     "s": "İlk Iron Man filminde Tony Stark'ın yapay zekâ yardımcısı kim?",
+     "s": "“Zamanı Kıran Çocuk” hangi şampiyonun unvanıdır?",
      "c": [
-      "J.A.R.V.I.S.",
-      "Cortana",
-      "HAL 9000",
-      "Skynet"
+      "Ekko",
+      "Senna",
+      "Irelia",
+      "Darius"
      ]
     },
     {
-     "s": "Joker'in sık sık kaçtığı Gotham'daki akıl hastanesi hangisi?",
+     "s": "“Çekicin Muhafızı” hangi şampiyonun unvanıdır?",
      "c": [
-      "Arkham",
-      "Belle Reve",
-      "Ravencroft",
-      "Blackgate"
+      "Poppy",
+      "Ashe",
+      "Morgana",
+      "Jax"
      ]
     },
     {
-     "s": "Daredevil çocukken hangi duyusunu kaybetmiştir?",
+     "s": "“Kumların Efendisi” hangi şampiyonun unvanıdır?",
      "c": [
-      "Görme",
-      "İşitme",
-      "Koku alma",
-      "Dokunma"
+      "Nasus",
+      "Ziggs",
+      "Akali",
+      "Veigar"
      ]
     },
     {
-     "s": "Öfkelenince Hulk'a dönüşen bilim insanı kim?",
+     "s": "“Görkemli Cellat” hangi şampiyonun unvanıdır?",
      "c": [
-      "Bruce Banner",
-      "Reed Richards",
-      "Hank Pym",
-      "Otto Octavius"
+      "Draven",
+      "Amumu",
+      "Ezreal",
+      "Zed"
+     ]
+    },
+    {
+     "s": "“Müzik Dehası” hangi şampiyonun unvanıdır?",
+     "c": [
+      "Sona",
+      "Blitzcrank",
+      "Aphelios",
+      "Lee Sin"
+     ]
+    },
+    {
+     "s": "Bu şampiyon kim?",
+     "c": [
+      "Jinx",
+      "Nasus",
+      "Ahri",
+      "Rammus"
+     ],
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Jinx_0.jpg"
+    },
+    {
+     "s": "Bu şampiyon kim?",
+     "c": [
+      "Ashe",
+      "Dr. Mundo",
+      "Veigar",
+      "Draven"
+     ],
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Ashe_0.jpg"
+    },
+    {
+     "s": "Bu şampiyon kim?",
+     "c": [
+      "Ezreal",
+      "Garen",
+      "Ekko",
+      "Akali"
+     ],
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Ezreal_0.jpg"
+    },
+    {
+     "s": "Bu şampiyon kim?",
+     "c": [
+      "Darius",
+      "Ezreal",
+      "Ahri",
+      "Lux"
+     ],
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Darius_0.jpg"
+    },
+    {
+     "s": "Bu şampiyon kim?",
+     "c": [
+      "Katarina",
+      "Teemo",
+      "Ashe",
+      "Tryndamere"
+     ],
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Katarina_0.jpg"
+    },
+    {
+     "s": "Bu şampiyon kim?",
+     "c": [
+      "Akali",
+      "Blitzcrank",
+      "Poppy",
+      "Morgana"
+     ],
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Akali_0.jpg"
+    },
+    {
+     "s": "Bu şampiyon kim?",
+     "c": [
+      "Zed",
+      "Ashe",
+      "Ahri",
+      "Vi"
+     ],
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Zed_0.jpg"
+    },
+    {
+     "s": "Bu şampiyon kim?",
+     "c": [
+      "Miss Fortune",
+      "Vayne",
+      "Darius",
+      "Annie"
+     ],
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/MissFortune_0.jpg"
+    },
+    {
+     "s": "Bu şampiyon kim?",
+     "c": [
+      "Annie",
+      "Ekko",
+      "Zed",
+      "Thresh"
+     ],
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Annie_0.jpg"
+    },
+    {
+     "s": "Bu şampiyon kim?",
+     "c": [
+      "Tryndamere",
+      "Katarina",
+      "Morgana",
+      "Nasus"
+     ],
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Tryndamere_0.jpg"
+    },
+    {
+     "s": "Bu şampiyon kim?",
+     "c": [
+      "Vayne",
+      "Kayn",
+      "Braum",
+      "Jinx"
+     ],
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Vayne_0.jpg"
+    },
+    {
+     "s": "Bu şampiyon kim?",
+     "c": [
+      "Ziggs",
+      "Nasus",
+      "Ezreal",
+      "Braum"
+     ],
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Ziggs_0.jpg"
+    },
+    {
+     "s": "Bu şampiyon kim?",
+     "c": [
+      "Braum",
+      "Pantheon",
+      "Ahri",
+      "Lux"
+     ],
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Braum_0.jpg"
+    },
+    {
+     "s": "Bu şampiyon kim?",
+     "c": [
+      "Morgana",
+      "Sona",
+      "Vayne",
+      "Blitzcrank"
+     ],
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Morgana_0.jpg"
+    },
+    {
+     "s": "Bu şampiyon kim?",
+     "c": [
+      "Rammus",
+      "Pantheon",
+      "Akali",
+      "Dr. Mundo"
+     ],
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Rammus_0.jpg"
+    },
+    {
+     "s": "Bu şampiyon kim?",
+     "c": [
+      "Pantheon",
+      "Veigar",
+      "Annie",
+      "Ekko"
+     ],
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Pantheon_0.jpg"
+    },
+    {
+     "s": "Bu şampiyon kim?",
+     "c": [
+      "Vi",
+      "Poppy",
+      "Braum",
+      "Jinx"
+     ],
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Vi_0.jpg"
+    },
+    {
+     "s": "Bu şampiyon kim?",
+     "c": [
+      "Kayn",
+      "Veigar",
+      "Sona",
+      "Lee Sin"
+     ],
+     "g": "https://ddragon.leagueoflegends.com/cdn/img/champion/centered/Kayn_0.jpg"
+    },
+    {
+     "s": "Arcane dizisindeki iki kız kardeş kimdir?",
+     "c": [
+      "Vi ve Jinx",
+      "Lux ve Ashe",
+      "Caitlyn ve Mel",
+      "Ahri ve Akali"
+     ]
+    },
+    {
+     "s": "Arcane'de karşı karşıya gelen iki şehir hangisi?",
+     "c": [
+      "Piltover ve Zaun",
+      "Demacia ve Noxus",
+      "Ionia ve Shurima",
+      "Freljord ve Targon"
+     ]
+    },
+    {
+     "s": "League of Legends'ı hangi şirket yaptı?",
+     "c": [
+      "Riot Games",
+      "Valve",
+      "Blizzard",
+      "Epic Games"
+     ]
+    },
+    {
+     "s": "Sihirdar Vadisi'nde kaç koridor vardır?",
+     "c": [
+      "3",
+      "1",
+      "2",
+      "4"
+     ]
+    },
+    {
+     "s": "Haritadaki en güçlü tarafsız canavar hangisi?",
+     "c": [
+      "Baron Nashor",
+      "Yengeç",
+      "Kurt sürüsü",
+      "Kuş sürüsü"
+     ]
+    }
+   ]
+  },
+  {
+   "k": "pokeb",
+   "ad": "Pokémon",
+   "alt": "Bu hangi Pokémon?",
+   "gr": "Oyun",
+   "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
+   "s": [
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Bulbasaur",
+      "Gengar",
+      "Alakazam",
+      "Lapras"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Charmander",
+      "Diglett",
+      "Clefairy",
+      "Mew"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Squirtle",
+      "Lucario",
+      "Piplup",
+      "Lugia"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Raichu",
+      "Lapras",
+      "Dragonite",
+      "Clefairy"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/26.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Clefairy",
+      "Diglett",
+      "Psyduck",
+      "Greninja"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Vulpix",
+      "Geodude",
+      "Squirtle",
+      "Arcanine"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/37.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Ninetales",
+      "Chansey",
+      "Lugia",
+      "Alakazam"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/38.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Diglett",
+      "Growlithe",
+      "Dragonite",
+      "Lucario"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Psyduck",
+      "Bulbasaur",
+      "Machamp",
+      "Cubone"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/54.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Growlithe",
+      "Squirtle",
+      "Charmander",
+      "Gengar"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/58.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Arcanine",
+      "Alakazam",
+      "Chansey",
+      "Slowpoke"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/59.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Alakazam",
+      "Togepi",
+      "Psyduck",
+      "Onix"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Machamp",
+      "Bulbasaur",
+      "Ninetales",
+      "Lugia"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/68.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Geodude",
+      "Lucario",
+      "Squirtle",
+      "Slowpoke"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/74.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Slowpoke",
+      "Lugia",
+      "Charmander",
+      "Vulpix"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/79.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Gengar",
+      "Chansey",
+      "Arcanine",
+      "Snorlax"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Onix",
+      "Lugia",
+      "Clefairy",
+      "Gengar"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Cubone",
+      "Clefairy",
+      "Onix",
+      "Greninja"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/104.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Chansey",
+      "Mew",
+      "Onix",
+      "Piplup"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/113.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Scyther",
+      "Snorlax",
+      "Dragonite",
+      "Slowpoke"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/123.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Magikarp",
+      "Greninja",
+      "Gengar",
+      "Chansey"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/129.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Lapras",
+      "Dragonite",
+      "Squirtle",
+      "Togepi"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/131.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Snorlax",
+      "Diglett",
+      "Slowpoke",
+      "Onix"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Dragonite",
+      "Cubone",
+      "Growlithe",
+      "Piplup"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Mew",
+      "Dragonite",
+      "Cubone",
+      "Magikarp"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/151.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Togepi",
+      "Vulpix",
+      "Onix",
+      "Piplup"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/175.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Lugia",
+      "Cubone",
+      "Psyduck",
+      "Growlithe"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/249.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Piplup",
+      "Lapras",
+      "Machamp",
+      "Lucario"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/393.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Lucario",
+      "Piplup",
+      "Greninja",
+      "Scyther"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png"
+    },
+    {
+     "s": "Bu hangi Pokémon?",
+     "c": [
+      "Greninja",
+      "Ninetales",
+      "Growlithe",
+      "Piplup"
+     ],
+     "g": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png"
+    },
+    {
+     "s": "Vulpix hangi türdendir?",
+     "c": [
+      "Ateş",
+      "Elektrik",
+      "Çimen",
+      "Psişik"
+     ]
+    },
+    {
+     "s": "Growlithe hangi türdendir?",
+     "c": [
+      "Ateş",
+      "Çimen",
+      "Dövüş",
+      "Elektrik"
+     ]
+    },
+    {
+     "s": "Squirtle hangi türdendir?",
+     "c": [
+      "Su",
+      "Dövüş",
+      "Çimen",
+      "Ateş"
+     ]
+    },
+    {
+     "s": "Psyduck hangi türdendir?",
+     "c": [
+      "Su",
+      "Çimen",
+      "Ateş",
+      "Dövüş"
+     ]
+    },
+    {
+     "s": "Pikachu hangi türdendir?",
+     "c": [
+      "Elektrik",
+      "Ateş",
+      "Çimen",
+      "Toprak"
+     ]
+    },
+    {
+     "s": "Raichu hangi türdendir?",
+     "c": [
+      "Elektrik",
+      "Çimen",
+      "Dövüş",
+      "Ateş"
+     ]
+    },
+    {
+     "s": "Mew hangi türdendir?",
+     "c": [
+      "Psişik",
+      "Dövüş",
+      "Ateş",
+      "Su"
+     ]
+    },
+    {
+     "s": "Alakazam hangi türdendir?",
+     "c": [
+      "Psişik",
+      "Ateş",
+      "Çimen",
+      "Dövüş"
+     ]
+    },
+    {
+     "s": "Machamp hangi türdendir?",
+     "c": [
+      "Dövüş",
+      "Psişik",
+      "Toprak",
+      "Elektrik"
+     ]
+    },
+    {
+     "s": "Chikorita hangi türdendir?",
+     "c": [
+      "Çimen",
+      "Su",
+      "Psişik",
+      "Dövüş"
+     ]
+    },
+    {
+     "s": "Leafeon hangi türdendir?",
+     "c": [
+      "Çimen",
+      "Su",
+      "Elektrik",
+      "Psişik"
+     ]
+    },
+    {
+     "s": "Diglett hangi türdendir?",
+     "c": [
+      "Toprak",
+      "Psişik",
+      "Dövüş",
+      "Elektrik"
+     ]
+    },
+    {
+     "s": "Cubone hangi türdendir?",
+     "c": [
+      "Toprak",
+      "Ateş",
+      "Su",
+      "Psişik"
+     ]
+    },
+    {
+     "s": "Pikachu evrimleşince hangi Pokémon'a dönüşür?",
+     "c": [
+      "Raichu",
+      "Pichu",
+      "Jolteon",
+      "Electabuzz"
+     ]
+    },
+    {
+     "s": "Magikarp evrimleşince neye dönüşür?",
+     "c": [
+      "Gyarados",
+      "Dragonite",
+      "Lapras",
+      "Milotic"
+     ]
+    },
+    {
+     "s": "Eevee su taşıyla neye evrimleşir?",
+     "c": [
+      "Vaporeon",
+      "Jolteon",
+      "Flareon",
+      "Umbreon"
+     ]
+    },
+    {
+     "s": "Ash'i sürekli kovalayan kötü ekip hangisi?",
+     "c": [
+      "Roket Takımı",
+      "Galaktik Takım",
+      "Akatsuki",
+      "Fatui"
+     ]
+    },
+    {
+     "s": "İlk nesilde kaç Pokémon vardır?",
+     "c": [
+      "151",
+      "100",
+      "121",
+      "251"
      ]
     }
    ]
@@ -2334,7 +6058,8 @@
       "Ali Kuşçu"
      ]
     }
-   ]
+   ],
+   "gr": "Genel kültür"
   },
   {
    "k": "dunya",
@@ -2477,7 +6202,8 @@
       "Riyad"
      ]
     }
-   ]
+   ],
+   "gr": "Genel kültür"
   },
   {
    "k": "bilimuzay",
@@ -2618,6 +6344,1330 @@
       "8 saniye",
       "8 saat",
       "1 gün"
+     ]
+    }
+   ],
+   "gr": "Genel kültür"
+  },
+  {
+   "k": "tarih",
+   "ad": "Tarih",
+   "alt": "Geçmişe kısa bir yolculuk",
+   "gr": "Genel kültür",
+   "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Rom_%28IT%29%2C_Kolosseum_--_2024_--_0610.jpg/1280px-Rom_%28IT%29%2C_Kolosseum_--_2024_--_0610.jpg",
+   "s": [
+    {
+     "s": "İstanbul hangi yıl fethedildi?",
+     "c": [
+      "1453",
+      "1389",
+      "1402",
+      "1517"
+     ]
+    },
+    {
+     "s": "Malazgirt Meydan Muharebesi hangi yıl yapıldı?",
+     "c": [
+      "1071",
+      "1176",
+      "1243",
+      "1299"
+     ]
+    },
+    {
+     "s": "Osmanlı Beyliği'nin kurucusu kim?",
+     "c": [
+      "Osman Bey",
+      "Orhan Bey",
+      "Ertuğrul Gazi",
+      "Yıldırım Bayezid"
+     ]
+    },
+    {
+     "s": "İkinci Dünya Savaşı hangi yıl bitti?",
+     "c": [
+      "1945",
+      "1939",
+      "1943",
+      "1950"
+     ]
+    },
+    {
+     "s": "Fransız Devrimi hangi yıl başladı?",
+     "c": [
+      "1789",
+      "1688",
+      "1815",
+      "1848"
+     ]
+    },
+    {
+     "s": "Berlin Duvarı hangi yıl yıkıldı?",
+     "c": [
+      "1989",
+      "1979",
+      "1985",
+      "1995"
+     ]
+    },
+    {
+     "s": "Truva Savaşı efsanesinde şehre neyin içinde girildi?",
+     "c": [
+      "Tahta at",
+      "Gemi",
+      "Şarap fıçısı",
+      "Tünel"
+     ]
+    },
+    {
+     "s": "Cengiz Han hangi imparatorluğu kurdu?",
+     "c": [
+      "Moğol",
+      "Pers",
+      "Roma",
+      "Osmanlı"
+     ]
+    },
+    {
+     "s": "Kristof Kolomb Amerika'ya ilk kez hangi yıl ulaştı?",
+     "c": [
+      "1492",
+      "1453",
+      "1519",
+      "1607"
+     ]
+    },
+    {
+     "s": "Çivi yazısını hangi uygarlık geliştirdi?",
+     "c": [
+      "Sümerler",
+      "Mısırlılar",
+      "Romalılar",
+      "Mayalar"
+     ]
+    },
+    {
+     "s": "Türkiye Büyük Millet Meclisi hangi tarihte açıldı?",
+     "c": [
+      "23 Nisan 1920",
+      "19 Mayıs 1919",
+      "30 Ağustos 1922",
+      "29 Ekim 1923"
+     ]
+    },
+    {
+     "s": "Titanic hangi yıl battı?",
+     "c": [
+      "1912",
+      "1898",
+      "1905",
+      "1923"
+     ]
+    },
+    {
+     "s": "Çanakkale Deniz Zaferi hangi tarihtedir?",
+     "c": [
+      "18 Mart 1915",
+      "23 Nisan 1920",
+      "26 Ağustos 1922",
+      "13 Eylül 1921"
+     ]
+    },
+    {
+     "s": "Roma'nın efsanevi kurucusu Romulus'un ikizi kimdir?",
+     "c": [
+      "Remus",
+      "Julius",
+      "Marcus",
+      "Nero"
+     ]
+    },
+    {
+     "s": "Mısır piramitleri kimler için mezar olarak yapıldı?",
+     "c": [
+      "Firavunlar",
+      "Tüccarlar",
+      "Askerler",
+      "Köylüler"
+     ]
+    }
+   ]
+  },
+  {
+   "k": "edebiyat",
+   "ad": "Kitap kurdu",
+   "alt": "Kim yazdı bunu?",
+   "gr": "Genel kültür",
+   "r": "knineteeneightyfourgeorgeorwell",
+   "s": [
+    {
+     "s": "İnce Memed romanını kim yazdı?",
+     "c": [
+      "Yaşar Kemal",
+      "Orhan Kemal",
+      "Kemal Tahir",
+      "Fakir Baykurt"
+     ]
+    },
+    {
+     "s": "Kürk Mantolu Madonna kimin eseridir?",
+     "c": [
+      "Sabahattin Ali",
+      "Peyami Safa",
+      "Sait Faik Abasıyanık",
+      "Oğuz Atay"
+     ]
+    },
+    {
+     "s": "Tutunamayanlar'ı kim yazdı?",
+     "c": [
+      "Oğuz Atay",
+      "Yusuf Atılgan",
+      "Ahmet Hamdi Tanpınar",
+      "Orhan Pamuk"
+     ]
+    },
+    {
+     "s": "Suç ve Ceza'nın yazarı kim?",
+     "c": [
+      "Fyodor Dostoyevski",
+      "Lev Tolstoy",
+      "Anton Çehov",
+      "Maksim Gorki"
+     ]
+    },
+    {
+     "s": "Sefiller kimin romanıdır?",
+     "c": [
+      "Victor Hugo",
+      "Honoré de Balzac",
+      "Émile Zola",
+      "Gustave Flaubert"
+     ]
+    },
+    {
+     "s": "“Büyük Birader seni izliyor” hangi romandan?",
+     "c": [
+      "1984",
+      "Cesur Yeni Dünya",
+      "Fahrenheit 451",
+      "Biz"
+     ]
+    },
+    {
+     "s": "Don Kişot'u kim yazdı?",
+     "c": [
+      "Miguel de Cervantes",
+      "Gabriel García Márquez",
+      "Dante",
+      "Paulo Coelho"
+     ]
+    },
+    {
+     "s": "Küçük Prens'in yazarı kim?",
+     "c": [
+      "Antoine de Saint-Exupéry",
+      "Jules Verne",
+      "Albert Camus",
+      "Alexandre Dumas"
+     ]
+    },
+    {
+     "s": "Romeo ve Juliet kimin oyunudur?",
+     "c": [
+      "William Shakespeare",
+      "Oscar Wilde",
+      "Charles Dickens",
+      "Molière"
+     ]
+    },
+    {
+     "s": "Saatleri Ayarlama Enstitüsü'nü kim yazdı?",
+     "c": [
+      "Ahmet Hamdi Tanpınar",
+      "Halide Edib Adıvar",
+      "Tarık Buğra",
+      "Refik Halit Karay"
+     ]
+    },
+    {
+     "s": "Çalıkuşu kimin romanıdır?",
+     "c": [
+      "Reşat Nuri Güntekin",
+      "Yakup Kadri Karaosmanoğlu",
+      "Halit Ziya Uşaklıgil",
+      "Peyami Safa"
+     ]
+    },
+    {
+     "s": "Dönüşüm'de Gregor Samsa'yı böceğe dönüştüren yazar kim?",
+     "c": [
+      "Franz Kafka",
+      "Stefan Zweig",
+      "Hermann Hesse",
+      "Thomas Mann"
+     ]
+    },
+    {
+     "s": "Simyacı'nın yazarı kim?",
+     "c": [
+      "Paulo Coelho",
+      "Umberto Eco",
+      "José Saramago",
+      "Isabel Allende"
+     ]
+    },
+    {
+     "s": "Sherlock Holmes'u kim yarattı?",
+     "c": [
+      "Arthur Conan Doyle",
+      "Agatha Christie",
+      "Edgar Allan Poe",
+      "Maurice Leblanc"
+     ]
+    },
+    {
+     "s": "Savaş ve Barış'ı kim yazdı?",
+     "c": [
+      "Lev Tolstoy",
+      "Fyodor Dostoyevski",
+      "İvan Turgenyev",
+      "Nikolay Gogol"
+     ]
+    }
+   ]
+  },
+  {
+   "k": "bayrak",
+   "ad": "Bayraklar",
+   "alt": "Bu hangi ülkenin bayrağı?",
+   "gr": "Genel kültür",
+   "g": "https://flagcdn.com/w640/br.png",
+   "s": [
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Türkiye",
+      "Suudi Arabistan",
+      "Meksika",
+      "İzlanda"
+     ],
+     "g": "https://flagcdn.com/w640/tr.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Japonya",
+      "Mısır",
+      "Suudi Arabistan",
+      "Cezayir"
+     ],
+     "g": "https://flagcdn.com/w640/jp.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Güney Kore",
+      "Arjantin",
+      "Finlandiya",
+      "Norveç"
+     ],
+     "g": "https://flagcdn.com/w640/kr.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Brezilya",
+      "Macaristan",
+      "Cezayir",
+      "Fas"
+     ],
+     "g": "https://flagcdn.com/w640/br.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Kanada",
+      "Küba",
+      "Peru",
+      "İzlanda"
+     ],
+     "g": "https://flagcdn.com/w640/ca.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Almanya",
+      "Norveç",
+      "İtalya",
+      "Mısır"
+     ],
+     "g": "https://flagcdn.com/w640/de.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Fransa",
+      "Kazakistan",
+      "Yunanistan",
+      "Almanya"
+     ],
+     "g": "https://flagcdn.com/w640/fr.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "İtalya",
+      "Kenya",
+      "Hırvatistan",
+      "Gürcistan"
+     ],
+     "g": "https://flagcdn.com/w640/it.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "İspanya",
+      "Küba",
+      "Güney Kore",
+      "Şili"
+     ],
+     "g": "https://flagcdn.com/w640/es.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Portekiz",
+      "Çin",
+      "Suudi Arabistan",
+      "Avustralya"
+     ],
+     "g": "https://flagcdn.com/w640/pt.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Yunanistan",
+      "Ürdün",
+      "Peru",
+      "Avustralya"
+     ],
+     "g": "https://flagcdn.com/w640/gr.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "İsveç",
+      "Yunanistan",
+      "ABD",
+      "Türkiye"
+     ],
+     "g": "https://flagcdn.com/w640/se.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Norveç",
+      "Meksika",
+      "Kanada",
+      "Brezilya"
+     ],
+     "g": "https://flagcdn.com/w640/no.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Finlandiya",
+      "Güney Kore",
+      "Hollanda",
+      "Ukrayna"
+     ],
+     "g": "https://flagcdn.com/w640/fi.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Danimarka",
+      "Avustralya",
+      "Japonya",
+      "Cezayir"
+     ],
+     "g": "https://flagcdn.com/w640/dk.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "İsviçre",
+      "Kazakistan",
+      "Suudi Arabistan",
+      "Arjantin"
+     ],
+     "g": "https://flagcdn.com/w640/ch.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Hollanda",
+      "Finlandiya",
+      "Jamaika",
+      "İsviçre"
+     ],
+     "g": "https://flagcdn.com/w640/nl.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Belçika",
+      "Avustralya",
+      "Azerbaycan",
+      "Cezayir"
+     ],
+     "g": "https://flagcdn.com/w640/be.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Polonya",
+      "Türkiye",
+      "Birleşik Krallık",
+      "Almanya"
+     ],
+     "g": "https://flagcdn.com/w640/pl.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Ukrayna",
+      "Mısır",
+      "Avustralya",
+      "Belçika"
+     ],
+     "g": "https://flagcdn.com/w640/ua.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Azerbaycan",
+      "Vietnam",
+      "Jamaika",
+      "Hırvatistan"
+     ],
+     "g": "https://flagcdn.com/w640/az.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Kazakistan",
+      "Almanya",
+      "Gürcistan",
+      "Hollanda"
+     ],
+     "g": "https://flagcdn.com/w640/kz.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Özbekistan",
+      "Azerbaycan",
+      "Katar",
+      "Danimarka"
+     ],
+     "g": "https://flagcdn.com/w640/uz.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Kırgızistan",
+      "Cezayir",
+      "Polonya",
+      "Japonya"
+     ],
+     "g": "https://flagcdn.com/w640/kg.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Pakistan",
+      "Kanada",
+      "Meksika",
+      "Nepal"
+     ],
+     "g": "https://flagcdn.com/w640/pk.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Hindistan",
+      "Fransa",
+      "Çin",
+      "Polonya"
+     ],
+     "g": "https://flagcdn.com/w640/in.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Çin",
+      "Pakistan",
+      "Kanada",
+      "Japonya"
+     ],
+     "g": "https://flagcdn.com/w640/cn.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Vietnam",
+      "Gürcistan",
+      "Türkiye",
+      "Finlandiya"
+     ],
+     "g": "https://flagcdn.com/w640/vn.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Tayland",
+      "Finlandiya",
+      "Brezilya",
+      "Tunus"
+     ],
+     "g": "https://flagcdn.com/w640/th.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Suudi Arabistan",
+      "Pakistan",
+      "Gürcistan",
+      "Hindistan"
+     ],
+     "g": "https://flagcdn.com/w640/sa.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Mısır",
+      "Vietnam",
+      "Kanada",
+      "Arjantin"
+     ],
+     "g": "https://flagcdn.com/w640/eg.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Fas",
+      "ABD",
+      "Norveç",
+      "Macaristan"
+     ],
+     "g": "https://flagcdn.com/w640/ma.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Tunus",
+      "Arnavutluk",
+      "Polonya",
+      "Özbekistan"
+     ],
+     "g": "https://flagcdn.com/w640/tn.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Cezayir",
+      "Almanya",
+      "Ukrayna",
+      "Kazakistan"
+     ],
+     "g": "https://flagcdn.com/w640/dz.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Güney Afrika",
+      "Türkiye",
+      "Çin",
+      "Katar"
+     ],
+     "g": "https://flagcdn.com/w640/za.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Kenya",
+      "İtalya",
+      "İspanya",
+      "İsviçre"
+     ],
+     "g": "https://flagcdn.com/w640/ke.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Jamaika",
+      "Gürcistan",
+      "Fransa",
+      "Türkiye"
+     ],
+     "g": "https://flagcdn.com/w640/jm.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Meksika",
+      "Brezilya",
+      "Mısır",
+      "Hırvatistan"
+     ],
+     "g": "https://flagcdn.com/w640/mx.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Arjantin",
+      "Fas",
+      "İsveç",
+      "Birleşik Krallık"
+     ],
+     "g": "https://flagcdn.com/w640/ar.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Şili",
+      "Kenya",
+      "Norveç",
+      "Tayland"
+     ],
+     "g": "https://flagcdn.com/w640/cl.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Peru",
+      "Tunus",
+      "Norveç",
+      "Lübnan"
+     ],
+     "g": "https://flagcdn.com/w640/pe.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Küba",
+      "Macaristan",
+      "İspanya",
+      "Çin"
+     ],
+     "g": "https://flagcdn.com/w640/cu.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Avustralya",
+      "Küba",
+      "Pakistan",
+      "İtalya"
+     ],
+     "g": "https://flagcdn.com/w640/au.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "ABD",
+      "Hindistan",
+      "Çin",
+      "Finlandiya"
+     ],
+     "g": "https://flagcdn.com/w640/us.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Birleşik Krallık",
+      "Türkiye",
+      "Kazakistan",
+      "Küba"
+     ],
+     "g": "https://flagcdn.com/w640/gb.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Arnavutluk",
+      "Ukrayna",
+      "Japonya",
+      "Finlandiya"
+     ],
+     "g": "https://flagcdn.com/w640/al.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Gürcistan",
+      "İsveç",
+      "Hindistan",
+      "Arjantin"
+     ],
+     "g": "https://flagcdn.com/w640/ge.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Lübnan",
+      "Küba",
+      "Jamaika",
+      "Fransa"
+     ],
+     "g": "https://flagcdn.com/w640/lb.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Ürdün",
+      "Güney Kore",
+      "Portekiz",
+      "Finlandiya"
+     ],
+     "g": "https://flagcdn.com/w640/jo.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Katar",
+      "Tayland",
+      "Hollanda",
+      "Türkiye"
+     ],
+     "g": "https://flagcdn.com/w640/qa.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "İzlanda",
+      "ABD",
+      "Hindistan",
+      "Özbekistan"
+     ],
+     "g": "https://flagcdn.com/w640/is.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Macaristan",
+      "Hindistan",
+      "Kanada",
+      "Almanya"
+     ],
+     "g": "https://flagcdn.com/w640/hu.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Avusturya",
+      "Finlandiya",
+      "Şili",
+      "ABD"
+     ],
+     "g": "https://flagcdn.com/w640/at.png"
+    },
+    {
+     "s": "Bu bayrak hangi ülkenin?",
+     "c": [
+      "Hırvatistan",
+      "Belçika",
+      "Türkiye",
+      "Küba"
+     ],
+     "g": "https://flagcdn.com/w640/hr.png"
+    }
+   ]
+  },
+  {
+   "k": "baskent",
+   "ad": "Başkentler",
+   "alt": "Haritaya bakmak yok",
+   "gr": "Genel kültür",
+   "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Palais_Schwarzenberg_Wien_Sept_2020_1.jpg/1280px-Palais_Schwarzenberg_Wien_Sept_2020_1.jpg",
+   "s": [
+    {
+     "s": "Fransa: başkenti neresidir?",
+     "c": [
+      "Paris",
+      "Kahire",
+      "Budapeşte",
+      "Lima"
+     ]
+    },
+    {
+     "s": "Almanya: başkenti neresidir?",
+     "c": [
+      "Berlin",
+      "Kopenhag",
+      "Sofya",
+      "Havana"
+     ]
+    },
+    {
+     "s": "İtalya: başkenti neresidir?",
+     "c": [
+      "Roma",
+      "Erivan",
+      "Kopenhag",
+      "Rabat"
+     ]
+    },
+    {
+     "s": "İspanya: başkenti neresidir?",
+     "c": [
+      "Madrid",
+      "Brüksel",
+      "Viyana",
+      "Bern"
+     ]
+    },
+    {
+     "s": "Portekiz: başkenti neresidir?",
+     "c": [
+      "Lizbon",
+      "Pekin",
+      "Bakü",
+      "Budapeşte"
+     ]
+    },
+    {
+     "s": "Yunanistan: başkenti neresidir?",
+     "c": [
+      "Atina",
+      "Taşkent",
+      "Cakarta",
+      "Varşova"
+     ]
+    },
+    {
+     "s": "İsveç: başkenti neresidir?",
+     "c": [
+      "Stockholm",
+      "Amsterdam",
+      "Dublin",
+      "Viyana"
+     ]
+    },
+    {
+     "s": "Norveç: başkenti neresidir?",
+     "c": [
+      "Oslo",
+      "Tiflis",
+      "Varşova",
+      "Belgrad"
+     ]
+    },
+    {
+     "s": "Finlandiya: başkenti neresidir?",
+     "c": [
+      "Helsinki",
+      "Rabat",
+      "Havana",
+      "Bükreş"
+     ]
+    },
+    {
+     "s": "Danimarka: başkenti neresidir?",
+     "c": [
+      "Kopenhag",
+      "Atina",
+      "Meksiko",
+      "Madrid"
+     ]
+    },
+    {
+     "s": "İsviçre: başkenti neresidir?",
+     "c": [
+      "Bern",
+      "Stockholm",
+      "Roma",
+      "Beyrut"
+     ]
+    },
+    {
+     "s": "Hollanda: başkenti neresidir?",
+     "c": [
+      "Amsterdam",
+      "Bişkek",
+      "Taşkent",
+      "Dublin"
+     ]
+    },
+    {
+     "s": "Belçika: başkenti neresidir?",
+     "c": [
+      "Brüksel",
+      "Seul",
+      "Nairobi",
+      "Bişkek"
+     ]
+    },
+    {
+     "s": "Polonya: başkenti neresidir?",
+     "c": [
+      "Varşova",
+      "Meksiko",
+      "Bükreş",
+      "Bağdat"
+     ]
+    },
+    {
+     "s": "Ukrayna: başkenti neresidir?",
+     "c": [
+      "Kiev",
+      "Yeni Delhi",
+      "Amman",
+      "Amsterdam"
+     ]
+    },
+    {
+     "s": "Azerbaycan: başkenti neresidir?",
+     "c": [
+      "Bakü",
+      "Cakarta",
+      "Lizbon",
+      "Helsinki"
+     ]
+    },
+    {
+     "s": "Özbekistan: başkenti neresidir?",
+     "c": [
+      "Taşkent",
+      "Kiev",
+      "Havana",
+      "Tiflis"
+     ]
+    },
+    {
+     "s": "Kırgızistan: başkenti neresidir?",
+     "c": [
+      "Bişkek",
+      "Prag",
+      "Budapeşte",
+      "Lizbon"
+     ]
+    },
+    {
+     "s": "Pakistan: başkenti neresidir?",
+     "c": [
+      "İslamabad",
+      "Bişkek",
+      "Varşova",
+      "Dublin"
+     ]
+    },
+    {
+     "s": "Hindistan: başkenti neresidir?",
+     "c": [
+      "Yeni Delhi",
+      "Berlin",
+      "Lizbon",
+      "Bişkek"
+     ]
+    },
+    {
+     "s": "Çin: başkenti neresidir?",
+     "c": [
+      "Pekin",
+      "Meksiko",
+      "Santiago",
+      "Bakü"
+     ]
+    },
+    {
+     "s": "Vietnam: başkenti neresidir?",
+     "c": [
+      "Hanoi",
+      "Madrid",
+      "Roma",
+      "Amsterdam"
+     ]
+    },
+    {
+     "s": "Tayland: başkenti neresidir?",
+     "c": [
+      "Bangkok",
+      "İslamabad",
+      "Kahire",
+      "Amman"
+     ]
+    },
+    {
+     "s": "Suudi Arabistan: başkenti neresidir?",
+     "c": [
+      "Riyad",
+      "Erivan",
+      "Helsinki",
+      "Atina"
+     ]
+    },
+    {
+     "s": "Mısır: başkenti neresidir?",
+     "c": [
+      "Kahire",
+      "Riyad",
+      "Helsinki",
+      "Santiago"
+     ]
+    },
+    {
+     "s": "Fas: başkenti neresidir?",
+     "c": [
+      "Rabat",
+      "Hanoi",
+      "Zagreb",
+      "Cakarta"
+     ]
+    },
+    {
+     "s": "Kenya: başkenti neresidir?",
+     "c": [
+      "Nairobi",
+      "Tiran",
+      "Amman",
+      "Sofya"
+     ]
+    },
+    {
+     "s": "Meksika: başkenti neresidir?",
+     "c": [
+      "Meksiko",
+      "Helsinki",
+      "Sofya",
+      "Roma"
+     ]
+    },
+    {
+     "s": "Arjantin: başkenti neresidir?",
+     "c": [
+      "Buenos Aires",
+      "Berlin",
+      "Havana",
+      "Bangkok"
+     ]
+    },
+    {
+     "s": "Şili: başkenti neresidir?",
+     "c": [
+      "Santiago",
+      "Tiran",
+      "Yeni Delhi",
+      "Roma"
+     ]
+    },
+    {
+     "s": "Peru: başkenti neresidir?",
+     "c": [
+      "Lima",
+      "Berlin",
+      "Bükreş",
+      "Viyana"
+     ]
+    },
+    {
+     "s": "Küba: başkenti neresidir?",
+     "c": [
+      "Havana",
+      "Lizbon",
+      "Lima",
+      "Cakarta"
+     ]
+    },
+    {
+     "s": "Irak: başkenti neresidir?",
+     "c": [
+      "Bağdat",
+      "Yeni Delhi",
+      "Pekin",
+      "Helsinki"
+     ]
+    },
+    {
+     "s": "Lübnan: başkenti neresidir?",
+     "c": [
+      "Beyrut",
+      "Lizbon",
+      "Buenos Aires",
+      "Tahran"
+     ]
+    },
+    {
+     "s": "Ürdün: başkenti neresidir?",
+     "c": [
+      "Amman",
+      "Riyad",
+      "Dublin",
+      "Roma"
+     ]
+    },
+    {
+     "s": "İran: başkenti neresidir?",
+     "c": [
+      "Tahran",
+      "Dublin",
+      "Seul",
+      "Helsinki"
+     ]
+    },
+    {
+     "s": "Gürcistan: başkenti neresidir?",
+     "c": [
+      "Tiflis",
+      "Wellington",
+      "Hanoi",
+      "Bangkok"
+     ]
+    },
+    {
+     "s": "Ermenistan: başkenti neresidir?",
+     "c": [
+      "Erivan",
+      "Atina",
+      "Belgrad",
+      "Lima"
+     ]
+    },
+    {
+     "s": "Bulgaristan: başkenti neresidir?",
+     "c": [
+      "Sofya",
+      "Lizbon",
+      "Nairobi",
+      "Wellington"
+     ]
+    },
+    {
+     "s": "Romanya: başkenti neresidir?",
+     "c": [
+      "Bükreş",
+      "Berlin",
+      "Havana",
+      "Tiflis"
+     ]
+    },
+    {
+     "s": "Macaristan: başkenti neresidir?",
+     "c": [
+      "Budapeşte",
+      "Paris",
+      "Bükreş",
+      "Zagreb"
+     ]
+    },
+    {
+     "s": "Avusturya: başkenti neresidir?",
+     "c": [
+      "Viyana",
+      "Kahire",
+      "Erivan",
+      "Paris"
+     ]
+    },
+    {
+     "s": "Çekya: başkenti neresidir?",
+     "c": [
+      "Prag",
+      "Sofya",
+      "Lizbon",
+      "Atina"
+     ]
+    },
+    {
+     "s": "Hırvatistan: başkenti neresidir?",
+     "c": [
+      "Zagreb",
+      "Atina",
+      "Budapeşte",
+      "Oslo"
+     ]
+    },
+    {
+     "s": "Sırbistan: başkenti neresidir?",
+     "c": [
+      "Belgrad",
+      "Taşkent",
+      "Nairobi",
+      "Cakarta"
+     ]
+    },
+    {
+     "s": "Arnavutluk: başkenti neresidir?",
+     "c": [
+      "Tiran",
+      "Hanoi",
+      "Kahire",
+      "Dublin"
+     ]
+    },
+    {
+     "s": "Güney Kore: başkenti neresidir?",
+     "c": [
+      "Seul",
+      "Belgrad",
+      "Erivan",
+      "Santiago"
+     ]
+    },
+    {
+     "s": "Endonezya: başkenti neresidir?",
+     "c": [
+      "Cakarta",
+      "Buenos Aires",
+      "Santiago",
+      "Amman"
+     ]
+    },
+    {
+     "s": "İrlanda: başkenti neresidir?",
+     "c": [
+      "Dublin",
+      "Atina",
+      "Beyrut",
+      "Reykjavik"
+     ]
+    },
+    {
+     "s": "İzlanda: başkenti neresidir?",
+     "c": [
+      "Reykjavik",
+      "Bağdat",
+      "Berlin",
+      "Yeni Delhi"
+     ]
+    },
+    {
+     "s": "Kolombiya: başkenti neresidir?",
+     "c": [
+      "Bogota",
+      "Sofya",
+      "Atina",
+      "Lima"
+     ]
+    },
+    {
+     "s": "Yeni Zelanda: başkenti neresidir?",
+     "c": [
+      "Wellington",
+      "Berlin",
+      "Kiev",
+      "Belgrad"
+     ]
+    },
+    {
+     "s": "Brezilya: başkenti neresidir?",
+     "c": [
+      "Brasília",
+      "Oslo",
+      "Havana",
+      "Reykjavik"
      ]
     }
    ]
@@ -2763,7 +7813,8 @@
       "Trabzon"
      ]
     }
-   ]
+   ],
+   "gr": "Yaşam"
   },
   {
    "k": "nota",
@@ -2904,6 +7955,439 @@
       "Davul",
       "Piyano",
       "Trompet"
+     ]
+    }
+   ],
+   "gr": "Yaşam"
+  },
+  {
+   "k": "spor",
+   "ad": "Spor",
+   "alt": "Isınmadan başlama",
+   "gr": "Yaşam",
+   "r": "tt0109830",
+   "s": [
+    {
+     "s": "Futbolda bir takım sahaya kaç kişiyle çıkar?",
+     "c": [
+      "11",
+      "9",
+      "10",
+      "12"
+     ]
+    },
+    {
+     "s": "Basketbolda bir takımın sahada kaç oyuncusu olur?",
+     "c": [
+      "5",
+      "4",
+      "6",
+      "7"
+     ]
+    },
+    {
+     "s": "Salon voleybolunda bir takımın sahada kaç oyuncusu olur?",
+     "c": [
+      "6",
+      "5",
+      "7",
+      "8"
+     ]
+    },
+    {
+     "s": "Olimpiyat bayrağında kaç halka vardır?",
+     "c": [
+      "5",
+      "4",
+      "6",
+      "7"
+     ]
+    },
+    {
+     "s": "Maraton yaklaşık kaç kilometredir?",
+     "c": [
+      "42",
+      "21",
+      "35",
+      "50"
+     ]
+    },
+    {
+     "s": "Satrançta L şeklinde hareket eden taş hangisi?",
+     "c": [
+      "At",
+      "Fil",
+      "Kale",
+      "Vezir"
+     ]
+    },
+    {
+     "s": "Naim Süleymanoğlu hangi sporda efsaneydi?",
+     "c": [
+      "Halter",
+      "Güreş",
+      "Boks",
+      "Judo"
+     ]
+    },
+    {
+     "s": "Galatasaray UEFA Kupası'nı hangi yıl kazandı?",
+     "c": [
+      "2000",
+      "1996",
+      "1998",
+      "2002"
+     ]
+    },
+    {
+     "s": "Türkiye 2002 Dünya Kupası'nı kaçıncı bitirdi?",
+     "c": [
+      "3",
+      "2",
+      "4",
+      "5"
+     ]
+    },
+    {
+     "s": "Bowlingde ilk atışta bütün lobutları devirmeye ne denir?",
+     "c": [
+      "Strike",
+      "Spare",
+      "Split",
+      "Smaç"
+     ]
+    },
+    {
+     "s": "Tokyo 2020'de altın madalya kazanan Mete Gazoz hangi sporu yapar?",
+     "c": [
+      "Okçuluk",
+      "Atıcılık",
+      "Eskrim",
+      "Yüzme"
+     ]
+    },
+    {
+     "s": "Sumo güreşi hangi ülkenin geleneksel sporudur?",
+     "c": [
+      "Japonya",
+      "Çin",
+      "Moğolistan",
+      "Güney Kore"
+     ]
+    },
+    {
+     "s": "İlk modern Olimpiyatlar 1896'da hangi şehirde yapıldı?",
+     "c": [
+      "Atina",
+      "Paris",
+      "Londra",
+      "Roma"
+     ]
+    },
+    {
+     "s": "“Filenin Sultanları” hangi takımın lakabıdır?",
+     "c": [
+      "Kadın voleybol millî takımı",
+      "Kadın basketbol millî takımı",
+      "Kadın futbol millî takımı",
+      "Kadın hentbol millî takımı"
+     ]
+    },
+    {
+     "s": "Teniste sıfır puana İngilizcede ne denir?",
+     "c": [
+      "Love",
+      "Zero",
+      "Null",
+      "Deuce"
+     ]
+    }
+   ]
+  },
+  {
+   "k": "hayvan",
+   "ad": "Hayvanlar",
+   "alt": "Doğayı ne kadar tanıyorsun?",
+   "gr": "Yaşam",
+   "r": "tt0110357",
+   "s": [
+    {
+     "s": "Yaşayan en uzun boylu hayvan hangisidir?",
+     "c": [
+      "Zürafa",
+      "Fil",
+      "Deve",
+      "Devekuşu"
+     ]
+    },
+    {
+     "s": "İmparator penguenler nerede yaşar?",
+     "c": [
+      "Antarktika",
+      "Kuzey Kutbu",
+      "Grönland",
+      "Alaska"
+     ]
+    },
+    {
+     "s": "Bir örümceğin kaç bacağı vardır?",
+     "c": [
+      "8",
+      "6",
+      "10",
+      "12"
+     ]
+    },
+    {
+     "s": "Gerçek anlamda uçabilen tek memeli hangisidir?",
+     "c": [
+      "Yarasa",
+      "Uçan sincap",
+      "Pelikan",
+      "Uçan balık"
+     ]
+    },
+    {
+     "s": "Devenin hörgücünde ne depolanır?",
+     "c": [
+      "Yağ",
+      "Su",
+      "Kum",
+      "Süt"
+     ]
+    },
+    {
+     "s": "Koalalar en çok neyle beslenir?",
+     "c": [
+      "Okaliptüs yaprağı",
+      "Bambu",
+      "Balık",
+      "Muz"
+     ]
+    },
+    {
+     "s": "Dev pandaların ana yiyeceği nedir?",
+     "c": [
+      "Bambu",
+      "Okaliptüs",
+      "Et",
+      "Bal"
+     ]
+    },
+    {
+     "s": "Yaşayan en büyük kuş hangisidir?",
+     "c": [
+      "Devekuşu",
+      "Kartal",
+      "Albatros",
+      "Emu"
+     ]
+    },
+    {
+     "s": "Kurbağa yavrusuna ne denir?",
+     "c": [
+      "İribaş",
+      "Tırtıl",
+      "Sıpa",
+      "Civciv"
+     ]
+    },
+    {
+     "s": "Kelebek, yumurtadan ilk çıktığında nedir?",
+     "c": [
+      "Tırtıl",
+      "Koza",
+      "İribaş",
+      "Kanatlı böcek"
+     ]
+    },
+    {
+     "s": "Balinalar nasıl nefes alır?",
+     "c": [
+      "Akciğerle",
+      "Solungaçla",
+      "Deriyle",
+      "Yüzgeçle"
+     ]
+    },
+    {
+     "s": "Dalışta en hızlı kuş hangisidir?",
+     "c": [
+      "Gökdoğan",
+      "Serçe",
+      "Baykuş",
+      "Leylek"
+     ]
+    },
+    {
+     "s": "Eşeğin yavrusuna ne denir?",
+     "c": [
+      "Sıpa",
+      "Tay",
+      "Kuzu",
+      "Buzağı"
+     ]
+    },
+    {
+     "s": "Ortama göre renk değiştirmesiyle ünlü sürüngen hangisi?",
+     "c": [
+      "Bukalemun",
+      "İguana",
+      "Timsah",
+      "Kaplumbağa"
+     ]
+    },
+    {
+     "s": "Kanguru yavrusunu nerede taşır?",
+     "c": [
+      "Kesesinde",
+      "Sırtında",
+      "Ağzında",
+      "Kuyruğunda"
+     ]
+    }
+   ]
+  },
+  {
+   "k": "tekno2",
+   "ad": "Teknoloji",
+   "alt": "Ctrl+Z yok",
+   "gr": "Yaşam",
+   "r": "tt0470752",
+   "s": [
+    {
+     "s": "Android işletim sistemi hangi şirketindir?",
+     "c": [
+      "Google",
+      "Apple",
+      "Microsoft",
+      "Samsung"
+     ]
+    },
+    {
+     "s": "İlk iPhone hangi yıl tanıtıldı?",
+     "c": [
+      "2007",
+      "2004",
+      "2005",
+      "2010"
+     ]
+    },
+    {
+     "s": "1 bayt kaç bittir?",
+     "c": [
+      "8",
+      "4",
+      "16",
+      "32"
+     ]
+    },
+    {
+     "s": "Linux'un maskotu hangi hayvandır?",
+     "c": [
+      "Penguen",
+      "Kedi",
+      "Tilki",
+      "Yunus"
+     ]
+    },
+    {
+     "s": "YouTube hangi şirkete aittir?",
+     "c": [
+      "Google",
+      "Meta",
+      "Amazon",
+      "Netflix"
+     ]
+    },
+    {
+     "s": "Facebook'u kim kurdu?",
+     "c": [
+      "Mark Zuckerberg",
+      "Elon Musk",
+      "Jeff Bezos",
+      "Larry Page"
+     ]
+    },
+    {
+     "s": "Windows'ta son işlemi geri alan kısayol hangisidir?",
+     "c": [
+      "Ctrl+Z",
+      "Ctrl+C",
+      "Ctrl+V",
+      "Ctrl+S"
+     ]
+    },
+    {
+     "s": "PlayStation hangi şirketin ürünüdür?",
+     "c": [
+      "Sony",
+      "Nintendo",
+      "Microsoft",
+      "Sega"
+     ]
+    },
+    {
+     "s": "Bilgisayarda işlemcinin kısaltması nedir?",
+     "c": [
+      "CPU",
+      "RAM",
+      "USB",
+      "SSD"
+     ]
+    },
+    {
+     "s": "Unity'de oyun kodu hangi dille yazılır?",
+     "c": [
+      "C#",
+      "Java",
+      "PHP",
+      "Swift"
+     ]
+    },
+    {
+     "s": "Python dili adını nereden alır?",
+     "c": [
+      "Monty Python komedi grubundan",
+      "Piton yılanından",
+      "Kurucusunun soyadından",
+      "Bir şehirden"
+     ]
+    },
+    {
+     "s": "Web sayfalarının iskeleti hangi dille yazılır?",
+     "c": [
+      "HTML",
+      "SQL",
+      "C++",
+      "Kotlin"
+     ]
+    },
+    {
+     "s": "Ekran kartının işlemcisine ne denir?",
+     "c": [
+      "GPU",
+      "BIOS",
+      "HDD",
+      "LAN"
+     ]
+    },
+    {
+     "s": "Bluetooth adını kimden alır?",
+     "c": [
+      "Bir Viking kralından",
+      "Bir mühendisten",
+      "Bir balıktan",
+      "Bir romandan"
+     ]
+    },
+    {
+     "s": "Microsoft'u Paul Allen ile birlikte kim kurdu?",
+     "c": [
+      "Bill Gates",
+      "Steve Wozniak",
+      "Tim Cook",
+      "Linus Torvalds"
      ]
     }
    ]
